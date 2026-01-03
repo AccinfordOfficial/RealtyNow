@@ -1,0 +1,2331 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <title>RealtyNow Pvt Ltd.</title>
+    <meta content="" name="description" />
+    <meta content="" name="keywords" />
+    <link href="assets/css/tabss.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/tom-select@2.2.2/dist/css/tom-select.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/tom-select@2.2.2/dist/js/tom-select.complete.min.js"></script>
+   
+  
+
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Roboto:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+      rel="stylesheet"
+    />
+
+    <!-- Vendor CSS Files -->
+    <link
+      href="assets/vendor/fontawesome-free/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet" />
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    /><link rel="stylesheet" href="//code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+  
+    <!-- Template Main CSS File -->
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <link href="assets/vendor/mdb/css/mdb.min.css" />
+    <link rel="stylesheet" href="assets/css/navtabs.css"/>
+
+    <style>
+      .CenterDiv
+      {
+        position:absolute;
+        top:50%;
+        left:0%;
+      }
+        
+.tab .nav-tabs{
+    padding: 0 7em;
+    margin: 0;
+    border: none;
+}   
+.tab .nav-tabs li a{
+    color: #333;
+    background: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: capitalize;
+    padding: 10px 60px;
+    margin: 0 10px 5px 0;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 7px rgba(0,0,0,0.1);
+    position: relative;
+    z-index: 1;
+    transition: all 0.3s ease 0.15s;
+}
+.tab .nav-tabs li.active a,
+.tab .nav-tabs li a:hover,
+.tab .nav-tabs li.active a:hover{
+    color: #da242b;
+    background: #fff !important;
+    border: none;
+    box-shadow: 0 -2px 0 2px #da242b;
+}
+.tab .nav-tabs li a:before{
+    content: "";
+    background: #da242b;
+    height: 10px;
+    width: 70%;
+    border-radius: 15px;
+    opacity: 0;
+    transform: translateX(-50%);
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    z-index: -1;
+    transition: all 0.3s ease-out 0s;
+}
+.tab .nav-tabs li.active a:before,
+.tab .nav-tabs li a:hover:before{
+    width: 50%;
+    opacity: 1;
+    bottom: -7px;
+}
+.tab .tab-content{
+    color: #555;
+    background: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    line-height: 25px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 0 5px #da242b;
+    position: relative;
+}
+
+.fade:not(.show) {
+    opacity: 1 !important;
+}
+@media only screen and (max-width: 479px){
+    .tab .nav-tabs{
+        padding: 0;
+        margin: 0 0 15px;
+    }
+    .tab .nav-tabs li{
+        width: 100%;
+        text-align: center;
+    }
+    .tab .nav-tabs li a{
+        margin: 0 0 15px;
+        border-radius: 10px;
+    }
+}
+      
+    </style>
+
+<script type="text/javascript" src="https://code.jquery.com/jquery-1.12.0.min.js"></script>
+    
+  </head>
+
+  <body>
+
+
+    <div id="mySidenav" class="sidenav">
+      <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Clients</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog">
+      
+        <div class="modal-content">
+    
+          <!-- Modal Header -->
+          <div class="modal-header">
+            <h6 class="modal-title" id="exampleModalLabel">Select Location</h6>
+            <button type="button" class="close" data-mdb-dismiss="modal" aria-label="Close">&times;</button>
+          </div>
+    
+          <!-- Modal body -->
+          <div class="modal-body px-11">
+
+            <div class='currentlocation'>
+              <a href="" class="pimap"><i class="bi bi-pin-map mr-4"></i> Select Current Location</a>
+            </div>
+
+            <div class="form-group">
+              <label for="sel1">Select City:</label>
+              <select class="form-control" id="sel1">
+                <option>Hyderabad</option>
+                <option>Bangalore</option>
+                <option>Chennai</option>
+                <option>Delhi</option>
+                <option>Mumbai</option>
+              </select>
+            </div>
+
+            <a href="#" class="Location_done">OK</a>
+          </div>
+    
+        
+        </div>
+      </div>
+    </div>
+
+
+
+
+    <!-- ======= Top Bar ======= -->
+    <div id="topbar" class="d-flex align-items-center fixed-top">
+      <div
+        class="container d-flex align-items-center justify-content-center justify-content-md-between"
+      >
+        <div class="align-items-center d-none d-md-flex">
+          <i class="bi bi-envelope"></i> info@realtynow.in
+        </div>
+        <div class="d-flex align-items-center">
+          <i class="bi bi-phone"></i> Call us now +91-9963509329
+        </div>
+      </div>
+    </div>
+
+    <!-- ======= Header ======= -->
+    <header id="header" class="fixed-top">
+      <div class="container d-flex align-items-center justify-content-between">
+
+        <div class="d-flex align-items-center justify-content-center">
+          <a href="index.html" class="logo me-auto"><img src="assets/img/RealtyNowNewLogo.png" alt=""/></a>
+          <a  href="#" data-mdb-toggle="modal" data-mdb-target="#myModal" class="mb-0 smallfntt"><i class="bi bi-geo-alt"></i>Hyderabad</a>
+          
+        </div>
+        <!-- Uncomment below if you prefer to use an image logo -->
+        <!-- <h1 class="logo me-auto"><a href="index.html">Medicio</a></h1> -->
+
+        <nav id="navbar" class="navbar order-last order-lg-0">
+          <ul>
+            <li><a class="nav-link scrollto" href="index.html">Home</a></li>
+            <li><a class="nav-link scrollto" href="LoanAssistance.html">LOAN ASSISTANCE</a></li>
+            
+            <li class="dropdown">
+              <a href="#"
+                ><span>OUR SERVICES</span> <i class="bi bi-chevron-down"></i
+              ></a>
+              <ul>
+                <li class="dropdown">
+                  <a href="#"
+                    ><span>Property Services</span>
+                    <i class="bi bi-chevron-right"></i
+                  ></a>
+                  <ul>
+                    <li><a href="Painting.html">Painting Services</a></li>
+                    <li><a href="CleaningServices.html">Interior Cleaning Services</a></li>
+                    <li><a href="Packers&Movers.html">Packers & Movers</a></li>
+                    <li><a href="HomeInteriors.html">Home Interiors</a></li>
+                    <li><a href="PlumbingSanitoring.html">Plumbing & Sanitory Services</a></li>
+                    <li><a href="ElectricalAppliances.html">Electrical & Appliances Service</a></li>
+                    <li><a href="HomeSanitizer.html">Home Sanitization</a></li>
+                  </ul>
+                </li>
+                
+                
+                
+                
+                </li>
+                <li><a href="PropertyManagement.html">Property Managment</a></li>
+                <li class="dropdown">
+                  <a href="#"
+                    ><span> Legal Services</span>
+                    <i class="bi bi-chevron-right"></i
+                  ></a>
+                  <ul>
+                    <li><a href="RentalAgreement.html">Rental Agreement</a></li>
+                    <li><a href="DocumentScrutiny.html">Documents Scrutiny</a></li>
+                    <li><a href="SaleAgreementDrafting.html">Sale Agreement Drafting</a></li>
+                    <li><a href="PropertyRegistration.html">Property Registration</a></li>
+                    
+                  </ul>
+                </li>
+                
+                
+                
+              </ul>
+            </li>
+
+            <li><a class="nav-link scrollto" href="Contactus.html">Contact</a></li>
+            
+          </ul>
+          <i class="bi bi-list mobile-nav-toggle"></i>
+        </nav>
+        <!-- .navbar -->
+        <div class="d-flex justify-content-between align-content-center">
+
+          <div class="dropdown">
+            <a
+              class="dropdown-toggle"
+              href="#"
+             
+              id="dropdownMenuLink"
+              data-mdb-toggle="dropdown"
+              aria-expanded="false"
+            ><i class="bi bi-bell"><span class="badge badge-danger navbar-badge">3</span></i>
+             
+            </a>
+          
+            <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+              <li><a class="dropdown-item px-1" href="Propertyshow.html">
+                <div class="media border d-flex justify-content-between align-items-center">
+                  <img src="assets/img/premiumhyd/c8.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                  <div class="media-body p-2">
+                    <h6 class="mb-0">Your listing is approved</h6>
+                    <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                  </div>
+                </div>
+              </a></li>
+              <li><a class="dropdown-item px-1" href="chat_app.html">
+                <div class="media border d-flex justify-content-between align-items-center">
+                  <img src="assets/img/slide/user2-160x160.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                  <div class="media-body p-2">
+                    <h6 class="mb-0">Aiden Chavez <small><i>enquired about your listing</i></small></h6>
+                    <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                  </div>
+                </div>
+              </a></li>
+              <li><a class="dropdown-item px-1" href="Bookings.html">
+                <div class="media border d-flex justify-content-between align-items-center">
+                  <img src="assets/img/premiumhyd/Rent_agreement.png" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                  <div class="media-body p-2">
+                    <h6 class="mb-0">Status updated for <small><i>Rental agreement booking</i></small></h6>
+                    <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                  </div>
+                </div>
+              </a></li>
+
+              <li><a class="dropdown-item px-1" href="RejectListingProperty.html">
+                <div class="media border d-flex justify-content-between align-items-center">
+                  <img src="assets/img/premiumhyd/c8.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                  <div class="media-body p-2">
+                    <h6 class="mb-0">Your Listing is Rejected</h6>
+                    <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                  </div>
+                </div>
+              </a></li>
+            </ul>
+          </div>
+          
+           
+
+              <a href="ListProperty.html" class="appointment-btn scrollto"><span class="d-none d-md-inline">List a Property</span>
+                <span class="badge badge-warning">Free</span>
+              </a>
+
+
+              <nav id="navbar" class="navbar order-last order-lg-0">
+                <ul>
+                 
+                 
+                  <li class="dropdown">
+                    <a href="#" class="p-0"
+                      ><i class="bi bi-list sizechange"></i></i
+                    ></a>
+                    <ul class="downlone">
+                      </li>
+                      <li><a class="dropdown-item mb-1" href="AccountProfile.html">Account</a></li>
+                      <li><a class="dropdown-item mb-1" href="chat_app.html">chats</a></li>
+                      <li><a class="dropdown-item mb-1" href="PropertyManagementalPortal.html">Property Management Portal</a></li>
+                      <li><a class="dropdown-item mb-1" href="ShortlistedProperty.html">Shortlisted Properties</a></li>
+                      <li><a class="dropdown-item mb-1" href="PropertyFollowers.html">Your Property Followers</a></li>
+                      <li><a class="dropdown-item mb-1" href="Bookings.html">Bookings</a></li>
+                      <li><a class="dropdown-item mb-1" href="blog.html">Realtynow Insights</a></li>
+                      <li><a class="dropdown-item mb-1" href="ReferrelBonus.html">Referral Bonus</a></li>
+                      <li><a class="dropdown-item mb-1" href="Careers.html">Careers</a></li>
+                      <li><a class="dropdown-item login_cls" href="index.html">Log Out <i class="bi bi-arrow-bar-right"></i></a></li>
+                     
+                  
+                      </li>
+                    </ul>
+                  </li>
+      
+                 
+                  
+                </ul>
+                
+              </nav>
+
+              <!-- <div class="dropdown mx-3">
+                <a
+                  class="dropdown-toggle"
+                  href="#"
+                  role="button"
+                  id="dropdownMenuLink"
+                  data-mdb-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                <i class="bi bi-buildings sizechange"></i>
+                </a>
+              
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                  <li><a class="dropdown-item mb-1" href="#">Notifications</a></li>
+                  <li><a class="dropdown-item mb-1" href="#">Account</a></li>
+                  <li><a class="dropdown-item mb-1" href="#">chats</a></li>
+                  <li><a class="dropdown-item mb-1" href="#">Shortlist Properties</a></li>
+                  <li><a class="dropdown-item mb-1" href="#">Your Property Followers</a></li>
+                  <li><a class="dropdown-item mb-1" href="#">Bookings</a></li>
+                  <li><a class="dropdown-item mb-1" href="#">Realtynow Insights</a></li>
+                  <li><a class="dropdown-item mb-1" href="#">Referral Bonus</a></li>
+                  <li><a class="dropdown-item mb-1" href="#">Careers</a></li>
+                  <li><a class="dropdown-item login_cls" href="#">Log Out <i class="bi bi-arrow-bar-right"></i></a></li>
+                </ul>
+              </div> -->
+          </div>
+        
+      </div>
+    </header>
+    <!-- End Header -->
+
+    <!-- ======= Hero Section ======= -->
+    <section id="hero">
+      <div
+        id="heroCarousel"
+        data-bs-interval="5000"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+      >
+        <ol class="carousel-indicators" id="hero-carousel-indicators"></ol>
+
+        <div class="carousel-inner" role="listbox">
+          <!-- Slide 1 -->
+          <div
+            class="carousel-item active"
+            style="background-image: url(assets/img/slide/slide-1.jpg)"
+          ></div>
+
+          <!-- Slide 2 -->
+          <div
+            class="carousel-item"
+            style="background-image: url(assets/img/slide/slide-2.jpg)"
+          ></div>
+
+          <!-- Slide 3 -->
+          <div
+            class="carousel-item"
+            style="background-image: url(assets/img/slide/slide-3.jpg)"
+          ></div>
+
+          <div
+            class="carousel-item"
+            style="background-image: url(assets/img/slide/slide-4.jpg)"
+          ></div>
+
+          <div
+            class="carousel-item"
+            style="background-image: url(assets/img/slide/slide-6.jpg)"
+          ></div>
+        </div>
+
+        <a
+          class="carousel-control-prev"
+          href="#heroCarousel"
+          role="button"
+          data-bs-slide="prev"
+        >
+          <span
+            class="carousel-control-prev-icon bi bi-chevron-left"
+            aria-hidden="true"
+          ></span>
+        </a>
+
+        <a
+          class="carousel-control-next"
+          href="#heroCarousel"
+          role="button"
+          data-bs-slide="next"
+        >
+          <span
+            class="carousel-control-next-icon bi bi-chevron-right"
+            aria-hidden="true"
+          ></span>
+        </a>
+      </div>
+
+     
+    </section>
+
+    <div class="container topboxsearch">
+        <div class="CenterDiv w-100">
+          <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                  <div class="widthsome">
+                    <div class="tab" role="tabpanel">
+                        <!-- Nav tabs -->
+                        <ul class="nav nav-tabs w-100 mx-auto" role="tablist">
+                            <li role="presentation" class="active"><a href="#rent" aria-controls="home" role="tab" data-toggle="tab">Buy</a></li>
+                            <li role="presentation"><a href="#sell" aria-controls="profile" role="tab" data-toggle="tab">Rent</a></li>
+                            <li role="presentation"><a href="#lease" aria-controls="messages" role="tab" data-toggle="tab">Lease</a></li>
+                            <li role="presentation"><a href="#projects" aria-controls="messages" role="tab" data-toggle="tab">Projects</a></li>
+                        </ul>
+                        <!-- Tab panes -->
+                        <div class="tab-content tabs">
+                            <div role="tabpanel" class="tab-pane fade in active" id="rent">
+                                <div class="row py-4">
+                                  <div class="col-md-3">
+                                    <select class="form-control border">
+                                      <option>--Select Type--</option>
+                                      <option>Residential</option>
+                                      <option>Commericial</option>
+                                      <option>Plots</option>
+                                      <option>PG/Co-Living</option>
+                                    </select>
+                                  </div>
+
+                                  <div class="col-md-3">
+                                    <select class="form-control border">
+                                      <option>--Select Category--</option>
+                                      <option>Residential01</option>
+                                      <option>Commericial02</option>
+                                      <option>Plots03</option>
+                                      <option>PG/Co-Living04</option>
+                                    </select>
+                                  </div>
+
+
+                                  <div class="col-md-3">
+                                    <input type="text" class="form-control border" placeholder="Search Location"/>
+                                  </div>
+
+
+                                  <div class="col-md-3">
+                                   <a href="" class="btn btn-danger">Search Property</a>
+                                  </div>
+                                </div>
+                            </div>
+                            <div role="tabpanel" class="tab-pane" id="sell">
+                              <div class="row py-4">
+                                <div class="col-md-3">
+                                  <select class="form-control border">
+                                    <option>--Select Type--</option>
+                                    <option>Residential</option>
+                                    <option>Commericial</option>
+                                    <option>Plots</option>
+                                    <option>PG/Co-Living</option>
+                                  </select>
+                                </div>
+
+                                <div class="col-md-3">
+                                  <select class="form-control border">
+                                    <option>--Select Category--</option>
+                                    <option>Residential01</option>
+                                    <option>Commericial02</option>
+                                    <option>Plots03</option>
+                                    <option>PG/Co-Living04</option>
+                                  </select>
+                                </div>
+
+
+                                <div class="col-md-3">
+                                  <input type="text" class="form-control border" placeholder="Search Location"/>
+                                </div>
+
+
+                                <div class="col-md-3">
+                                 <a href="" class="btn btn-danger">Search Property</a>
+                                </div>
+                              </div>
+                            </div>
+                            <div role="tabpanel" class="tab-pane fade" id="lease">
+                              <div class="row py-4">
+                                <div class="col-md-3">
+                                  <select class="form-control border">
+                                    <option>--Select Type--</option>
+                                    <option>Residential</option>
+                                    <option>Commericial</option>
+                                    <option>Plots</option>
+                                    <option>PG/Co-Living</option>
+                                  </select>
+                                </div>
+
+                                <div class="col-md-3">
+                                  <select class="form-control border">
+                                    <option>--Select Category--</option>
+                                    <option>Residential01</option>
+                                    <option>Commericial02</option>
+                                    <option>Plots03</option>
+                                    <option>PG/Co-Living04</option>
+                                  </select>
+                                </div>
+
+
+                                <div class="col-md-3">
+                                  <input type="text" class="form-control border" placeholder="Search Location"/>
+                                </div>
+
+
+                                <div class="col-md-3">
+                                 <a href="" class="btn btn-danger">Search Property</a>
+                                </div>
+                              </div>
+                            </div>
+                            <div role="tabpanel" class="tab-pane fade" id="projects">
+                              <div class="row py-4">
+                                <div class="col-md-3">
+                                  <select class="form-control border">
+                                    <option>--Select Type--</option>
+                                    <option>Residential</option>
+                                    <option>Commericial</option>
+                                    <option>Plots</option>
+                                    <option>PG/Co-Living</option>
+                                  </select>
+                                </div>
+
+                                <div class="col-md-3">
+                                  <select class="form-control border">
+                                    <option>--Select Category--</option>
+                                    <option>Residential01</option>
+                                    <option>Commericial02</option>
+                                    <option>Plots03</option>
+                                    <option>PG/Co-Living04</option>
+                                  </select>
+                                </div>
+
+
+                                <div class="col-md-3">
+                                  <input type="text" class="form-control border" placeholder="Search Location"/>
+                                </div>
+
+
+                                <div class="col-md-3">
+                                 <a href="" class="btn btn-danger">Search Property</a>
+                                </div>
+                              </div>
+                          </div>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+    <!-- End Hero -->
+</div>
+    <main id="main">
+
+
+      
+
+
+
+      <section id="HyderabadLocation" class="contact mb-4">
+        <div class="container">
+        <div class="topplaces">
+         
+
+          <div class="Comericial_inner d-flex justify-content-between align-items-center">
+            <h5>Top Residential Projects in <span class="hyd_clr">Hyderabad</span></h5>
+            <a href="ResidentialProperty.html" class="redone">See All</a>
+          </div>
+
+          <div
+          class="testimonials-slider swiper"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="swiper-wrapper">
+            
+            <!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="zoombox">
+                  <img src="assets/img/premiumhyd/p1.png" alt="" />
+                  <p class="title">Best Affordable <br/> Prices Homes</p>
+                  <div class="overlay"></div>
+                  <div class="button"><a href="ResidentialPropertyShow.html"><i class="bi bi-arrow-right-circle"></i> </a></div>
+                </div>
+              </div>
+            </div>
+            <!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="zoombox">
+                  <img src="assets/img/premiumhyd/p2.png" alt="" />
+                  <h3 class="title">Best Luxury <br/> Homes</h3>
+                  <div class="overlay"></div>
+                  <div class="button"><a href="ResidentialPropertyShow.html"><i class="bi bi-arrow-right-circle"></i> </a></div>
+                </div>
+              </div>
+            </div>
+            <!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="zoombox">
+                  <img src="assets/img/premiumhyd/p3.png" alt="" />
+                  <h3 class="title">Best Sophisticated <br/> Homes</h3>
+                  <div class="overlay"></div><div class="button"><a href="ResidentialPropertyShow.html"><i class="bi bi-arrow-right-circle"></i> </a></div><div class="button"><a href="#"><i class="bi bi-arrow-right-circle"></i></a></div>
+                </div>
+              </div>
+            </div>
+            <!-- End testimonial item -->
+
+           
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+
+
+
+  
+          
+        </div>
+      </div>
+      </section>
+
+
+      <section id="Commercial" class="commercial mb-4">
+        <div class="container">
+            <div class="Comericial_inner d-flex justify-content-between align-items-center">
+              <h5>Top Commericial Projects in <span class="hyd_clr">Hyderabad</span></h5>
+              <a href="ComercialProjects.html" class="redone">See All</a>
+            </div>
+  
+            <div class="row">
+              <div class="col-md-3 col-sm-6">
+                
+                  <div class="box01">
+                    
+                    <a href="CommercialPropertyshow.html"><img src="assets/img/premiumhyd/c1.jpg"></a>
+                      <div class="box-content">
+                          <h3 class="title">Factory Properties</h3>
+                          <span class="post">+2545</span>
+                      </div>
+                      <ul class="icon">
+                          <li><a href="#"><i class="bi bi-share"></i></a></li>
+                          <li><a href="#"><i class="bi bi-arrow-right-circle"></i></a></li>
+                      </ul>
+                    
+                  </div>
+                
+              </div>
+              <div class="col-md-3 col-sm-6">
+                  <div class="box01">
+                    <a href="CommercialPropertyshow.html"><img src="assets/img/premiumhyd/c2.jpg"></a>
+                      <div class="box-content">
+                          <h3 class="title">Office Spaces</h3>
+                          <span class="post">+5585</span>
+                      </div>
+                      <ul class="icon">
+                        <li><a href="#"><i class="bi bi-share"></i></a></li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i></a></li>
+                    </ul>
+                  </div>
+              </div>
+  
+              <div class="col-md-3 col-sm-6">
+                <div class="box01">
+                  <a href="CommercialPropertyshow.html"><img src="assets/img/premiumhyd/c3.jpg"></a>
+                    <div class="box-content">
+                        <h3 class="title">Shopping Spaces</h3>
+                        <span class="post">+8548</span>
+                    </div>
+                    <ul class="icon">
+                      <li><a href="#"><i class="bi bi-share"></i></a></li>
+                      <li><a href="#"><i class="bi bi-arrow-right-circle"></i></a></li>
+                  </ul>
+                </div>
+            </div>
+  
+  
+            <div class="col-md-3 col-sm-6">
+              <div class="box01">
+                <a href="CommercialPropertyshow.html"><img src="assets/img/premiumhyd/c4.jpg"></a>
+                  <div class="box-content">
+                      <h3 class="title">Warehouse Properties</h3>
+                      <span class="post">+1545</span>
+                  </div>
+                  <ul class="icon">
+                    <li><a href="#"><i class="bi bi-share"></i></a></li>
+                    <li><a href="#"><i class="bi bi-arrow-right-circle"></i></a></li>
+                </ul>
+              </div>
+          </div>
+          </div>
+            </div>
+        </div>
+      </section>
+
+     
+  
+     
+
+      <section class="container-fluid bgahs">
+    
+        <div class="container">
+  
+          <div class="Comericial_inner d-flex justify-content-between align-items-center">
+            <h5>Top Property Services in <span class="hyd_clr">Hyderabad</span></h5>
+           
+          </div>
+
+
+          
+        <div class="row">
+
+          <div
+          class="testimonials-slider swiper"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="swiper-wrapper">
+            
+          
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+           
+                  <a href="AgentReviews.html">
+                    <div class="card p-4 text-center">
+                      <img src="assets/img/premiumhyd/Agents.png" class="mx-auto width-80"/>
+                      <h5 class="mt-3 font-weight-bold ">Agents / Brokers</h5>
+                      <p class="mt-3 f12 text-dark">Our verified agents offer broker-free assistance in finding amazing buildings for sale</p>
+                    </div>
+                  </a>
+                 
+                </div>
+              </div>
+            </div>
+            
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+            
+                  <a href="#">
+                  <div class="card p-4 text-center">
+                    <img src="assets/img/premiumhyd/Builders.png" class="mx-auto width-80"/>
+                    <h5 class="mt-3 font-weight-bold ">Builders</h5>
+                    <p class="mt-3 f12 text-dark">We have partnered with the top builders in the city to bring you the best properties..</p>
+                  </div>
+                </a>
+              </div>
+              </div>
+            </div> 
+            <!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+                  <a href="Packers&Movers.html">
+                  <div class="card p-4 text-center">
+                    <img src="assets/img/premiumhyd/Packers&Movers.png" class="mx-auto width-80"/>
+                    <h5 class="mt-3 font-weight-bold ">Packers & Movers</h5>
+                    <p class="mt-3 f12 text-dark">Move with ease and peace of mind - choose our reliable packers and movers service.</p>
+                  </div>
+                </a>
+              </div>
+              </div>
+            </div>
+            <!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+                  <a href="HomeInteriors.html">
+                  <div class="card p-4 text-center">
+                    <img src="assets/img/premiumhyd/Interiors.png" class="mx-auto width-80"/>
+                    <h5 class="mt-3 font-weight-bold ">Home Interiors</h5>
+                    <p class="mt-3 f12 text-dark">Elevate your living space with our expert home interior design services.</p>
+                  </div>
+                </a>
+              </div>
+              </div>
+            </div>
+
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+                  <a href="PlumbingSanitoring.html">
+                  <div class="card p-4 text-center">
+                    <img src="assets/img/premiumhyd/Plumbing.png" class="mx-auto width-80"/>
+                    <h5 class="mt-3 font-weight-bold ">Plumbing & Sanitary</h5>
+                    <p class="mt-3 f12 text-dark">Experience hassle-free plumbing and sanitary services with our expert technicians.</p>
+                  </div>
+                  </a>
+                </a>
+              </div>
+              </div>
+            </div>
+
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+                  <a href="CleaningServices.html">
+                  <div class="card p-4 text-center">
+                    <img src="assets/img/premiumhyd/cleaning.png" class="mx-auto width-80"/>
+                    <h5 class="mt-3 font-weight-bold ">Cleaning services</h5>
+                    <p class="mt-3 f12 text-dark">Leave the cleaning to us and enjoy a spotless and hygienic home or office.</p>
+                  </div>
+                  </a>
+                </a>
+              </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+                  <a href="Painting.html">
+                  <div class="card p-4 text-center">
+                    <img src="assets/img/premiumhyd/Painting.png" class="mx-auto width-80"/>
+                    <h5 class="mt-3 font-weight-bold ">Painting services</h5>
+                    <p class="mt-3 f12 text-dark">Transform your space with a fresh coat of paint - choose our professional painting services.</p>
+                  </div>
+                  </a>
+                </a>
+              </div>
+              </div>
+            </div>
+
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+                  <a href="ElectricalAppliances.html">
+                  <div class="card p-4 text-center">
+                    <img src="assets/img/premiumhyd/ApplianceRepair.png" class="mx-auto width-80"/>
+                    <h5 class="mt-3 font-weight-bold ">Electrical appliance repair services </h5>
+                    <p class="mt-3 f12 text-dark">Keep your electrical appliances in top condition with our reliable servicing and repair solutions.</p>
+                  </div>
+                  </a>
+                </a>
+              </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+                  <a href="HomeSanitizer.html">
+                  <div class="card p-4 text-center">
+                    <img src="assets/img/premiumhyd/HomeSanitize.png" class="mx-auto width-80"/>
+                    <h5 class="mt-3 font-weight-bold ">Home Sanitization  </h5>
+                    <p class="mt-3 f12 text-dark">Protect your loved ones with our comprehensive home sanitization services, using industry-approved methods and solutions.</p>
+                  </div>
+                  </a>
+                </a>
+              </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+                  <a href="PropertyManagement.html">
+                  <div class="card p-4 text-center">
+                    <img src="assets/img/premiumhyd/PropertyMgmnt.png" class="mx-auto width-80"/>
+                    <h5 class="mt-3 font-weight-bold ">Property Management </h5>
+                    <p class="mt-3 f12 text-dark">Maximize the value of your property with our comprehensive property management services.</p>
+                  </div>
+                  </a>
+                </a>
+              </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+                  <a href="RentalAgreement.html">
+                  <div class="card p-4 text-center">
+                    <img src="assets/img/premiumhyd/Rent_agreement.png" class="mx-auto width-80"/>
+                    <h5 class="mt-3 font-weight-bold ">Rental Agreement</h5>
+                    <p class="mt-3 f12 text-dark">Ensure a hassle-free rental experience with our efficient rental agreement registration services.</p>
+                  </div>
+                  </a>
+                </a>
+              </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+                  <a href="DocumentScrutiny.html">
+                  <div class="card p-4 text-center">
+                    <img src="assets/img/premiumhyd/DocScrutiny.png" class="mx-auto width-80"/>
+                    <h5 class="mt-3 font-weight-bold ">Document Scrutiny </h5>
+                    <p class="mt-3 f12 text-dark">Get peace of mind with our reliable document scrutiny services that ensure the authenticity and legality of your important documents.</p>
+                  </div>
+                  </a>
+                </a>
+              </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+                  <a href="PropertyRegistration.html">
+                  <div class="card p-4 text-center">
+                    <img src="assets/img/premiumhyd/Ppty_reg.png" class="mx-auto width-80"/>
+                    <h5 class="mt-3 font-weight-bold ">Property Registration Assistance</h5>
+                    <p class="mt-3 f12 text-dark">Navigate the complexities of property registration with ease - choose our expert assistance services.</p>
+                  </div>
+                  </a>
+                </a>
+              </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="col">
+                  <a href="LoanAssistance.html">
+                  <div class="card p-4 text-center">
+                    <img src="assets/img/premiumhyd/LoanAssistance.png" class="mx-auto width-80"/>
+                    <h5 class="mt-3 font-weight-bold ">Home & Property loan assistance</h5>
+                    <p class="mt-3 f12 text-dark">Realize your dreams of owning a property with our hassle-free loan assistance services.</p>
+                  </div>
+                  </a>
+                </a>
+              </div>
+              </div>
+            </div>
+
+          
+            <!-- End testimonial item -->
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+
+
+
+
+
+          
+          
+  
+       
+  
+  
+      
+  
+     
+      </div>
+    </div>
+      </section>
+
+      <section id="HyderabadLocation" class="contact mb-4">
+        <div class="container">
+        <div class="topplaces d-flex justify-content-between align-items-center"">
+          <h5>Explore Trending Properties in <span class="hyd_clr">Sale | Rent | Lease</span></h5>
+          <a href="#" class="redone">See All</a>
+        </div>
+          <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-sm-6">
+                    <div class="box">
+                        <img src="assets/img/premiumhyd/c1.jpg">
+                        <div class="box-content">
+                            <h3 class="title text-white">Indradhanusu Estates</h3>
+                            <span class="post"><i class="bi bi-star-fill clryellow"></i> 4/5 Ratings</span>
+                        </div>
+                        <ul class="icon">
+                          <li><a href="#"><i class="bi bi-share"></i></a></li>
+                          <li><a href="#"><i class="bi bi-arrow-right-circle"></i></a></li>
+                        </ul>
+  
+                        
+                    </div>
+                    <div class="card boxshad">
+                      <div class="innerOne d-flex justify-content-between alian-items-center pt-2 px-3">
+                        <div class="nameProerty">
+                          <h5 class="mb-0">Indradhanusu Estates</h5>
+                          <p class="mt-1 f12 mb-1"><i class="bi bi-geo-alt"></i> Dilsuknagar, Hyderabad-81</p>
+                          <p class="mb-2 f13">2BHK, 3BHK, 4BHK Flats</p>
+                        </div>
+  
+                        <div class="priceLo">
+                          <h6 class="mb-2 f18 font-weight-bold price_text">₹20.00L-40.00L</h6>
+                        </div>
+                      </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="box">
+                      <img src="assets/img/premiumhyd/c2.jpg">
+                        <div class="box-content">
+                            <h6 class="title text-white">Viranchi Properties</h6>
+                            <span class="post"><i class="bi bi-star-fill clryellow"></i> 4/5 Ratings</span>
+                        </div>
+                        <ul class="icon">
+                          <li><a href="#"><i class="bi bi-share"></i></a></li>
+                          <li><a href="#"><i class="bi bi-arrow-right-circle"></i></a></li>
+                        </ul>
+                    </div>
+  
+                    <div class="card boxshad">
+                      <div class="innerOne d-flex justify-content-between alian-items-center pt-2 px-3">
+                        <div class="nameProerty">
+                          <h5 class="mb-0">Viranchi Properties</h5>
+                          <p class="mt-1 f12 mb-1"><i class="bi bi-geo-alt"></i> Ameerpet, Hyderabad-81</p>
+                          <p class="mb-2 f13">2BHK, 3BHK, 4BHK Flats</p>
+                        </div>
+  
+                        <div class="priceLo">
+                          <h6 class="mb-2 f18 font-weight-bold price_text">₹35.00L-40.00L</h6>
+                        </div>
+                      </div>
+                    </div>
+  
+  
+                </div>
+  
+                <div class="col-md-3 col-sm-6">
+                  <div class="box">
+                    <img src="assets/img/premiumhyd/c3.jpg">
+                      <div class="box-content">
+                          <h6 class="title text-white">Rebba Estates</h6>
+                          <span class="post"><i class="bi bi-star-fill clryellow"></i> 4/5 Ratings</span>
+                      </div>
+                      <ul class="icon">
+                        <li><a href="#"><i class="bi bi-share"></i></a></li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i></a></li>
+                      </ul>
+                  </div>
+  
+                  <div class="card boxshad">
+                    <div class="innerOne d-flex justify-content-between alian-items-center pt-2 px-3">
+                      <div class="nameProerty">
+                        <h5 class="mb-0">Rebba Estates</h5>
+                        <p class="mt-1 f12 mb-1"><i class="bi bi-geo-alt"></i> LB Nagar, Hyderabad-81</p>
+                        <p class="mb-2 f13">2BHK, 3BHK, 4BHK Flats</p>
+                      </div>
+  
+                      <div class="priceLo">
+                        <h6 class="mb-2 f18 font-weight-bold price_text">₹25.00L-55.00L</h6>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+  
+              <div class="col-md-3 col-sm-6">
+                <div class="box">
+                  <img src="assets/img/premiumhyd/c4.jpg">
+                    <div class="box-content">
+                        <h3 class="title text-white">Sudhar Estates</h3>
+                        <span class="post"><i class="bi bi-star-fill clryellow"></i> 3.5/5 Ratings</span>
+                    </div>
+                    <ul class="icon">
+                      <li><a href="#"><i class="bi bi-share"></i></a></li>
+                      <li><a href="#"><i class="bi bi-arrow-right-circle"></i></a></li>
+                    </ul>
+                </div>
+  
+                <div class="card boxshad">
+                  <div class="innerOne d-flex justify-content-between alian-items-center pt-2 px-3">
+                    <div class="nameProerty">
+                      <h5 class="mb-0">Sudha Estates</h5>
+                      <p class="mt-1 f12 mb-1"><i class="bi bi-geo-alt"></i> Kukatpally, Hyderabad-81</p>
+                      <p class="mb-2 f13">2BHK, 3BHK, 4BHK Flats</p>
+                    </div>
+  
+                    <div class="priceLo">
+                      <h6 class="mb-2 f18 font-weight-bold price_text">₹30.00L-40.00L</h6>
+                    </div>
+                  </div>
+                </div>
+            </div>
+  
+  
+            </div>
+  
+            <!--<div class="d-flex justify-content-center align-items-center">
+              <a href="#" class="loadcls loadProps">Load More Properties</a>
+            </div> -->
+        </div>
+        </div>
+      </div>
+      </section>
+
+
+      <section class="container-fluid bgahs">
+    
+        <div class="container">
+  
+          <div class="Comericial_inner d-flex justify-content-between align-items-center">
+            <h5>Rent/Sale BHK Properties in <span class="hyd_clr">Hyderabad</span></h5>
+            <a href="#" class="redone">See All</a>
+          </div>
+          
+        <div class="row">
+          <div class="col">
+              <a href="#">
+                <img src="assets/img/premiumhyd/bhk1.png" class="img-fluid"/>
+              </a>
+              
+  
+          </div>
+          <div class="col">
+            <a href="#">
+              <img src="assets/img/premiumhyd/bhk2.png" class="img-fluid"/>
+            </a>
+            
+            
+  
+        </div>
+  
+        <div class="col">
+          <a href="#">
+            <img src="assets/img/premiumhyd/bhk3.png" class="img-fluid"/>
+          </a>
+          </div>
+  
+      
+  
+  
+        <div class="col">
+          <a href="#">
+            <img src="assets/img/premiumhyd/bhk4.png" class="img-fluid"/>
+          </a>
+          
+  
+      </div>
+  
+      
+      <div class="col">
+        <a href="#">
+        <img src="assets/img/premiumhyd/bhk5.png" class="img-fluid"/>
+      </a>
+      
+  
+  </div>
+  
+      
+      </div>
+    </div>
+      </section>
+
+
+      <section id="Lands" class="commercial my-4">
+        <div class="container">
+            <div class="Comericial_inner d-flex justify-content-between align-items-center">
+              <h5>Best Property Locations in <span class="hyd_clr">Hyderabad</span></h5>
+              <a href="#" class="redone">See All</a>
+            </div>
+  
+            <div class="row my-4">
+              <div class="locationsCls">
+                <a href="#" class="locationshad">Ameerpet</a>
+                <a href="" class="locationshad">A C Guards</a>
+                <a href="" class="locationshad">AS Roa Nagar</a>
+                <a href="" class="locationshad">Abids Roadr</a>
+                <a href="" class="locationshad">Adarsh Nagar</a>
+                <a href="" class="locationshad">Adikmet</a>
+                <a href="" class="locationshad">Afzalgunj</a>
+                <a href="" class="locationshad">Agapura</a>
+                <a href="" class="locationshad">Baber Bagh</a>
+                <a href="" class="locationshad">Bachpally</a>
+                <a href="" class="locationshad">Badichowdi</a>
+                <a href="" class="locationshad">Chaderghat</a>
+                <a href="" class="locationshad">Chaitanyapuri</a>
+                <a href="" class="locationshad">Champapet</a>
+                <a href="" class="locationshad">Dabeerpura</a>
+                <a href="" class="locationshad">Dabeerpura North</a>
+                <a href="" class="locationshad">ECIL</a>
+                <a href="" class="locationshad">Erragadda</a>
+                <a href="" class="locationshad">Erramanzil</a>
+                <a href="" class="locationshad">Falaknuma</a>
+                <a href="" class="locationshad">Fateh Darwaza</a>
+                <a href="" class="locationshad">Gaddi Annaram</a>
+                <a href="" class="locationshad">Gagan Mahal</a>
+                <a href="" class="locationshad">Hafiz Pet</a>
+                <a href="" class="locationshad">Hakimpet</a>
+                <a href="" class="locationshad">Haribowli</a>
+                <a href="" class="locationshad">Ibrahim Bagh</a>
+                <a href="" class="locationshad">Ibrahimpatnam</a>
+                <a href="" class="locationshad">Inderbagh</a>
+                <a href="" class="locationshad">Jagadgirigutta</a>
+                <a href="" class="locationshad">Jagdish Market</a>
+                <a href="" class="locationshad1">View All Locations</a>
+              </div>
+            </div>
+  
+        </div>
+      </section>
+
+
+
+      <section class="container-fluid bgahs">
+    
+        <div class="container">
+  
+          <div class="Comericial_inner d-flex justify-content-between align-items-center">
+            <h5>Top Property Agents in <span class="hyd_clr">Hyderabad</span></h5>
+            <a href="#" class="redone">See All</a>
+          </div>
+          
+        <div class="row">
+          <div class="col">
+            <a href="#">
+              <div class="card p-4 text-center">
+                <img src="assets/img/premiumhyd/agent1.png" class="mx-auto width-80"/>
+                <h5 class="mt-3 font-weight-bold ">Watertown Estates</h5>
+                <p class="mt-3 f12 text-dark">Lorem Ipsum is simply dummy text of the 
+                  printing and typesetting industry.</p>
+              </div>
+            </a>
+          </div>
+          <div class="col">
+            <a href="#">
+            <div class="card p-4 text-center">
+              <img src="assets/img/premiumhyd/agent2.png" class="mx-auto width-80"/>
+              <h5 class="mt-3 font-weight-bold ">Clearview Estates</h5>
+              <p class="mt-3 f12 text-dark">Lorem Ipsum is simply dummy text of the 
+                printing and typesetting industry.</p>
+            </div>
+          </a>
+        </div>
+  
+        <div class="col">
+          <a href="#">
+          <div class="card p-4 text-center">
+            <img src="assets/img/premiumhyd/agent3.png" class="mx-auto width-80"/>
+            <h5 class="mt-3 font-weight-bold ">Clearview Township</h5>
+            <p class="mt-3 f12 text-dark">Lorem Ipsum is simply dummy text of the 
+              printing and typesetting industry.</p>
+          </div>
+        </a>
+  
+      </div>
+  
+  
+        <div class="col">
+          <a href="#">
+          <div class="card p-4 text-center">
+            <img src="assets/img/premiumhyd/agent4.png" class="mx-auto width-80"/>
+            <h5 class="mt-3 font-weight-bold ">Gillies</h5>
+            <p class="mt-3 f12 text-dark">Lorem Ipsum is simply dummy text of the 
+              printing and typesetting industry.</p>
+          </div>
+        </a>
+  
+      </div>
+  
+      <div class="col">
+        <a href="#">
+        <div class="card p-4 text-center">
+          <img src="assets/img/premiumhyd/agent5.png" class="mx-auto width-80"/>
+          <h5 class="mt-3 font-weight-bold ">Howick Ownship</h5>
+          <p class="mt-3 f12 text-dark">Lorem Ipsum is simply dummy text of the 
+            printing and typesetting industry.</p>
+        </div>
+      </a>
+    </div>
+      </div>
+    </div>
+      </section>
+
+
+      <section id="counter" class="countercls">
+        <div class="countbanner">
+            <div class="innercount">
+                <h2 class="font-weight-bold mx-auto text-center py-4 text-white">Our Successful Statistics</h2>
+            </div>
+  
+            <div class="row counters" data-aos="fade-up" data-aos-delay="100">
+  
+              <div class="col-lg-3 col-6 text-center">
+                <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1" class="purecounter"></span>
+                <p>Properties for Buy</p>
+              </div>
+    
+              <div class="col-lg-3 col-6 text-center">
+                <span data-purecounter-start="0" data-purecounter-end="421" data-purecounter-duration="1" class="purecounter"></span>
+                <p>Builders & Developers</p>
+              </div>
+    
+              <div class="col-lg-3 col-6 text-center">
+                <span data-purecounter-start="0" data-purecounter-end="1364" data-purecounter-duration="1" class="purecounter"></span>
+                <p>Properties for Homes</p>
+              </div>
+    
+              <div class="col-lg-3 col-6 text-center">
+                <span data-purecounter-start="0" data-purecounter-end="42" data-purecounter-duration="1" class="purecounter"></span>
+                <p>Agents</p>
+              </div>
+    
+            </div>
+        </div>
+      </section>
+
+
+
+      <section id="blogs" class="blogscls my-4">
+        <div class="container">
+  
+        <div class="topplaces d-flex justify-content-between align-items-center"">
+          <h5>Our Recent Blogs in <span class="hyd_clr">All over India</span></h5>
+          <a href="#" class="redone">See All</a>
+        </div>
+  
+        <div class="row">
+          <div class="col-lg-3 col-md-12 mb-4">
+            <div class="card">
+              <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                <img src="assets/img/premiumhyd/blog1.png" class="img-fluid" />
+                <a href="#!">
+                  <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+                </a>
+              </div>
+              <div class="card-body">
+                <div class="d-flex justify-content-between">
+                  <p class="text-secondary small f10 mb-1">January 22, 2022 10:00AM</p>
+                  <div class="text-secondary d-flex justify-content-center align-items-center small f10 mb-1">
+                    <p class="mx-2"><i class="bi bi-hand-thumbs-up"></i> 2545</p>
+                    <p class="mx-2"><i class="bi bi-eye"></i> 552545</p>
+                  </div>
+                </div>
+                <h6 class="card-title">Understand Your Credit Worth Completely
+                  Before</h6>
+                <p class="card-text f12">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                   incididunt ut labore et dolore magna aliqua.
+                </p>
+                
+              </div>
+            </div>
+          </div>
+  
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card">
+              <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                <img src="assets/img/premiumhyd/blog2.png" class="img-fluid" />
+                <a href="#!">
+                  <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+                </a>
+              </div>
+              <div class="card-body">
+                <div class="d-flex justify-content-between">
+                  <p class="text-secondary small f10 mb-1">January 22, 2022 10:00AM</p>
+                  <div class="text-secondary d-flex justify-content-center align-items-center small f10 mb-1">
+                    <p class="mx-2"><i class="bi bi-hand-thumbs-up"></i> 2545</p>
+                    <p class="mx-2"><i class="bi bi-eye"></i> 552545</p>
+                  </div>
+                </div>
+                <h6 class="card-title">Understand Your Credit Worth Completely
+                  Before</h6>
+                <p class="card-text f12">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                   incididunt ut labore et dolore magna aliqua.
+                </p>
+                
+              </div>
+            </div>
+          </div>
+  
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card">
+              <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                <img src="assets/img/premiumhyd/blog3.png" class="img-fluid" />
+                <a href="#!">
+                  <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+                </a>
+              </div>
+              <div class="card-body">
+                <div class="d-flex justify-content-between">
+                  <p class="text-secondary small f10 mb-1">January 22, 2022 10:00AM</p>
+                  <div class="text-secondary d-flex justify-content-center align-items-center small f10 mb-1">
+                    <p class="mx-2"><i class="bi bi-hand-thumbs-up"></i> 2545</p>
+                    <p class="mx-2"><i class="bi bi-eye"></i> 552545</p>
+                  </div>
+                </div>
+                <h6 class="card-title">Understand Your Credit Worth Completely
+                  Before</h6>
+                <p class="card-text f12">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                   incididunt ut labore et dolore magna aliqua.
+                </p>
+                
+              </div>
+            </div>
+          </div>
+  
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card">
+              <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                <img src="assets/img/premiumhyd/blog4.png" class="img-fluid" />
+                <a href="#!">
+                  <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+                </a>
+              </div>
+              <div class="card-body">
+                <div class="d-flex justify-content-between">
+                  <p class="text-secondary small f10 mb-1">January 22, 2022 10:00AM</p>
+                  <div class="text-secondary d-flex justify-content-center align-items-center small f10 mb-1">
+                    <p class="mx-2"><i class="bi bi-hand-thumbs-up"></i> 2545</p>
+                    <p class="mx-2"><i class="bi bi-eye"></i> 552545</p>
+                  </div>
+                </div>
+                <h6 class="card-title">Understand Your Credit Worth Completely
+                  Before</h6>
+                <p class="card-text f12">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                   incididunt ut labore et dolore magna aliqua.
+                </p>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+  
+      
+  
+  
+      </div>
+      </section>
+
+
+      <!-- <section id="Locatlities" class="localities">
+        <div class="container">
+  
+          <div class="topplaces d-flex justify-content-between align-items-center"">
+            <h5>Top Localities in  <span class="hyd_clr">Hyderabad</span></h5>
+            
+          </div>
+  
+          <div class="row">
+  
+            
+            <div id="tabs">
+              <ul>
+                <li><a href="#tabs-5">Trending</a></li>
+                <li><a href="#tabs-6">Profitable Investment</a></li>
+                <li><a href="#tabs-7">Friendly Budget</a></li>
+                <li><a href="#tabs-8">Great Lifestyle</a></li>
+              </ul>
+              <div id="tabs-5">
+                
+                <div class="row">
+                  <div class="col-md-6 px-0 mx-0">
+                    <div class="tablescls">
+                      
+                      <div class="container">
+                        
+                                  
+                        <div class="row">
+                        <div class="col-12">
+                            <div class="card">
+                               
+                                    <div class="table-responsive">
+                                        <table class="table">
+                                            <thead class="thead-light bg-danger text-white">
+                                                <tr>
+                                                  
+                                                    <th scope="col">Area</th>
+                                                    <th scope="col">Price Trending</th>
+                                                    <th scope="col">Low/High</th>
+                                                    
+                                                </tr>
+                                            </thead>
+                                            <tbody class="customtable">
+                                                <tr>
+                                                    
+                                                    <td>Ameerpet</td>
+                                                    <td>₹5k/sq.ft</td>
+                                                    <td>1.8%</td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>Dilsuknagar</td>
+                                                  <td>₹4k/sq.ft</td>
+                                                  <td>2.8%</td>
+  
+                                                </tr>
+                                                <tr>
+                                                     <td>Hi-Tech City</td>
+                                                    <td>₹2k/sq.ft</td>
+                                                    <td>1.5%</td>
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>LB Nagar</td>
+                                                  <td>₹7k/sq.ft</td>
+                                                  <td>1.3%</td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>Kukatpally</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>Banjara Hills</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+  
+                                                <tr>
+                                                   
+                                                  <td>Mehadipatnam</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+  
+                                                
+  
+                                                
+                                            </tbody>
+                                        </table>
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                       </div> 
+  
+  
+                    </div>
+                  </div>
+  
+                  <div class="col-md-6">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30464.79923960431!2d78.53249006186115!3d17.358925038109376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb98aeadc10291%3A0x6e2e7faa27222ade!2sBahadurguda%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1668079750865!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                  </div>
+                </div>
+              </div>
+              <div id="tabs-6">
+                <div class="row">
+                  <div class="col-md-6 px-0 mx-0">
+                    <div class="tablescls">
+                      
+                      <div class="container">
+                        
+                                  
+                        <div class="row">
+                        <div class="col-12">
+                            <div class="card">
+                               
+                                    <div class="table-responsive">
+                                        <table class="table">
+                                            <thead class="thead-light bg-danger text-white">
+                                                <tr>
+                                                  
+                                                    <th scope="col">Area</th>
+                                                    <th scope="col">Price Trending</th>
+                                                    <th scope="col">Low/High</th>
+                                                    
+                                                </tr>
+                                            </thead>
+                                            <tbody class="customtable">
+                                                <tr>
+                                                    
+                                                    <td>Ameerpet</td>
+                                                    <td>₹5k/sq.ft</td>
+                                                    <td>1.8%</td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>Dilsuknagar</td>
+                                                  <td>₹4k/sq.ft</td>
+                                                  <td>2.8%</td>
+  
+                                                </tr>
+                                                <tr>
+                                                     <td>Hi-Tech City</td>
+                                                    <td>₹2k/sq.ft</td>
+                                                    <td>1.5%</td>
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>LB Nagar</td>
+                                                  <td>₹7k/sq.ft</td>
+                                                  <td>1.3%</td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>Kukatpally</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>Banjara Hills</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+  
+                                                <tr>
+                                                   
+                                                  <td>Mehadipatnam</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+  
+                                                <tr>
+                                                   
+                                                  <td>Koti</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+  
+                                                <tr>
+                                                   
+                                                  <td>Ibrahimpatnam</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                       </div> 
+  
+  
+                    </div>
+                  </div>
+  
+                  <div class="col-md-6">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30464.79923960431!2d78.53249006186115!3d17.358925038109376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb98aeadc10291%3A0x6e2e7faa27222ade!2sBahadurguda%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1668079750865!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                  </div>
+                </div>
+              </div>
+              <div id="tabs-7">
+                <div class="row">
+                  <div class="col-md-6 px-0 mx-0">
+                    <div class="tablescls">
+                      
+                      <div class="container">
+                        
+                                  
+                        <div class="row">
+                        <div class="col-12">
+                            <div class="card">
+                               
+                                    <div class="table-responsive">
+                                        <table class="table">
+                                            <thead class="thead-light bg-danger text-white">
+                                                <tr>
+                                                  
+                                                    <th scope="col">Area</th>
+                                                    <th scope="col">Price Trending</th>
+                                                    <th scope="col">Low/High</th>
+                                                    
+                                                </tr>
+                                            </thead>
+                                            <tbody class="customtable">
+                                                <tr>
+                                                    
+                                                    <td>Ameerpet</td>
+                                                    <td>₹5k/sq.ft</td>
+                                                    <td>1.8%</td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>Dilsuknagar</td>
+                                                  <td>₹4k/sq.ft</td>
+                                                  <td>2.8%</td>
+  
+                                                </tr>
+                                                <tr>
+                                                     <td>Hi-Tech City</td>
+                                                    <td>₹2k/sq.ft</td>
+                                                    <td>1.5%</td>
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>LB Nagar</td>
+                                                  <td>₹7k/sq.ft</td>
+                                                  <td>1.3%</td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>Kukatpally</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>Banjara Hills</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+  
+                                                <tr>
+                                                   
+                                                  <td>Mehadipatnam</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+  
+                                                <tr>
+                                                   
+                                                  <td>Koti</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+  
+                                                <tr>
+                                                   
+                                                  <td>Ibrahimpatnam</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                       </div> 
+  
+  
+                    </div>
+                  </div>
+  
+                  <div class="col-md-6">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30457.370979897652!2d78.54611286190476!3d17.403561536397056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb99362ecf167d%3A0x8fb6d7551b66436d!2sUppal%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1668079932429!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                  </div>
+                </div>
+              </div>
+  
+              <div id="tabs-8">
+                <div class="row">
+                  <div class="col-md-6 px-0 mx-0">
+                    <div class="tablescls">
+                      
+                      <div class="container">
+                        
+                                  
+                        <div class="row">
+                        <div class="col-12">
+                            <div class="card">
+                               
+                                    <div class="table-responsive">
+                                        <table class="table">
+                                            <thead class="thead-light bg-danger text-white">
+                                                <tr>
+                                                  
+                                                    <th scope="col">Area</th>
+                                                    <th scope="col">Price Trending</th>
+                                                    <th scope="col">Low/High</th>
+                                                    
+                                                </tr>
+                                            </thead>
+                                            <tbody class="customtable">
+                                                <tr>
+                                                    
+                                                    <td>Ameerpet</td>
+                                                    <td>₹5k/sq.ft</td>
+                                                    <td>1.8%</td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>Dilsuknagar</td>
+                                                  <td>₹4k/sq.ft</td>
+                                                  <td>2.8%</td>
+  
+                                                </tr>
+                                                <tr>
+                                                     <td>Hi-Tech City</td>
+                                                    <td>₹2k/sq.ft</td>
+                                                    <td>1.5%</td>
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>LB Nagar</td>
+                                                  <td>₹7k/sq.ft</td>
+                                                  <td>1.3%</td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>Kukatpally</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                   
+                                                  <td>Banjara Hills</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+  
+                                                <tr>
+                                                   
+                                                  <td>Mehadipatnam</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+  
+                                                <tr>
+                                                   
+                                                  <td>Koti</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+  
+                                                <tr>
+                                                   
+                                                  <td>Ibrahimpatnam</td>
+                                                  <td>₹5k/sq.ft</td>
+                                                  <td>1.8%</td>
+                                                   
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                       </div> 
+  
+  
+                    </div>
+                  </div>
+  
+                  <div class="col-md-6">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15231.557669579122!2d78.51762777538087!3d17.36905335943213!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb98e8b4b2913b%3A0x49366cfa18225a9e!2sDilsukhnagar%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1668079906121!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                  </div>
+                </div>
+            </div>
+          
+  
+          </div>
+  
+       </div>
+    
+      </section> -->
+  
+      <section id="playstore" class="playstore">
+        <div class="playstorebanner">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="postionsome">
+                <img src="assets/img/premiumhyd/playone.png" class="img-fluid"/>
+              </div>
+            </div>
+  
+            <div class="col-md-6 p-4">
+                <div class="innerWay">
+                  
+                  <p class="text-white font30">Download <img src="assets/img/premiumhyd/realtyred2.png"/> <br/>
+                    App On Your Phone.
+                  </p>
+  
+                  <p class="text-white">Download our Fast and secure Apps on your Phone for Easy bookings & Tracking them.! Happy Journey :)</p>
+  
+                  <div class="my-4 d-flex justify-content-start align-items-center">
+                   <a href="https://play.google.com/store/games?pli=1" target="_blank"> <img src="assets/img/premiumhyd/google.png" class="borderwhite"/></a>
+                   <img src="assets/img/premiumhyd/apple.png" class="borderwhite"/>
+                  </div>
+                </div>
+          </div>
+          </div>
+        </div>
+      </section>
+  
+  
+
+    
+
+    
+
+    
+      
+
+      
+
+    
+
+      
+
+      
+      
+
+
+     
+
+      
+    </main>
+    <!-- End #main -->
+
+    <!-- ======= Footer ======= -->
+    <footer id="footer">
+      <div class="footer-top">
+        <div class="container">
+          <div class="row">
+            <div class="col col-xs-12">
+              <div class="footer-info">
+                <h3><img src="assets/img/RealtyNowNewLogo.png" style="width:240px;"/></h3>
+                <p class="text-dark">
+                  Plot no.19, Road no:2B <br />
+                  Chandrapuri Colony, LB Nagar, <br/>
+                  Hyderabad - 500074<br /><br />
+                  <strong class="text-dark">Phone:</strong> +91 94942 30774<br />
+                  <strong class="text-dark">Email:</strong> info@realtynow.in<br />
+                </p>
+                <div class="social-links mt-3">
+                  <a href="#" class="twitter">
+                    <i class="bx bxl-twitter"></i>
+                  </a>
+                  <a href="#" class="facebook"
+                    ><i class="bx bxl-facebook"></i
+                  ></a>
+                  <a href="#" class="instagram"
+                    ><i class="bx bxl-instagram"></i
+                  ></a>
+                 
+                  <a href="#" class="linkedin"
+                    ><i class="bx bxl-linkedin"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col col-xs-12 footer-links">
+              <h4>QUICK SEARCH</h4>
+              <ul>
+                <li>
+                  <i class="bx bx-chevron-right"></i> <a href="#">Properties in Banglore</a>
+                </li>
+                <li>
+                  <i class="bx bx-chevron-right"></i> <a href="#">Properties in Hyderabad</a>
+                </li>
+               
+                
+              </ul>
+            </div>
+
+            <div class="col col-xs-12 footer-links">
+              <h4>Property Services</h4>
+              <ul>
+                <li>
+                  <i class="bx bx-chevron-right"></i> <a href="Packers&Movers.html">Packers & Movers</a>
+                </li>
+                <li>
+                  <i class="bx bx-chevron-right"></i>
+                  <a href="Painting.html">Painting Service</a>
+                </li>
+                <li>
+                  <i class="bx bx-chevron-right"></i>
+                  <a href="CleaningServices.html">Cleaning Service</a>
+                </li>
+                <li>
+                  <i class="bx bx-chevron-right"></i> <a href="HomeSanitizer.html">Home Sanitization</a>
+                </li>
+                <li>
+                  <i class="bx bx-chevron-right"></i>
+                  <a href="HomeInteriors.html">Home Interiors</a>
+                </li>
+
+                <li>
+                  <i class="bx bx-chevron-right"></i>
+                  <a href="ElectricalAppliances.html">Electrical & Appliances Service</a>
+                </li>
+
+                <li>
+                  <i class="bx bx-chevron-right"></i>
+                  <a href="PlumbingSanitoring.html">Plumbing & Sanitary</a>
+                </li>
+
+                <li>
+                  <i class="bx bx-chevron-right"></i>
+                  <a href="PropertyManagement.html">Property Management</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="col col-xs-12 footer-links">
+              <h4>Legal Services</h4>
+              <ul>
+                <li>
+                  <i class="bx bx-chevron-right"></i> <a href="RentalAgreement.html">Rental Agreement</a>
+                </li>
+                <li>
+                  <i class="bx bx-chevron-right"></i>
+                  <a href="DocumentScrutiny.html">Document Scrutiny</a>
+                </li>
+                <li>
+                  <i class="bx bx-chevron-right"></i>
+                  <a href="SaleAgreementDrafting.html">Sale Agreement Drafting</a>
+                </li>
+                <li>
+                  <i class="bx bx-chevron-right"></i> <a href="PropertyRegistration.html">Property Registration</a>
+                </li>
+                <li>
+                  <i class="bx bx-chevron-right"></i>
+                  <a href="LoanAssistance.html">Loan Assistance</a>
+                </li>
+
+              
+              </ul>
+            </div>
+
+
+            <div class="col col-xs-12 footer-newsletter">
+              <h4>Our Newsletter</h4>
+              <p class="text-dark">
+                Subscribe to our newsletter and be the first to know about our latest news, updates, and special offers!
+              </p>
+              <form action="" method="post">
+                <input type="email" name="email" placeholder="Email Id" />
+              </form>
+              <a href="#" class="btn-danger bg-danger text-whte p-2 m-1">Subscribe</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="copyright">
+          &copy; Copyright <strong><span>Realtynow.in</span></strong
+          >. All Rights Reserved
+        </div>
+        <div class="credits">
+          
+          Designed by <a href="https://bootstrapmade.com/">Accinford Pvt Ltd</a>
+        </div>
+      </div>
+    </footer>
+    <!-- End Footer -->
+
+    <div id="preloader"></div>
+    <a
+      href="#"
+      class="back-to-top d-flex align-items-center justify-content-center"
+      ><i class="bi bi-arrow-up-short"></i
+    ></a>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    
+    <!-- Template Main JS File -->
+    <script src="assets/js/main.js"></script>
+    <!-- <script>
+      $( function() {
+        $( "#tabs01" ).tabs();
+      } );
+      </script>
+
+        <script>
+          function openNav() {
+            document.getElementById("mySidenav").style.width = "250px";
+          }
+          
+          function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+          }
+          </script> -->
+
+          <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js" integrity="sha384-0mSbJDEHialfmuBBQP6A4Qrprq5OVfW37PRR3j5ELqxss1yVqOtnepnHVP9aJ7xS" crossorigin="anonymous"></script>
+  </body>
+
+
+  <!-- <div id="tabs01">
+    <ul>
+      <li><a href="#tabs-1"><i class="bi bi-house-door"></i> Buy</a></li>
+      <li><a href="#tabs-2"><i class="bi bi-house-down"></i> Rent</a></li>
+      <li><a href="#tabs-3"><i class="bi bi-house-up"></i> Lease</a></li>
+      <li><a href="#tabs-4"><i class="bi bi-building"></i> Projects</a></li>
+    </ul>
+    <div id="tabs-1">
+        <div class="container">
+            <div class="row">
+              <div class="col-md-3">
+                <select name="language" id="language" class="selection_cls">
+                  <option value="residential">Residential</option>
+                  <option value="commercial">Commercial</option>
+                  <option value="Plots">Plots</option>
+                  <option value="pghostel">PG/HOSTEL</option>
+                </select>
+              </div>
+
+              <div class="col-md-3">
+                <select name="language" id="language" class="selection_cls">
+                  <option value="commercial">VIllas</option>
+                  <option value="residential">Independant house</option>
+                  <option value="pghostel">Flats/Apartments</option>
+                </select>
+              </div>
+
+
+              <div class="col-md-3">
+                <input type="text" class="form-control" placeholder="search location"/>
+               
+              </div>
+
+
+              <div class="col-md-3">
+                <a href="PropertiesView.html" class="search_property">Search Property</a>
+              </div>
+            </div>
+        </div>
+    </div>
+    <div id="tabs-2">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3">
+            <select name="language" id="language" class="selection_cls">
+              <option value="residential">Residential</option>
+              <option value="commercial">Commercial</option>
+              <option value="Plots">Plots</option>
+              <option value="pghostel">PG/HOSTEL</option>
+            </select>
+          </div>
+
+          <div class="col-md-3">
+            <select name="language" id="language" class="selection_cls">
+              <option value="commercial">VIllas</option>
+              <option value="residential">Independant house</option>
+              <option value="pghostel">Flats/Apartments</option>
+            </select>
+          </div>
+
+
+          <div class="col-md-3">
+            <input type="text" class="form-control" placeholder="search location"/>
+                
+          </div>
+
+
+          <div class="col-md-3">
+            <a href="#" class="search_property">Search Property</a>
+          </div>
+        </div>
+    </div>
+    </div>
+    <div id="tabs-3">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3">
+            <select name="language" id="language" class="selection_cls">
+              <option value="residential">Residential</option>
+              <option value="commercial">Commercial</option>
+              <option value="Plots">Plots</option>
+              <option value="pghostel">PG/HOSTEL</option>
+            </select>
+          </div>
+
+          <div class="col-md-3">
+            <select name="language" id="language" class="selection_cls">
+              <option value="commercial">VIllas</option>
+              <option value="residential">Independant house</option>
+              <option value="pghostel">Flats/Apartments</option>
+            </select>
+          </div>
+
+
+          <div class="col-md-3">
+            <input type="text" class="form-control" placeholder="search location"/>
+                
+          </div>
+
+
+          <div class="col-md-3">
+            <a href="#" class="search_property">Search Property</a>
+          </div>
+        </div>
+    </div>
+    </div>
+
+    <div id="tabs-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3">
+            <select name="language" id="language" class="selection_cls">
+              <option value="residential">Residential</option>
+              <option value="commercial">Commercial</option>
+              <option value="Plots">Plots</option>
+              <option value="pghostel">PG/HOSTEL</option>
+            </select>
+          </div>
+
+          <div class="col-md-3">
+            <select name="language" id="language" class="selection_cls">
+              <option value="commercial">VIllas</option>
+              <option value="residential">Independant house</option>
+              <option value="pghostel">Flats/Apartments</option>
+            </select>
+          </div>
+
+
+          <div class="col-md-3">
+            <input type="text" class="form-control" placeholder="search location"/>
+                
+          </div>
+
+
+          <div class="col-md-3">
+            <a href="#" class="search_property">Search Property</a>
+          </div>
+        </div>
+    </div>
+  </div> -->
+
+
+</div>
+</html>

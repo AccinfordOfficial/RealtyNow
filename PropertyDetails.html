@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Property Details</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+  
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <link href="https://use.fontawesome.com/releases/v5.0.6/css/all.css" rel="stylesheet">
+  <!-- Vendor CSS Files -->
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  
+
+  <link rel="stylesheet" href="assets/css/navtabs.css"/>
+ 
+  <link href="assets/vendor/mdb/css/mdb.min.css" rel="stylesheet"/>
+
+  <link href="assets/css/updated.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+ <style>
+ 
+  .form-control:focus {
+    box-shadow: none;
+    transition: all .1s linear;
+    border-color: #DA242B !important;
+    box-shadow: inset 0 0 0 1px #DA242B !important;
+}
+.badge-success {
+    background-color: #04AA6D !important;
+    color: #fff !important;
+}
+.badge-warning {
+    color: #212529 !important;
+    background-color: #ffc107 !important;
+}
+
+.btn-success1
+{
+  background-color: #DA242B!important;
+    color: #fff !important;
+}
+
+.btn-secondary1
+{
+  box-shadow: 0px 2px 8p #000 !important;
+  color: #000 important;
+}
+.btn
+{
+  text-transform: none !important;
+}
+.form-outline .form-control
+{
+  border:1px solid #ececec !important;
+}
+.navbar a:hover, .navbar .active, .navbar .active:focus, .navbar li:hover > a {
+    color: #da242b;
+}
+.btn-rounded
+{
+  border-radius:10rem !important;
+  font-size:12px !important;
+}
+#topbar {
+  background: #da242b;
+  color: #fff;
+  height: 40px;
+  font-size: 16px;
+  font-weight: 600;
+  z-index: 996;
+  transition: all 0.5s;
+}
+
+#topbar.topbar-scrolled {
+  top: -40px;
+}
+
+#topbar i {
+  padding-right: 6px;
+  line-height: 0;
+}
+
+
+ </style>
+ 
+ 
+</head>
+
+<body>
+
+  <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+  aria-hidden="true">
+  <div class="modal-dialog">
+    
+      <div class="modal-content">
+  
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <h6 class="modal-title" id="exampleModalLabel">Select Location</h6>
+          <button type="button" class="close" data-mdb-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+  
+        <!-- Modal body -->
+        <div class="modal-body px-11">
+
+          <div class='currentlocation'>
+            <a href="" class="pimap"><i class="bi bi-pin-map mr-4"></i> Select Current Location</a>
+          </div>
+
+          <div class="form-group">
+            <label for="sel1">Select City:</label>
+            <select class="form-control" id="sel1">
+              <option>Hyderabad</option>
+              <option>Bangalore</option>
+              <option>Chennai</option>
+              <option>Delhi</option>
+              <option>Mumbai</option>
+            </select>
+          </div>
+
+          <a href="#" class="Location_done">OK</a>
+        </div>
+  
+      
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ======= Header ======= -->
+  <header class="d-flex align-items-center justify-content-between">
+    <div class="container d-flex align-items-center justify-content-between">
+
+            <!-- ======= Top Bar ======= -->
+          <div id="topbar" class="d-flex align-items-center fixed-top">
+            <div
+              class="container d-flex align-items-center justify-content-center justify-content-md-between"
+            >
+              <div class="align-items-center d-none d-md-flex">
+                <i class="bi bi-envelope"></i> info@realtynow.in
+              </div>
+              <div class="d-flex align-items-center">
+                <i class="bi bi-phone"></i> Call us now +91-9963509329
+              </div>
+            </div>
+          </div>
+
+
+      
+
+      
+      
+    </div>
+
+
+
+  
+    </div>
+  </header><!-- End Header -->
+
+   <!-- ======= Header ======= -->
+   <header id="header" class="fixed-top">
+    <div class="container d-flex align-items-center justify-content-between">
+
+      <div class="d-flex align-items-center justify-content-center">
+        <a href="index.html" class="logo me-auto"><img src="assets/img/RealtyNowNewLogo.png" alt=""/></a>
+        <a  href="#" data-mdb-toggle="modal" data-mdb-target="#myModal" class="mb-0 smallfntt"><i class="bi bi-geo-alt"></i>Hyderabad, Telanagana, Ts</a>
+        
+      </div>
+      <!-- Uncomment below if you prefer to use an image logo -->
+      <!-- <h1 class="logo me-auto"><a href="index.html">Medicio</a></h1> -->
+
+      <nav id="navbar" class="navbar order-last order-lg-0">
+        <ul>
+          <li><a class="nav-link scrollto" href="index.html">Home</a></li>
+          <li><a class="nav-link scrollto" href="LoanAssistance.html">LOAN ASSISTANCE</a></li>
+          
+          <li class="dropdown">
+            <a href="#"
+              ><span>OUR SERVICES</span> <i class="bi bi-chevron-down"></i
+            ></a>
+            <ul>
+              <li class="dropdown">
+                <a href="#"
+                  ><span>Property Services</span>
+                  <i class="bi bi-chevron-right"></i
+                ></a>
+                <ul>
+                  <li><a href="Painting.html">Painting Services</a></li>
+                  <li><a href="CleaningServices.html">Interior Cleaning Services</a></li>
+                  <li><a href="Packers&Movers.html">Packers & Movers</a></li>
+                  <li><a href="HomeInteriors.html">Home Interiors</a></li>
+                  <li><a href="PlumbingSanitoring.html">Plumbing & Sanitory Services</a></li>
+                  <li><a href="ElectricalAppliances.html">Electrical & Appliances Service</a></li>
+                  <li><a href="HomeSanitizer.html">Home Sanitization</a></li>
+                </ul>
+              </li>
+              
+              
+              
+              
+              </li>
+              <li><a href="PropertyManagement.html">Property Managment</a></li>
+              <li class="dropdown">
+                <a href="#"
+                  ><span> Legal Services</span>
+                  <i class="bi bi-chevron-right"></i
+                ></a>
+                <ul>
+                  <li><a href="RentalAgreement.html">Rental Agreement</a></li>
+                  <li><a href="DocumentScrutiny.html">Documents Scrutiny</a></li>
+                  <li><a href="SaleAgreementDrafting.html">Sale Agreement Drafting</a></li>
+                  <li><a href="PropertyRegistration.html">Property Registration</a></li>
+                  
+                </ul>
+              </li>
+              
+              
+              
+            </ul>
+          </li>
+
+          <li><a class="nav-link scrollto" href="Contactus.html">Contact</a></li>
+          
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+      <!-- .navbar -->
+      <div class="d-flex justify-content-between align-content-center">
+
+        <div class="dropdown">
+          <a
+            class="dropdown-toggle"
+            href="#"
+           
+            id="dropdownMenuLink"
+            data-mdb-toggle="dropdown"
+            aria-expanded="false"
+          ><i class="bi bi-bell"><span class="badge badge-danger navbar-badge">3</span></i>
+           
+          </a>
+        
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+            <li><a class="dropdown-item px-1" href="Propertyshow.html">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/premiumhyd/c8.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">Your listing is approved</h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+            <li><a class="dropdown-item px-1" href="chat_app.html">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/slide/user2-160x160.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">Aiden Chavez <small><i>enquired about your listing</i></small></h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+            <li><a class="dropdown-item px-1" href="Bookings.html">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/premiumhyd/Rent_agreement.png" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">Status updated for <small><i>Rental agreement booking</i></small></h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+
+            <li><a class="dropdown-item px-1" href="#">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/slide/user8-128x128.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">John Doe <small><i>Posted on</i></small></h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+          </ul>
+        </div>
+        
+         
+
+            <a href="ListProperty.html" class="appointment-btn scrollto"><span class="d-none d-md-inline">List a Property</span>
+              <span class="badge badge-warning">Free</span>
+            </a>
+
+
+            <nav id="navbar" class="navbar order-last order-lg-0">
+              <ul>
+               
+               
+                <li class="dropdown">
+                  <a href="#" class="p-0"
+                    ><i class="bi bi-list sizechange"></i></i
+                  ></a>
+                  <ul class="downlone">
+                    </li>
+                    <li><a class="dropdown-item mb-1" href="AccountProfile.html">Account</a></li>
+                    <li><a class="dropdown-item mb-1" href="chat_app.html">chats</a></li>
+                    <li><a class="dropdown-item mb-1" href="ShortlistedProperty.html">Shortlisted Properties</a></li>
+                    <li><a class="dropdown-item mb-1" href="PropertyFollowers.html">Your Property Followers</a></li>
+                    <li><a class="dropdown-item mb-1" href="Bookings.html">Bookings</a></li>
+                    <li><a class="dropdown-item mb-1" href="blog.html">Realtynow Insights</a></li>
+                    <li><a class="dropdown-item mb-1" href="ReferrelBonus.html">Referral Bonus</a></li>
+                    <li><a class="dropdown-item mb-1" href="Careers.html">Careers</a></li>
+                    <li><a class="dropdown-item login_cls" href="index.html">Log Out <i class="bi bi-arrow-bar-right"></i></a></li>
+                   
+                
+                    </li>
+                  </ul>
+                </li>
+    
+               
+                
+              </ul>
+              
+            </nav>
+
+            <!-- <div class="dropdown mx-3">
+              <a
+                class="dropdown-toggle"
+                href="#"
+                role="button"
+                id="dropdownMenuLink"
+                data-mdb-toggle="dropdown"
+                aria-expanded="false"
+              >
+              <i class="bi bi-buildings sizechange"></i>
+              </a>
+            
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                <li><a class="dropdown-item mb-1" href="#">Notifications</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Account</a></li>
+                <li><a class="dropdown-item mb-1" href="#">chats</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Shortlist Properties</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Your Property Followers</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Bookings</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Realtynow Insights</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Referral Bonus</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Careers</a></li>
+                <li><a class="dropdown-item login_cls" href="#">Log Out <i class="bi bi-arrow-bar-right"></i></a></li>
+              </ul>
+            </div> -->
+        </div>
+      
+    </div>
+  </header>
+  <!-- End Header -->
+  
+  
+  <main id="main">
+
+    <!-- ======= Breadcrumbs ======= -->
+    <section id="breadcrumbs" class="breadcrumbs">
+      <div class="container">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blog.html">List a Property</a></li>
+        </ol>
+        <h5>List a Property for <span class="badge badge-warning">Free</span></h5>
+      </div>
+
+    </section><!-- End Breadcrumbs -->
+
+    <div class="container">
+                
+      <div class="boxdropshadow">
+          
+        <div class="d-flex justify-content-center flex-direction-column align-items-center">
+            <h5 class="my-2">Sell or Rent your <span class="text-danger">Property</span> for <span class="badge badge-success">Free</span> </h5>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer
+              took a galley of type and scrambled</p>
+        </div>
+
+        <div class="insideContent">
+         
+
+
+          <div class="radioncions pverygap border-1">
+
+                <div class="row">
+                  <h4 class="font-weight-bold my-4">Provide details about your Property</h4>
+
+                 
+
+
+                  <div class="onerent mb-4">
+                    
+                    <div class="one_title">
+                      <p class="mt-3 minwidth200">Property Type: </p>
+                    </div>
+                    <div class="d-flex justify-content-start alian-items-center ml-4">
+                      <button type="button" class="btn btn-success1 btn-rounded mx-2">Residential</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">Commercial</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">Plots</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">PG/Co-Living</button>
+                    </div>
+                  
+                </div>
+
+               
+
+                
+                <div class="onerent mb-4">
+                    
+                  <div class="one_title">
+                    <p class="mt-3 minwidth200">Category</p>
+                  </div>
+                  <div class="d-flex justify-content-start alian-items-center ml-4">
+                    <button type="button" class="btn btn-secondary1 btn-rounded mx-2">Villas</button>
+                    <button type="button" class="btn btn-secondary1 btn-rounded mx-2">Flats/Houses</button>
+                    <button type="button" class="btn btn-secondary1 btn-rounded mx-2">Independent House</button>
+                  </div>
+                
+              </div>
+
+             
+
+           
+
+                </div>
+              
+                <div class="row my-4">
+                  
+                  
+                    
+                  <div class="col-md-3">
+                    <div class="form-outline mb-4">
+                      <input type="text" id="form12" class="form-control" placeholder="Enter City" />
+                    </div>
+                  </div>
+
+                  <div class="col-md-3">
+                    <div class="form-outline mb-4">
+                      <input type="text" id="form12" class="form-control" placeholder="Enter Project Building Name" />
+                    </div>
+                  </div>
+
+                  <div class="col-md-3">
+                    <div class="form-outline mb-4">
+                      <input type="text" id="form12" class="form-control" placeholder="Enter Locality" />
+                    </div>
+                  </div>
+
+
+                  <div class="col-md-3">
+                    <div class="form-outline mb-4">
+                      <input type="text" id="form12" class="form-control" placeholder="Enter Price"/>
+                    </div>
+                  </div>
+
+
+                  <div class="col-md-3">
+                    <div class="form-outline mb-4">
+                      <input type="text" id="form12" class="form-control" placeholder="Enter Space in Sq/ft" />
+                    </div>
+                  </div>
+
+
+                  <div class="col-md-3">
+                    <div class="form-outline mb-4">
+                      <input type="text" id="form12" class="form-control" placeholder="Pincode" />
+                    </div>
+                  </div>
+
+                
+              
+                </div>
+
+
+                <div class="row">
+                  <h4 class="font-weight-bold my-4">Property Factors</h4>
+
+                  <div class="onerent mb-4">
+                    
+                      <div class="one_title">
+                        <p class="mt-3 minwidth200">Total Floors: </p>
+                      </div>
+                      <div class="d-flex justify-content-start alian-items-center ml-2">
+                        <button type="button" class="btn btn-success1 btn-rounded mx-2">1</button>
+                        <button type="button" class="btn btn-secondary1 btn-rounded mx-2">2</button>
+                        <button type="button" class="btn btn-secondary1 btn-rounded mx-2">3</button>
+                        <button type="button" class="btn btn-secondary1 btn-rounded mx-2">4</button>
+                        <button type="button" class="btn btn-secondary1 btn-rounded mx-2">5</button>
+                        <button type="button" class="btn btn-secondary1 btn-rounded mx-2">6</button>
+                        <button type="button" class="btn btn-secondary1 btn-rounded mx-2">7</button>
+                        <button type="button" class="btn btn-secondary1 btn-rounded mx-2">8</button>
+                        <button type="button" class="btn btn-secondary1 btn-rounded mx-2">9</button>
+                        <button type="button" class="btn btn-secondary1 btn-rounded mx-2">10+</button>
+                    
+                      </div>
+                    
+                  </div>
+
+                  <div class="onerent mb-4">
+                    
+                    <div class="one_title">
+                      <p class="mt-3 minwidth200">Floor Number: </p>
+                    </div>
+                    <div class="d-flex justify-content-start alian-items-center ml-2">
+                      <button type="button" class="btn btn-success1 btn-rounded mx-2">LB</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">UB</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">Ground</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">1</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">2</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">3</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">4</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">5+</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">9</button>
+                      
+                  
+                    </div>
+                  
+                  </div>
+
+                  <div class="onerent mb-4">
+                    
+                    <div class="one_title">
+                      <p class="mt-3 minwidth200">Facing: </p>
+                    </div>
+                    <div class="d-flex justify-content-start alian-items-center ml-2">
+                      <button type="button" class="btn btn-success1 btn-rounded mx-2">North East</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">South East</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">South</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">North</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">West</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">East</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">South Westt</button>
+            
+                    </div>
+                  
+                  </div>
+
+                  <div class="onerent mb-4">
+                    
+                    <div class="one_title">
+                      <p class="mt-3 minwidth200">Bed Rooms: </p>
+                    </div>
+                    <div class="d-flex justify-content-start alian-items-center ml-2">
+                      <button type="button" class="btn btn-success1 btn-rounded mx-2">1</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">2</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">3</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">4</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">5+</button>
+                    </div>
+                  
+                </div>
+
+               <div class="onerent mb-4">
+                    
+                    <div class="one_title">
+                      <p class="mt-3 minwidth200">Rest Rooms: </p>
+                    </div>
+                    <div class="d-flex justify-content-start alian-items-center ml-2">
+                      <button type="button" class="btn btn-success1 btn-rounded mx-2">1</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">2</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">3</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">4</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">5+</button>
+                    </div>
+                  
+                </div>
+
+                <div class="onerent mb-4">
+                    
+                  <div class="one_title">
+                    <p class="mt-3 minwidth200">Balconies: </p>
+                  </div>
+                  <div class="d-flex justify-content-start alian-items-center ml-2">
+                    <button type="button" class="btn btn-success1 btn-rounded mx-2">1</button>
+                    <button type="button" class="btn btn-secondary1 btn-rounded mx-2">2</button>
+                    <button type="button" class="btn btn-secondary1 btn-rounded mx-2">3</button>
+                  </div>
+                
+              </div>
+
+              
+              <div class="onerent mb-4">
+                    
+                <div class="one_title">
+                  <p class="mt-3 minwidth200">Furnished Status: </p>
+                </div>
+                <div class="d-flex justify-content-start alian-items-center ml-2">
+                  <button type="button" class="btn btn-success1 btn-rounded mx-2">Furnished</button>
+                  <button type="button" class="btn btn-secondary1 btn-rounded mx-2">Semi-Furnished</button>
+                  <button type="button" class="btn btn-secondary1 btn-rounded mx-2">Un-Furnished</button>
+                </div>
+              </div>
+
+              <div class="onerent mb-4">
+                    
+                <div class="one_title">
+                  <p class="mt-3 minwidth200">Land Status: </p>
+                </div>
+                <div class="d-flex justify-content-start alian-items-center mx-4">
+                  <div class="d-flex justify-content-md-between align-items-center">
+                      <div class="row">
+                        <div class="col-md-6">
+                          <label class="w-100px mt-2">Carpet Area</label>
+                        </div>
+                        <div class="col-md-6">
+                          <select class="form-control">
+                              <option>10Sq/ft</option>
+                              <option>20Sq/ft</option>
+                              <option>30Sq/ft</option>
+                              <option>40Sq/ft</option>
+                              <option>50Sq/ft</option>
+                          </select>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="d-flex justify-content-md-between align-items-center mx-4">
+                      <div class="row">
+                        <div class="col-md-6">
+                          <label class="w-100px mt-2">Super Area</label>
+                        </div>
+                        <div class="col-md-6">
+                          <select class="form-control">
+                              <option>10Sq/ft</option>
+                              <option>20Sq/ft</option>
+                              <option>30Sq/ft</option>
+                              <option>40Sq/ft</option>
+                              <option>50Sq/ft</option>
+                          </select>
+                        </div>
+                      </div>
+                    </div>
+                </div>
+              </div>
+
+
+              <div class="onerent mb-4">
+                    
+                <div class="one_title">
+                  <p class="mt-3 minwidth200">Possession Status: </p>
+                </div>
+                <div class="d-flex justify-content-start alian-items-center ml-2">
+                  <button type="button" class="btn btn-success1 btn-rounded mx-2">Under Construction</button>
+                  <button type="button" class="btn btn-secondary1 btn-rounded mx-2">Ready to Move</button>
+                </div>
+              </div>
+
+
+              <div class="row">
+                <h4 class="font-weight-bold my-4">Provide property Amenities</h4>
+
+                <div class="onerent col-md-6 mb-4">
+                  
+                    <div class="one_title">
+                      <p class="mt-3 minwidth200">Parking Place: </p>
+                    </div>
+                    <div class="d-flex justify-content-start alian-items-center ml-2">
+                      <button type="button" class="btn btn-success1 btn-rounded mx-2">Yes</button>
+                      <button type="button" class="btn btn-secondary1 btn-rounded mx-2">No</button>
+                    </div>
+                  
+                </div>
+
+
+                <div class="onerent col-md-6 mb-4">
+                  
+                  <div class="one_title">
+                    <p class="mt-3 minwidth200">Swimming: </p>
+                  </div>
+                  <div class="d-flex justify-content-start alian-items-center ml-2">
+                    <button type="button" class="btn btn-success1 btn-rounded mx-2">Yes</button>
+                    <button type="button" class="btn btn-secondary1 btn-rounded mx-2">No</button>
+                  </div>
+                
+              </div>
+
+              <div class="onerent col-md-6 mb-4">
+                  
+                <div class="one_title">
+                  <p class="mt-3 minwidth200">Balcony: </p>
+                </div>
+                <div class="d-flex justify-content-start alian-items-center ml-2">
+                  <button type="button" class="btn btn-success1 btn-rounded mx-2">Yes</button>
+                  <button type="button" class="btn btn-secondary1 btn-rounded mx-2">No</button>
+                </div>
+              
+            </div>
+
+            <div class="onerent col-md-6 mb-4">
+                  
+              <div class="one_title">
+                <p class="mt-3 minwidth200">Play Ground: </p>
+              </div>
+              <div class="d-flex justify-content-start alian-items-center ml-2">
+                <button type="button" class="btn btn-success1 btn-rounded mx-2">Yes</button>
+                <button type="button" class="btn btn-secondary1 btn-rounded mx-2">No</button>
+              </div>
+            
+          </div>
+
+          <div class="onerent col-md-6 mb-4">
+                  
+            <div class="one_title">
+              <p class="mt-3 minwidth200">Terrace: </p>
+            </div>
+            <div class="d-flex justify-content-start alian-items-center ml-2">
+              <button type="button" class="btn btn-success1 btn-rounded mx-2">Yes</button>
+              <button type="button" class="btn btn-secondary1 btn-rounded mx-2">No</button>
+            </div>
+          
+        </div>
+
+        <div class="onerent col-md-6 mb-4">
+                  
+          <div class="one_title">
+            <p class="mt-3 minwidth200">Sellar Place: </p>
+          </div>
+          <div class="d-flex justify-content-start alian-items-center ml-2">
+            <button type="button" class="btn btn-success1 btn-rounded mx-2">Yes</button>
+            <button type="button" class="btn btn-secondary1 btn-rounded mx-2">No</button>
+          </div>
+        
+      </div>
+
+
+              
+              <div class="onerent mb-4">
+                  
+                <div class="one_title">
+                  <p class="mt-3 minwidth200">Property Type: </p>
+                </div>
+                <div class="d-flex justify-content-start alian-items-center ml-4">
+                  <button type="button" class="btn btn-success1 btn-rounded mx-2">Apartment</button>
+                  <button type="button" class="btn btn-secondary1 btn-rounded mx-2">Villas</button>
+                  <button type="button" class="btn btn-secondary1 btn-rounded mx-2">Plot</button>
+                  <button type="button" class="btn btn-secondary1 btn-rounded mx-2">Builder</button>
+                  <button type="button" class="btn btn-secondary1 btn-rounded mx-2">Independent House</button>
+                </div>
+              
+            </div>
+
+              </div>
+
+
+
+
+                 
+
+                
+             
+
+                </div>
+
+
+                <div class="row">
+                  <h4 class="font-weight-bold my-4">Upload Property Related Photos</h4>
+
+                  <div class="UploadPicsSection">
+                      <div class="picsfiles">
+                          <div class="row">
+                              <div class="col-md-6 p-4">
+                                <h6 class="mt-1">Upload Images:</h6>
+
+                                <div class="imagesSpace">
+                                    <div class="d-flex flex-direction-column justify-content-center align-items-center">
+                                      <i class="bi bi-cloud-upload f25"></i>
+                                      <p class="f12">Drag a files here or <span class="text-danger">Browse</span> to upload a file.</p>
+                                      <p class="text-italic">Supported files types: .jpg, .png. pdf, etc.</p>
+                                    </div>
+
+                                    <div class="row my-4">
+                                      <div class="col">
+                                        <a href="assets/img/premiumhyd/up1.png">
+                                          <img src="assets/img/premiumhyd/up1.png" class="imgsmall"/>
+                                          <i class="bi bi-x-circle-fill closebi"></i>
+                                        </a>
+                                      </div>
+
+                                      <div class="col">
+                                        <a href="assets/img/premiumhyd/up2.png">
+                                        <img src="assets/img/premiumhyd/up2.png" class="imgsmall"/>
+                                        <i class="bi bi-x-circle-fill closebi"></i>
+                                      </a>
+                                    </div>
+
+                                    <div class="col">
+                                      <a href="assets/img/premiumhyd/up3.png">
+                                      <img src="assets/img/premiumhyd/up3.png" class="imgsmall"/>
+                                      <i class="bi bi-x-circle-fill closebi"></i>
+                                    </a>
+                                  </div>
+
+                                  <div class="col">
+                                    <a href="assets/img/premiumhyd/up4.png">
+                                    <img src="assets/img/premiumhyd/up4.png" class="imgsmall"/>
+                                    <i class="bi bi-x-circle-fill closebi"></i>
+                                  </a>
+                                </div>
+
+                                <div class="col">
+                                  <a href="assets/img/premiumhyd/up5.png">
+                                  <img src="assets/img/premiumhyd/up5.png" class="imgsmall"/>
+                                  <i class="bi bi-x-circle-fill closebi"></i>
+                                </a>
+                              </div>
+
+                              
+                                    </div>
+                                </div>
+                              </div>
+
+                              <div class="col-md-6 p-4">
+                                <h6 class="mt-1">Upload Videos:</h6>
+
+                                <div class="imagesSpace">
+                                  <div class="d-flex flex-direction-column justify-content-center align-items-center">
+                                    <i class="bi bi-cloud-upload f25"></i>
+                                    <p class="f12">Drag a files here or <span class="text-danger">Browse</span> to upload a video file.</p>
+                                    <p class="text-italic">Supported files types: .avi, .mp4. .ico etc.</p>
+                                  </div>
+
+                                  <div class="row my-4">
+                                    <div class="col">
+                                      <a href="assets/img/premiumhyd/up1.png">
+                                        <i class="bi bi-play-circle-fill playbtn"></i>
+                                        <img src="assets/img/premiumhyd/up1.png" class="imgsmall"/>
+                                        <i class="bi bi-x-circle-fill closebi"></i>
+                                        
+                                      </a>
+                                    </div>
+
+                                    <div class="col">
+                                      <a href="assets/img/premiumhyd/up2.png">
+                                        <i class="bi bi-play-circle-fill playbtn"></i>
+                                      <img src="assets/img/premiumhyd/up2.png" class="imgsmall"/>
+                                      <i class="bi bi-x-circle-fill closebi"></i>
+                                    </a>
+                                  </div>
+
+                                  <div class="col">
+                                    <a href="assets/img/premiumhyd/up3.png">
+                                      <i class="bi bi-play-circle-fill playbtn"></i>
+                                    <img src="assets/img/premiumhyd/up3.png" class="imgsmall"/>
+                                    <i class="bi bi-x-circle-fill closebi"></i>
+                                  </a>
+                                </div>
+
+                                <div class="col">
+                                  <a href="assets/img/premiumhyd/up4.png">
+                                    <i class="bi bi-play-circle-fill playbtn"></i>
+                                  <img src="assets/img/premiumhyd/up4.png" class="imgsmall"/>
+                                  <i class="bi bi-x-circle-fill closebi"></i>
+                                </a>
+                              </div>
+
+                              <div class="col">
+                                <a href="assets/img/premiumhyd/up5.png">
+                                  <i class="bi bi-play-circle-fill playbtn"></i>
+                                <img src="assets/img/premiumhyd/up5.png" class="imgsmall"/>
+                                <i class="bi bi-x-circle-fill closebi"></i>
+                              </a>
+                            </div>
+
+                            
+                                  </div>
+                              </div>
+                              </div>
+                        </div>
+                      </div>
+                  </div>
+                </div>
+
+                <div class="row my-4">
+                  <div class="col-md-3 d-flex justify-content-end align-items-center">
+                    <div class="form-outline mb-4">
+                     <a href="PropertyListingPreview.html"><button type="button" class="btn btn-danger btn-lg" role="button" aria-pressed="true">Finish</button></a>
+                    </div>
+                  </div>
+                </div>
+
+
+                </div>
+                
+            
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <section id="playstore" class="playstore">
+      <div class="playstorebanner">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="postionsome">
+              <img src="assets/img/premiumhyd/playone.png" class="img-fluid"/>
+            </div>
+          </div>
+
+          <div class="col-md-6 p-4">
+              <div class="innerWay">
+                
+                <p class="text-white font30">Download <img src="assets/img/premiumhyd/realtyred2.png"/> <br/>
+                  App On Your Phone.
+                </p>
+
+                <p class="text-white">Download our Fast and secure Apps on your Phone for Easy bookings & Tracking them.! Happy Journey :)</p>
+
+                <div class="my-4 d-flex justify-content-start align-items-center">
+                 <a href="https://play.google.com/store/games?pli=1" target="_blank"> <img src="assets/img/premiumhyd/google.png" class="borderwhite"/></a>
+                 <a href="https://www.apple.com/in/app-store/" target="_blank"><img src="assets/img/premiumhyd/apple.png" class="borderwhite"/>
+                </div>
+              </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+  </main><!-- End #main -->
+
+  
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/mdb/js/mdb.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/vendor/mdb/js/mdb.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.4/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

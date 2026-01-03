@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Inner Page - Flexor Bootstrap Template</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+ 
+  <!-- Favicons --><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  
+
+  <script type="text/javascript" src="https://code.jquery.com/jquery-1.12.0.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-0mSbJDEHialfmuBBQP6A4Qrprq5OVfW37PRR3j5ELqxss1yVqOtnepnHVP9aJ7xS" crossorigin="anonymous"></script>
+
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/updated.css" rel="stylesheet">
+
+  <style>
+    .vertical-tab{
+    font-family: 'Poppins', sans-serif;
+    padding: 20px;
+    border-radius: 0;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+    display: table;
+}
+.vertical-tab .nav-tabs{
+    display: table-cell;
+    width: 25%;
+    min-width: 25%;
+    border: none;
+    vertical-align: top;
+}
+.vertical-tab .nav-tabs li{ float: none; }
+.vertical-tab .nav-tabs li a{
+    color: #222;
+    background: #f5f5f5;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18px;
+    text-transform: capitalize;
+    text-align: center;
+    padding: 10px;
+    margin: 0 10px 10px 0;
+    border-radius: 10px;
+    border: none;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+    transition: all 0.3s ease 0s;
+}
+.vertical-tab .nav-tabs li a:hover,
+.vertical-tab .nav-tabs li.active a,
+.vertical-tab .nav-tabs li.active a:hover{
+    color: #fff;
+    background: #f5f5f5;
+    border: none;
+}
+.vertical-tab .nav-tabs li a:before{
+    content: '';
+    background-color: #222;
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+    transform: translateY(50px) scale(0.5);
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    transition: all 0.3s ease 0s;
+}
+.vertical-tab .nav-tabs li a:hover:before,
+.vertical-tab .nav-tabs li.active a:before,
+.vertical-tab .nav-tabs li.active a:hover:before{
+    transform: translateY(0) scale(1);
+}
+.vertical-tab .tab-content{
+    color: #222;
+    background: #fff;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    line-height: 23px;
+    padding: 15px 15px 10px 15px;
+    box-shadow: 0 3px 7px rgba(0,0,0,0.15);
+    border-radius: 20px;
+    display: table-cell;
+}
+.vertical-tab .tab-content h3{
+    color: #222;
+    font-size: 20px;
+    font-weight: 600;
+    text-transform: capitalize;
+    margin: 0 0 4px;
+}
+@media only screen and (max-width: 479px){
+    .vertical-tab{
+        padding: 15px;
+        margin: 0;
+    }
+    .vertical-tab .nav-tabs{
+        width: 100%;
+        padding: 0;
+        margin: 0 0 10px;
+        display: block;
+    }
+    .vertical-tab .nav-tabs li a{ margin-right: 0; }
+    .vertical-tab .tab-content{
+        font-size: 14px;
+        margin-top: 0;
+        display: block;
+    }
+    .vertical-tab .tab-content h3{ font-size: 18px; }
+}
+  </style>
+
+  
+  ======================================================== -->
+</head>
+
+<body>
+
+  <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+  aria-hidden="true">
+  <div class="modal-dialog">
+    
+      <div class="modal-content">
+  
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <h6 class="modal-title" id="exampleModalLabel">Select Location</h6>
+          <button type="button" class="close" data-mdb-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+  
+        <!-- Modal body -->
+        <div class="modal-body px-11">
+
+          <div class='currentlocation'>
+            <a href="" class="pimap"><i class="bi bi-pin-map mr-4"></i> Select Current Location</a>
+          </div>
+
+          <div class="form-group">
+            <label for="sel1">Select City:</label>
+            <select class="form-control" id="sel1">
+              <option>Hyderabad</option>
+              <option>Bangalore</option>
+              <option>Chennai</option>
+              <option>Delhi</option>
+              <option>Mumbai</option>
+            </select>
+          </div>
+
+          <a href="#" class="Location_done">OK</a>
+        </div>
+  
+      
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ======= Header ======= -->
+  <header class="d-flex align-items-center justify-content-between">
+    <div class="container d-flex align-items-center justify-content-between">
+
+            <!-- ======= Top Bar ======= -->
+          <div id="topbar" class="d-flex align-items-center fixed-top">
+            <div
+              class="container d-flex align-items-center justify-content-center justify-content-md-between"
+            >
+              <div class="align-items-center d-none d-md-flex">
+                <i class="bi bi-envelope"></i> info@realtynow.in
+              </div>
+              <div class="d-flex align-items-center">
+                <i class="bi bi-phone"></i> Call us now +91-9963509329
+              </div>
+            </div>
+          </div>
+
+
+      
+
+      
+      
+    </div>
+
+
+
+  
+    </div>
+  </header><!-- End Header -->
+
+   <!-- ======= Header ======= -->
+   <header id="header" class="fixed-top">
+    <div class="container d-flex align-items-center justify-content-between">
+
+      <div class="d-flex align-items-center justify-content-center">
+        <a href="index.html" class="logo me-auto"><img src="assets/img/RealtyNowNewLogo.png" alt=""/></a>
+        <a  href="#" data-mdb-toggle="modal" data-mdb-target="#myModal" class="mb-0 smallfntt"><i class="bi bi-geo-alt"></i>Hyderabad, Telanagana, Ts</a>
+        
+      </div>
+      <!-- Uncomment below if you prefer to use an image logo -->
+      <!-- <h1 class="logo me-auto"><a href="index.html">Medicio</a></h1> -->
+
+      <nav id="navbar" class="navbar order-last order-lg-0">
+        <ul>
+          <li><a class="nav-link scrollto" href="index.html">Home</a></li>
+          <li><a class="nav-link scrollto" href="LoanAssistance.html">LOAN ASSISTANCE</a></li>
+          
+          <li class="dropdown">
+            <a href="#"
+              ><span>OUR SERVICES</span> <i class="bi bi-chevron-down"></i
+            ></a>
+            <ul>
+              <li class="dropdown">
+                <a href="#"
+                  ><span>Property Services</span>
+                  <i class="bi bi-chevron-right"></i
+                ></a>
+                <ul>
+                  <li><a href="Painting.html">Painting Services</a></li>
+                  <li><a href="CleaningServices.html">Interior Cleaning Services</a></li>
+                  <li><a href="Packers&Movers.html">Packers & Movers</a></li>
+                  <li><a href="HomeInteriors.html">Home Interiors</a></li>
+                  <li><a href="PlumbingSanitoring.html">Plumbing & Sanitory Services</a></li>
+                  <li><a href="ElectricalAppliances.html">Electrical & Appliances Service</a></li>
+                  <li><a href="HomeSanitizer.html">Home Sanitization</a></li>
+                </ul>
+              </li>
+              
+              
+              
+              
+              </li>
+              <li><a href="PropertyManagement.html">Property Managment</a></li>
+              <li class="dropdown">
+                <a href="#"
+                  ><span> Legal Services</span>
+                  <i class="bi bi-chevron-right"></i
+                ></a>
+                <ul>
+                  <li><a href="RentalAgreement.html">Rental Agreement</a></li>
+                  <li><a href="DocumentScrutiny.html">Documents Scrutiny</a></li>
+                  <li><a href="SaleAgreementDrafting.html">Sale Agreement Drafting</a></li>
+                  <li><a href="PropertyRegistration.html">Property Registration</a></li>
+                  
+                </ul>
+              </li>
+              
+              
+              
+            </ul>
+          </li>
+
+          <li><a class="nav-link scrollto" href="Contactus.html">Contact</a></li>
+          
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+      <!-- .navbar -->
+      <div class="d-flex justify-content-between align-content-center">
+
+        <div class="dropdown">
+          <a
+            class="dropdown-toggle"
+            href="#"
+           
+            id="dropdownMenuLink"
+            data-mdb-toggle="dropdown"
+            aria-expanded="false"
+          ><i class="bi bi-bell"><span class="badge badge-danger navbar-badge">3</span></i>
+           
+          </a>
+        
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+            <li><a class="dropdown-item px-1" href="Propertyshow.html">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/premiumhyd/c8.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">Your listing is approved</h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+            <li><a class="dropdown-item px-1" href="chat_app.html">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/slide/user2-160x160.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">Aiden Chavez <small><i>enquired about your listing</i></small></h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+            <li><a class="dropdown-item px-1" href="Bookings.html">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/premiumhyd/Rent_agreement.png" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">Status updated for <small><i>Rental agreement booking</i></small></h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+
+            <li><a class="dropdown-item px-1" href="#">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/slide/user8-128x128.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">John Doe <small><i>Posted on</i></small></h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+          </ul>
+        </div>
+        
+         
+
+            <a href="ListProperty.html" class="appointment-btn scrollto"><span class="d-none d-md-inline">List a Property</span>
+              <span class="badge badge-warning">Free</span>
+            </a>
+
+
+            <nav id="navbar" class="navbar order-last order-lg-0">
+              <ul>
+               
+               
+                <li class="dropdown">
+                  <a href="#" class="p-0"
+                    ><i class="bi bi-list sizechange"></i></i
+                  ></a>
+                  <ul class="downlone">
+                    </li>
+                    <li><a class="dropdown-item mb-1" href="AccountProfile.html">Account</a></li>
+                    <li><a class="dropdown-item mb-1" href="chat_app.html">chats</a></li>
+                    <li><a class="dropdown-item mb-1" href="ShortlistedProperty.html">Shortlisted Properties</a></li>
+                    <li><a class="dropdown-item mb-1" href="PropertyFollowers.html">Your Property Followers</a></li>
+                    <li><a class="dropdown-item mb-1" href="Bookings.html">Bookings</a></li>
+                    <li><a class="dropdown-item mb-1" href="blog.html">Realtynow Insights</a></li>
+                    <li><a class="dropdown-item mb-1" href="ReferrelBonus.html">Referral Bonus</a></li>
+                    <li><a class="dropdown-item mb-1" href="Careers.html">Careers</a></li>
+                    <li><a class="dropdown-item login_cls" href="index.html">Log Out <i class="bi bi-arrow-bar-right"></i></a></li>
+                   
+                
+                    </li>
+                  </ul>
+                </li>
+    
+               
+                
+              </ul>
+              
+            </nav>
+
+            <!-- <div class="dropdown mx-3">
+              <a
+                class="dropdown-toggle"
+                href="#"
+                role="button"
+                id="dropdownMenuLink"
+                data-mdb-toggle="dropdown"
+                aria-expanded="false"
+              >
+              <i class="bi bi-buildings sizechange"></i>
+              </a>
+            
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                <li><a class="dropdown-item mb-1" href="#">Notifications</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Account</a></li>
+                <li><a class="dropdown-item mb-1" href="#">chats</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Shortlist Properties</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Your Property Followers</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Bookings</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Realtynow Insights</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Referral Bonus</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Careers</a></li>
+                <li><a class="dropdown-item login_cls" href="#">Log Out <i class="bi bi-arrow-bar-right"></i></a></li>
+              </ul>
+            </div> -->
+        </div>
+      
+    </div>
+  </header>
+  <!-- End Header -->
+
+  <main id="main">
+
+    <!-- ======= Breadcrumbs ======= -->
+    <section id="breadcrumbs" class="breadcrumbs">
+      <div class="container">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li>Inner Page</li>
+        </ol>
+        <h2>Inner Page</h2>
+      </div>
+    </section><!-- End Breadcrumbs -->
+
+    <section class="inner-page pt-3">
+      <div class="container">
+          <div class="total_tabs">
+            <div class="container">
+              <div class="row">
+                  <div class="col-md-6">
+                      <div class="vertical-tab" role="tabpanel">
+                          <!-- Nav tabs -->
+                          <ul class="nav nav-tabs" role="tablist">
+                              <li role="presentation" class="active"><a href="#Section1" aria-controls="home" role="tab" data-toggle="tab">Section 1</a></li>
+                              <li role="presentation"><a href="#Section2" aria-controls="profile" role="tab" data-toggle="tab">Section 2</a></li>
+                              <li role="presentation"><a href="#Section3" aria-controls="messages" role="tab" data-toggle="tab">Section 3</a></li>
+                          </ul>
+                          <!-- Tab panes -->
+                          <div class="tab-content tabs">
+                              <div role="tabpanel" class="tab-pane fade in active" id="Section1">
+                                  <h3>Section 1</h3>
+                                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce semper, magna a ultricies volutpat, mi eros viverra massa, vitae consequat nisi justo in tortor. Proin accumsan felis ac felis dapibus, non iaculis mi varius, mi eros viverra massa.</p>
+                              </div>
+                              <div role="tabpanel" class="tab-pane fade" id="Section2">
+                                  <h3>Section 2</h3>
+                                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce semper, magna a ultricies volutpat, mi eros viverra massa, vitae consequat nisi justo in tortor. Proin accumsan felis ac felis dapibus, non iaculis mi varius, mi eros viverra massa.</p>
+                              </div>
+                              <div role="tabpanel" class="tab-pane fade" id="Section3">
+                                  <h3>Section 3</h3>
+                                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce semper, magna a ultricies volutpat, mi eros viverra massa, vitae consequat nisi justo in tortor. Proin accumsan felis ac felis dapibus, non iaculis mi varius, mi eros viverra massa.</p>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+          </div>
+      </div>
+    </section>
+
+  </main><!-- End #main -->
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row">
+          <div class="col col-xs-12">
+            <div class="footer-info">
+              <h3><img src="assets/img/RealtyNowNewLogo.png" style="width:240px;"/></h3>
+              <p class="text-dark">
+                Plot no.19, Road no:2B <br />
+                Chandrapuri Colony, LB Nagar, <br/>
+                Hyderabad - 500074<br /><br />
+                <strong class="text-dark">Phone:</strong> +91 94942 30774<br />
+                <strong class="text-dark">Email:</strong> info@realtynow.in<br />
+              </p>
+              <div class="social-links mt-3">
+                <a href="#" class="twitter">
+                  <i class="bx bxl-twitter"></i>
+                </a>
+                <a href="#" class="facebook"
+                  ><i class="bx bxl-facebook"></i
+                ></a>
+                <a href="#" class="instagram"
+                  ><i class="bx bxl-instagram"></i
+                ></a>
+               
+                <a href="#" class="linkedin"
+                  ><i class="bx bxl-linkedin"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col col-xs-12 footer-links">
+            <h4>QUICK SEARCH</h4>
+            <ul>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="#">Properties in Banglore</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="#">Properties in Hyderabad</a>
+              </li>
+             
+              
+            </ul>
+          </div>
+
+          <div class="col col-xs-12 footer-links">
+            <h4>Property Services</h4>
+            <ul>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="Packers&Movers.html">Packers & Movers</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="Painting.html">Painting Service</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="CleaningServices.html">Cleaning Service</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="HomeSanitizer.html">Home Sanitization</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="HomeInteriors.html">Home Interiors</a>
+              </li>
+
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="ElectricalAppliances.html">Electrical & Appliances Service</a>
+              </li>
+
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="PlumbingSanitoring.html">Plumbing & Sanitary</a>
+              </li>
+
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="PropertyManagement.html">Property Management</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col col-xs-12 footer-links">
+            <h4>Legal Services</h4>
+            <ul>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="RentalAgreement.html">Rental Agreement</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="DocumentScrutiny.html">Document Scrutiny</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="SaleAgreementDrafting.html">Sale Agreement Drafting</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="PropertyRegistration.html">Property Registration</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="LoanAssistance.html">Loan Assistance</a>
+              </li>
+
+            
+            </ul>
+          </div>
+
+
+          <div class="col col-xs-12 footer-newsletter">
+            <h4>Our Newsletter</h4>
+            <p class="text-dark">
+              Subscribe to our newsletter and be the first to know about our latest news, updates, and special offers!
+            </p>
+            <form action="" method="post">
+              <input type="email" name="email" placeholder="Email Id" />
+            </form>
+            <a href="#" class="btn-danger bg-danger text-whte p-2 m-1">Subscribe</a>
+          </div> 
+
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="copyright">
+        &copy; Copyright <strong><span>Realtynow.in</span></strong
+        >. All Rights Reserved
+      </div>
+      <div class="credits">
+        
+        Designed by <a href="https://bootstrapmade.com/">Accinford Pvt Ltd</a>
+      </div>
+    </div>
+  </footer>
+<!-- End Footer -->
+
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Realtynow CRM</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800,900"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="wrapper d-flex align-items-stretch">
+      <nav id="sidebar">
+        <div class="custom-menu">
+          <button type="button" id="sidebarCollapse" class="btn btn-primary">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Toggle Menu</span>
+          </button>
+        </div>
+        <div class="p-4">
+          <h5 class="text-white">
+             <a href="../index.html" class="logo"
+              ><img src="../assets/img/RealtyNowNewLogo_white.png"
+            /></a>
+          </h5>
+          <ul class="list-unstyled components mb-5">
+            <li>
+              <a href="../AgentCRM/Dashboard.html" class="px-3"
+                ><span class="fa fa-home mr-3"></span> DASHBOARD</a
+              >
+            </li>
+            <li>
+              <a href="../AgentCRM/Profile.html" class="px-3"
+                ><span class="fa fa-user mr-3"></span> PROFILE</a
+              >
+            </li>
+
+            <li>
+              <a href="../AgentCRM/MyLeads.html" class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span> MY LEADS</a
+              >
+            </li>
+            <li>
+              <a href="../AgentCRM/MyListings.html" class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span> MY LISTINGS</a
+              >
+            </li>
+            <li class="active">
+              <a href="../AgentCRM/RealtynowListings.html" class="px-3"
+                ><span class="fa fa-suitcase mr-3"></span> REALTYNOW
+                LISTINGS</a
+              >
+            </li>
+
+            <li>
+              <a href="../AgentCRM/Reports.html" class="px-3"
+                ><span class="fa fa-file mr-3"></span> REPORTS</a
+              >
+            </li>
+
+            <li>
+              <a href="../AgentCRM/Payment.html" class="px-3"
+                ><span class="fa fa-money mr-3"></span> PAYMENT</a
+              >
+            </li>
+
+            <li>
+              <a href="../AgentCRM/ListProperty.html" class="px-3"
+                ><span class="fa fa-money mr-3"></span> LIST A PROPERTY</a
+              >
+            </li>
+          </ul>
+          <!-- <div class="mb-5">
+						<h3 class="h6 mb-3">Subscribe for newsletter</h3>
+						<form action="#" class="subscribe-form">
+	            <div class="form-group d-flex">
+	            	<div class="icon"><span class="icon-paper-plane"></span></div>
+	              <input type="text" class="form-control" placeholder="Enter Email Address">
+	            </div>
+	          </form>
+					</div> -->
+        </div>
+      </nav>
+
+      <!-- Page Content  -->
+      <div id="content" class="p-4 p-md-5 pt-5">
+        <div class="container-fluid">
+          <h2 class="mb-4">REALTYNOW LISTINGS</h2>
+
+          <div class="card p-4">
+            <div class="row">
+              <div class="col-md-8">
+                <div class="container">
+                  <div class="row mt-4">
+                    <div class="col-md-3">
+                      <select
+                        name="language"
+                        id="language"
+                        class="form-control border"
+                      >
+                        <option value="residential">Residential</option>
+                        <option value="commercial">Commercial</option>
+                        <option value="Plots">Plots</option>
+                        <option value="pghostel">PG/HOSTEL</option>
+                      </select>
+                    </div>
+
+                    <div class="col-md-3">
+                      <select
+                        name="language"
+                        id="language"
+                        class="form-control border"
+                      >
+                        <option value="commercial">VIllas</option>
+                        <option value="residential">Independant house</option>
+                        <option value="pghostel">Flats/Apartments</option>
+                      </select>
+                    </div>
+
+                    <div class="col-md-3">
+                      <input
+                        type="text"
+                        class="form-control border"
+                        placeholder="search location"
+                      />
+                      <!-- <select name="language" id="language" class="selection_cls">
+                        <option value="commercial">Select Location</option>
+                        <option value="residential">Banglore</option>
+                        <option value="pghostel">Hyderabad</option>
+                        <option value="pghostel">Chennai</option>
+                      </select> -->
+                    </div>
+
+                    <div class="col-md-3">
+                      <a href="PropertiesView.html" class="px-1 btn btn-danger"
+                        >Search Property</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="sideone my-4">
+                  <div class="select1">
+                    <select class="form-control border">
+                      <option>Listed by</option>
+                      <option>Realtynow</option>
+                      <option>Franchise</option>
+                    </select>
+                  </div>
+                  <div class="select1">
+                    <select class="form-control border">
+                      <option>Projects</option>
+                      <option>Properties</option>
+                    </select>
+                  </div>
+
+                  <div class="select1">
+                    <i class="fa fa-filter fx-2" data-toggle="modal" data-target="#deepfilter"></i>
+
+                    <div class="modal" id="deepfilter">
+                      <div class="modal-dialog">
+                        <div class="modal-content">
+                    
+                          <!-- Modal Header -->
+                          <div class="modal-header">
+                            <h4 class="modal-title">Deep Filters</h4>
+                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                          </div>
+                    
+                          <!-- Modal body -->
+                          <div class="modal-body p-4">
+                            <div class="row">
+                              <div class="col-md-12">
+                                
+
+                                <div
+                                  class="d-flex justify-content-between align-items-center"
+                                >
+                                  <h6 class="mb-3">Filters</h6>
+
+                                  <a href="#" class="text-danger mb-3">Reset</a>
+                                </div>
+
+                                <div
+                                  class="panel-group"
+                                  id="accordion"
+                                  role="tablist"
+                                  aria-multiselectable="true"
+                                >
+                                  <div class="panel panel-default">
+                                    <div
+                                      class="panel-heading"
+                                      role="tab"
+                                      id="headingOne"
+                                    >
+                                      <h4 class="panel-title">
+                                        <a
+                                          role="button"
+                                          data-toggle="collapse"
+                                          data-parent="#accordion"
+                                          href="#collapseOne"
+                                          aria-expanded="true"
+                                          aria-controls="collapseOne"
+                                        >
+                                          BHK Type
+                                        </a>
+                                      </h4>
+                                    </div>
+                                    <div
+                                      id="collapseOne"
+                                      class="panel-collapse collapse in"
+                                      role="tabpanel"
+                                      aria-labelledby="headingOne"
+                                    >
+                                      <div class="panel-body">
+                                        <div class="p-3 boxdrops">
+                                          <div class="radioicons">
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                1 RK
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                1BHK
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                2BHK
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                3BHK
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                4BHK +
+                                              </label>
+                                            </div>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="panel panel-default">
+                                    <div
+                                      class="panel-heading"
+                                      role="tab"
+                                      id="headingTwo"
+                                    >
+                                      <h4 class="panel-title">
+                                        <a
+                                          class="collapsed"
+                                          role="button"
+                                          data-toggle="collapse"
+                                          data-parent="#accordion"
+                                          href="#collapseTwo"
+                                          aria-expanded="false"
+                                          aria-controls="collapseTwo"
+                                        >
+                                          Construction Status
+                                        </a>
+                                      </h4>
+                                    </div>
+                                    <div
+                                      id="collapseTwo"
+                                      class="panel-collapse collapse"
+                                      role="tabpanel"
+                                      aria-labelledby="headingTwo"
+                                    >
+                                      <div class="panel-body">
+                                        <div class="p-3 boxdrops">
+                                          <div class="radioicons">
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                New Launch
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Under Construction
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Ready to Move
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Re-Sale
+                                              </label>
+                                            </div>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="panel panel-default">
+                                    <div
+                                      class="panel-heading"
+                                      role="tab"
+                                      id="headingThree"
+                                    >
+                                      <h4 class="panel-title">
+                                        <a
+                                          class="collapsed"
+                                          role="button"
+                                          data-toggle="collapse"
+                                          data-parent="#accordion"
+                                          href="#collapseThree"
+                                          aria-expanded="false"
+                                          aria-controls="collapseThree"
+                                        >
+                                          Age of Building
+                                        </a>
+                                      </h4>
+                                    </div>
+                                    <div
+                                      id="collapseThree"
+                                      class="panel-collapse collapse"
+                                      role="tabpanel"
+                                      aria-labelledby="headingThree"
+                                    >
+                                      <div class="panel-body">
+                                        <div class="p-3 boxdrops">
+                                          <div class="radioicons">
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                1+ Yrs
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                3+ Yrs
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                5+ Yrs
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                10+ Yrs
+                                              </label>
+                                            </div>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+
+                                  <div class="panel panel-default">
+                                    <div
+                                      class="panel-heading"
+                                      role="tab"
+                                      id="collapseFour"
+                                    >
+                                      <h4 class="panel-title">
+                                        <a
+                                          class="collapsed"
+                                          role="button"
+                                          data-toggle="collapse"
+                                          data-parent="#accordion"
+                                          href="#collapseFour"
+                                          aria-expanded="false"
+                                          aria-controls="collapseThree"
+                                        >
+                                          Parking
+                                        </a>
+                                      </h4>
+                                    </div>
+                                    <div
+                                      id="collapseFour"
+                                      class="panel-collapse collapse"
+                                      role="tabpanel"
+                                      aria-labelledby="collapseFour"
+                                    >
+                                      <div class="panel-body">
+                                        <div class="p-3 boxdrops">
+                                          <div class="radioicons">
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                No Parking
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Covered Parking
+                                              </label>
+                                            </div>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+
+                                  <div class="panel panel-default">
+                                    <div
+                                      class="panel-heading"
+                                      role="tab"
+                                      id="collapseFive"
+                                    >
+                                      <h4 class="panel-title">
+                                        <a
+                                          class="collapsed"
+                                          role="button"
+                                          data-toggle="collapse"
+                                          data-parent="#accordion"
+                                          href="#collapseFive"
+                                          aria-expanded="false"
+                                          aria-controls="collapseThree"
+                                        >
+                                          By Budget
+                                        </a>
+                                      </h4>
+                                    </div>
+                                    <div
+                                      id="collapseFive"
+                                      class="panel-collapse collapse"
+                                      role="tabpanel"
+                                      aria-labelledby="collapseFour"
+                                    >
+                                      <div class="panel-body">
+                                        <div class="p-3 boxdrops">
+                                          <div class="meter">
+                                            <img
+                                              src="../assets/img/meterimage.png"
+                                              class="img-fluid"
+                                            />
+
+                                            <div class="form-group">
+                                              <select
+                                                class="select form-control p-2"
+                                              >
+                                                <option value="1">
+                                                  Select Budget
+                                                </option>
+                                                <option value="2">
+                                                  ₹5L-₹10L
+                                                </option>
+                                                <option value="3">
+                                                  ₹10L-₹20L
+                                                </option>
+                                                <option value="4">
+                                                  ₹30L-₹40L
+                                                </option>
+                                                <option value="5">
+                                                  ₹40L-₹50L
+                                                </option>
+                                                <option value="6">
+                                                  ₹50L-₹1Cr
+                                                </option>
+                                                <option value="7">
+                                                  ₹1Cr-₹2Cr
+                                                </option>
+                                                <option value="8">
+                                                  ₹2Cr-₹5Cr
+                                                </option>
+                                              </select>
+                                            </div>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+
+                                  <div class="panel panel-default">
+                                    <div
+                                      class="panel-heading"
+                                      role="tab"
+                                      id="collapseSix"
+                                    >
+                                      <h4 class="panel-title">
+                                        <a
+                                          class="collapsed"
+                                          role="button"
+                                          data-toggle="collapse"
+                                          data-parent="#accordion"
+                                          href="#collapseSix"
+                                          aria-expanded="false"
+                                          aria-controls="collapseThree"
+                                        >
+                                          Furnishing Status
+                                        </a>
+                                      </h4>
+                                    </div>
+                                    <div
+                                      id="collapseSix"
+                                      class="panel-collapse collapse"
+                                      role="tabpanel"
+                                      aria-labelledby="collapseSix"
+                                    >
+                                      <div class="panel-body">
+                                        <div class="p-3 boxdrops">
+                                          <div class="radioicons">
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Un-Furnished
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Semi-Furnished
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Fully-Furnished
+                                              </label>
+                                            </div>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+
+                                  <div class="panel panel-default">
+                                    <div
+                                      class="panel-heading"
+                                      role="tab"
+                                      id="collapseSeven"
+                                    >
+                                      <h4 class="panel-title">
+                                        <a
+                                          class="collapsed"
+                                          role="button"
+                                          data-toggle="collapse"
+                                          data-parent="#accordion"
+                                          href="#collapseSeven"
+                                          aria-expanded="false"
+                                          aria-controls="collapseThree"
+                                        >
+                                          No of Bathrooms
+                                        </a>
+                                      </h4>
+                                    </div>
+                                    <div
+                                      id="collapseSeven"
+                                      class="panel-collapse collapse"
+                                      role="tabpanel"
+                                      aria-labelledby="collapseSeven"
+                                    >
+                                      <div class="panel-body">
+                                        <div class="p-3 boxdrops">
+                                          <div class="radioicons">
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                1
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                2
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                3
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                4+
+                                              </label>
+                                            </div>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+
+                                  <div class="panel panel-default">
+                                    <div
+                                      class="panel-heading"
+                                      role="tab"
+                                      id="collapseEight"
+                                    >
+                                      <h4 class="panel-title">
+                                        <a
+                                          class="collapsed"
+                                          role="button"
+                                          data-toggle="collapse"
+                                          data-parent="#accordion"
+                                          href="#collapseEight"
+                                          aria-expanded="false"
+                                          aria-controls="collapseThree"
+                                        >
+                                          No of Floors
+                                        </a>
+                                      </h4>
+                                    </div>
+                                    <div
+                                      id="collapseEight"
+                                      class="panel-collapse collapse"
+                                      role="tabpanel"
+                                      aria-labelledby="collapseEightn"
+                                    >
+                                      <div class="panel-body">
+                                        <div class="p-3 boxdrops">
+                                          <div class="radioicons">
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Ground Floor
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                1-3
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                4-6
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                7+
+                                              </label>
+                                            </div>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+
+                                  <div class="panel panel-default">
+                                    <div
+                                      class="panel-heading"
+                                      role="tab"
+                                      id="collapseNine"
+                                    >
+                                      <h4 class="panel-title">
+                                        <a
+                                          class="collapsed"
+                                          role="button"
+                                          data-toggle="collapse"
+                                          data-parent="#accordion"
+                                          href="#collapseNine"
+                                          aria-expanded="false"
+                                          aria-controls="collapseThree"
+                                        >
+                                          Square Feet
+                                        </a>
+                                      </h4>
+                                    </div>
+                                    <div
+                                      id="collapseNine"
+                                      class="panel-collapse collapse"
+                                      role="tabpanel"
+                                      aria-labelledby="collapseNine"
+                                    >
+                                      <div class="panel-body">
+                                        <div class="p-3 boxdrops">
+                                          <div class="radioicons">
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                0-500 Sq.Ft
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                500-1000 Sq.Ft
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                1000-1500 Sq.Ft</label
+                                              >
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                1500+ Sq.Ft
+                                              </label>
+                                            </div>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+
+                                  <div class="panel panel-default">
+                                    <div
+                                      class="panel-heading"
+                                      role="tab"
+                                      id="collapseTen"
+                                    >
+                                      <h4 class="panel-title">
+                                        <a
+                                          class="collapsed"
+                                          role="button"
+                                          data-toggle="collapse"
+                                          data-parent="#accordion"
+                                          href="#collapseTen"
+                                          aria-expanded="false"
+                                          aria-controls="collapseThree"
+                                        >
+                                          Amenities
+                                        </a>
+                                      </h4>
+                                    </div>
+                                    <div
+                                      id="collapseTen"
+                                      class="panel-collapse collapse"
+                                      role="tabpanel"
+                                      aria-labelledby="collapseTen"
+                                    >
+                                      <div class="panel-body">
+                                        <div class="p-3 boxdrops">
+                                          <div class="radioicons">
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Lift
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Gym
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Swimming Pool</label
+                                              >
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Security
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Play Ground
+                                              </label>
+                                            </div>
+
+                                            <div class="form-check mb-1">
+                                              <input
+                                                class="form-check-input p-0"
+                                                type="checkbox"
+                                                name="flexRadioDefault"
+                                                id="flexRadioDefault1"
+                                              />
+                                              <label
+                                                class="form-check-label"
+                                                for="flexRadioDefault1"
+                                              >
+                                                Kids Park
+                                              </label>
+                                            </div>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                    
+                          <!-- Modal footer -->
+                          <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-dismiss="modal">Close</button>
+                          </div>
+                    
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row mb-3">
+              <div class="col-md-3 p-0 m-0">
+                <a href="Propertyshow.html"
+                  ><img
+                    src="../assets/img/premiumhyd/view1.png"
+                    class="img-fluid"
+                /></a>
+                <a
+                  href="#"
+                  class="btn btn-danger w-100"
+                  data-toggle="modal"
+                  data-target="#markassold"
+                  >Mark as Sold</a
+                >
+
+                <div class="modal" id="markassold">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <!-- Modal Header -->
+                      <div class="modal-header">
+                        <h4 class="modal-title">Mark as Sold</h4>
+                        <button
+                          type="button"
+                          class="close"
+                          data-dismiss="modal"
+                        >
+                          &times;
+                        </button>
+                      </div>
+
+                      <!-- Modal body -->
+                      <div class="modal-body">
+                        <div class="row">
+                          <h4 class="font-weight-bold mx-auto text-center px-4">
+                            Are you sure you want to Mark this property as sold?
+                          </h4>
+                        </div>
+                      </div>
+
+                      <!-- Modal footer -->
+                      <div class="modal-footer">
+                        <div
+                          class="d-flex justify-content-center align-content-center w-100"
+                        >
+                          <button type="button" class="btn btn-danger">
+                            Yes
+                          </button>
+                          <button
+                            type="button"
+                            class="btn btn-danger mx-3"
+                            data-dismiss="modal"
+                          >
+                            No
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-9 bordersmooth">
+                <div class="p15">
+                  <h5 class="font-weight-bold">
+                    <a href="Propertyshow.html" class="text-dark"
+                      >1 BHK 540 Sq.ft. House &amp; Villa for Sale in
+                      Bachupally, Hyderabad</a
+                    >
+                  </h5>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <p>
+                      <i class="bi bi-geo-alt text-secondary"></i> Bachupally,
+                      Hyderabad, Telangana by
+                      <a href="#" class="text-danger">Shaik Aftab</a>
+                    </p>
+
+                    <a
+                      href="../FranchiseCRM/MyLeads.html"
+                      class="badge badge-success px-3 py-2"
+                      >Enquiries 3</a
+                    >
+                  </div>
+
+                  <div
+                    class="d-flex justify-content-between mt-4 bgf6f6f6 alian-items-center"
+                  >
+                    <div class="">
+                      <img
+                        src="../assets/img/premiumhyd/bhk.png"
+                        class="img30"
+                      />
+                      <span>3BHK</span>
+                    </div>
+
+                    <div class="">
+                      <img
+                        src="../assets/img/premiumhyd/restroom.png"
+                        class="img30"
+                      />
+                      <span>Bathrooms 2</span>
+                    </div>
+
+                    <div class="">
+                      <img
+                        src="../assets/img/premiumhyd/landsft.png"
+                        class="img30"
+                      />
+                      <span>540 Sq.ft</span>
+                    </div>
+
+                    <div class="">
+                      <img
+                        src="../assets/img/premiumhyd/villlas.png"
+                        class="img20"
+                      />
+                      <span>House &amp; Villas</span>
+                    </div>
+                  </div>
+
+                  <div
+                    class="d-flex justify-content-between mt-4 align-items-center"
+                  >
+                    <div class="ratepirce onemorecls">
+                      <h5 class="font-weight-bold text-danger">
+                        17L @ Rs 3.15 K/Sq.ft.
+                      </h5>
+                      <p>
+                        contat:
+                        <a href="#" class="btn btn-danger border01"
+                          >Sai Rebba(+91-9963509329)</a
+                        >
+                      </p>
+                    </div>
+
+                    <!-- <div class="contactlist">
+                        <a href="#" data-mdb-toggle="modal" data-md-target="#contactowner" class="p-2 onwercls">Contact Owner</a>
+                      </div>
+
+                      <div class="contactlist">
+                        <a href="#" class="p-2 onwercls">View Phone No.</a>
+                      </div> -->
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row mb-3">
+              <div class="col-md-3 p-0 m-0">
+                <a href="Propertyshow.html"
+                  ><img
+                    src="../assets/img/premiumhyd/view1.png"
+                    class="img-fluid"
+                /></a>
+                <a
+                  href="#"
+                  class="btn btn-danger w-100"
+                  data-toggle="modal"
+                  data-target="#markassold"
+                  >Mark as Sold</a
+                >
+              </div>
+
+              <div class="col-md-9 bordersmooth">
+                <div class="p15">
+                  <h5 class="font-weight-bold">
+                    <a href="Propertyshow.html" class="text-dark"
+                      >1 BHK 540 Sq.ft. House &amp; Villa for Sale in
+                      Bachupally, Hyderabad</a
+                    >
+                  </h5>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <p>
+                      <i class="bi bi-geo-alt text-secondary"></i> Bachupally,
+                      Hyderabad, Telangana by
+                      <a href="#" class="text-danger">Shaik Aftab</a>
+                    </p>
+
+                    <a
+                      href="../FranchiseCRM/MyLeads.html"
+                      class="badge badge-success px-3 py-2"
+                      >Enquiries 3</a
+                    >
+                  </div>
+
+                  <div
+                    class="d-flex justify-content-between mt-4 bgf6f6f6 alian-items-center"
+                  >
+                    <div class="">
+                      <img
+                        src="../assets/img/premiumhyd/bhk.png"
+                        class="img30"
+                      />
+                      <span>3BHK</span>
+                    </div>
+
+                    <div class="">
+                      <img
+                        src="../assets/img/premiumhyd/restroom.png"
+                        class="img30"
+                      />
+                      <span>Bathrooms 2</span>
+                    </div>
+
+                    <div class="">
+                      <img
+                        src="../assets/img/premiumhyd/landsft.png"
+                        class="img30"
+                      />
+                      <span>540 Sq.ft</span>
+                    </div>
+
+                    <div class="">
+                      <img
+                        src="../assets/img/premiumhyd/villlas.png"
+                        class="img20"
+                      />
+                      <span>House &amp; Villas</span>
+                    </div>
+                  </div>
+
+                  <div
+                    class="d-flex justify-content-between mt-4 align-items-center"
+                  >
+                    <div class="ratepirce onemorecls">
+                      <h5 class="font-weight-bold text-danger">
+                        17L @ Rs 3.15 K/Sq.ft.
+                      </h5>
+                      <p>
+                        contat:
+                        <a href="#" class="btn btn-danger border01"
+                          >Sai Rebba(+91-9963509329)</a
+                        >
+                      </p>
+                    </div>
+
+                    <!-- <div class="contactlist">
+                        <a href="#" data-mdb-toggle="modal" data-md-target="#contactowner" class="p-2 onwercls">Contact Owner</a>
+                      </div>
+
+                      <div class="contactlist">
+                        <a href="#" class="p-2 onwercls">View Phone No.</a>
+                      </div> -->
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row mb-3">
+              <div class="col-md-3 p-0 m-0">
+                <a href="Propertyshow.html"
+                  ><img
+                    src="../assets/img/premiumhyd/view1.png"
+                    class="img-fluid"
+                /></a>
+                <a
+                  href="#"
+                  class="btn btn-danger w-100"
+                  data-toggle="modal"
+                  data-target="#markassold"
+                  >Mark as Sold</a
+                >
+              </div>
+
+              <div class="col-md-9 bordersmooth">
+                <div class="p15">
+                  <h5 class="font-weight-bold">
+                    <a href="Propertyshow.html" class="text-dark"
+                      >1 BHK 540 Sq.ft. House &amp; Villa for Sale in
+                      Bachupally, Hyderabad</a
+                    >
+                  </h5>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <p>
+                      <i class="bi bi-geo-alt text-secondary"></i> Bachupally,
+                      Hyderabad, Telangana by
+                      <a href="#" class="text-danger">Shaik Aftab</a>
+                    </p>
+
+                    <a
+                      href="../FranchiseCRM/MyLeads.html"
+                      class="badge badge-success px-3 py-2"
+                      >Enquiries 3</a
+                    >
+                  </div>
+
+                  <div
+                    class="d-flex justify-content-between mt-4 bgf6f6f6 alian-items-center"
+                  >
+                    <div class="">
+                      <img
+                        src="../assets/img/premiumhyd/bhk.png"
+                        class="img30"
+                      />
+                      <span>3BHK</span>
+                    </div>
+
+                    <div class="">
+                      <img
+                        src="../assets/img/premiumhyd/restroom.png"
+                        class="img30"
+                      />
+                      <span>Bathrooms 2</span>
+                    </div>
+
+                    <div class="">
+                      <img
+                        src="../assets/img/premiumhyd/landsft.png"
+                        class="img30"
+                      />
+                      <span>540 Sq.ft</span>
+                    </div>
+
+                    <div class="">
+                      <img
+                        src="../assets/img/premiumhyd/villlas.png"
+                        class="img20"
+                      />
+                      <span>House &amp; Villas</span>
+                    </div>
+                  </div>
+
+                  <div
+                    class="d-flex justify-content-between mt-4 align-items-center"
+                  >
+                    <div class="ratepirce onemorecls">
+                      <h5 class="font-weight-bold text-danger">
+                        17L @ Rs 3.15 K/Sq.ft.
+                      </h5>
+                      <p>
+                        contat:
+                        <a href="#" class="btn btn-danger border01"
+                          >Sai Rebba(+91-9963509329)</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div
+                class="d-flex w-100 justify-content-center align-items-center"
+              >
+                <a href="#" class="btn btn-danger">see more</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <style>
+      a:hover,
+      a:focus {
+        text-decoration: none;
+        outline: none;
+      }
+      #accordion .panel {
+        border: none;
+        border-radius: 3px;
+        box-shadow: none;
+        margin-bottom: 15px;
+      }
+      #accordion .panel-heading {
+        padding: 0;
+        border: none;
+        border-radius: 3px;
+      }
+      #accordion .panel-title a {
+        display: block;
+        padding: 8px 15px;
+        background: #ececec;
+        font-size: 15px;
+        font-weight: 500;
+        color: #da242b;
+        border: 1px solid #ececec;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+        position: relative;
+        transition: all 0.5s ease 0s;
+      }
+      #accordion .panel-title a.collapsed {
+        box-shadow: none;
+        color: #676767;
+      }
+      #accordion .panel-title a:before,
+      #accordion .panel-title a.collapsed:before {
+        content: "\f067";
+        font-family: "Font Awesome 5 Free";
+        width: 25px;
+        height: 25px;
+        line-height: 28px;
+        font-size: 15px;
+        font-weight: 900;
+        color: #da242b;
+        text-align: center;
+        position: absolute;
+        top: 3px;
+        right: 15px;
+        transform: rotate(135deg);
+        transition: all 0.3s ease 0s;
+      }
+      #accordion .panel-title a.collapsed:before {
+        color: #676767;
+        transform: rotate(0);
+      }
+      #accordion .panel-title a:after {
+        content: "";
+        width: 1px;
+        height: 100%;
+        background: #ececec;
+        position: absolute;
+        top: 0;
+        right: 55px;
+      }
+      #accordion .panel-body {
+        padding: 10px 15px 15px;
+        border: none;
+        font-size: 15px;
+        color: #615f5f;
+        line-height: 27px;
+      }
+      .fx-2 {
+        color: red;
+        font-size: 25px;
+        margin: 0 0.5em;
+      }
+    </style>
+  </body>
+</html>

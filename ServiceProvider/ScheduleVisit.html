@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Realtynow CRM</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800,900"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="../ServiceProvider/css/style.css" />
+  </head>
+  <body>
+    <div class="wrapper d-flex align-items-stretch">
+      <nav id="sidebar">
+        <div class="custom-menu">
+          <button type="button" id="sidebarCollapse" class="btn btn-primary">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Toggle Menu</span>
+          </button>
+        </div>
+        <div class="p-4">
+          <h5 class="text-white">
+             <a href="../index.html" class="logo"
+              ><img src="../assets/img/RealtyNowNewLogo_white.png"
+            /></a>
+          </h5>
+          <ul class="list-unstyled components mb-5">
+            <li>
+              <a href="../ServiceProvider/Dashboard.html" class="px-3"
+                ><span class="fa fa-home mr-3"></span> DASHBOARD</a
+              >
+            </li>
+            <li>
+              <a href="../ServiceProvider/Profile.html" class="px-3"
+                ><span class="fa fa-user mr-3"></span> PROFILE</a
+              >
+            </li>
+
+            <li>
+              <a href="../ServiceProvider/MyLeads.html" class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span> MY LEADS</a
+              >
+            </li>
+            <li>
+              <a href="../ServiceProvider/MyJobs.html" class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span> MY JOBS</a
+              >
+            </li>
+            <li class="active">
+              <a href="../ServiceProvider/ScheduleVisit.html" class="px-3"
+                ><span class="fa fa-suitcase mr-3"></span> SCHEDULE VISIT
+              </a>
+            </li>
+
+            <li>
+              <a href="../ServiceProvider/Reports.html" class="px-3"
+                ><span class="fa fa-file mr-3"></span> REPORTS</a
+              >
+            </li>
+
+            <li>
+              <a href="../ServiceProvider/Payment.html" class="px-3"
+                ><span class="fa fa-money mr-3"></span> PAYMENT</a
+              >
+            </li>
+          </ul>
+          <!-- <div class="mb-5">
+						<h3 class="h6 mb-3">Subscribe for newsletter</h3>
+						<form action="#" class="subscribe-form">
+	            <div class="form-group d-flex">
+	            	<div class="icon"><span class="icon-paper-plane"></span></div>
+	              <input type="text" class="form-control" placeholder="Enter Email Address">
+	            </div>
+	          </form>
+					</div> -->
+        </div>
+      </nav>
+
+      <!-- Page Content  -->
+      <div id="content" class="p-4 p-md-5 pt-5">
+        <div class="container-fluid">
+          <h2 class="mb-4">SCHEDULE VISITS</h2>
+
+          <div class="p-1m mb-3">
+            <div class="col-md-12">
+              <div
+                class="media bg-white smoothshpae d-flex justify-content-between align-items-center border p-3"
+              >
+                <div class="d-flex justify-content-start align-items-center">
+                  <a href="../AgentCRM/ViewAgentDetails.html"
+                    ><img
+                      src="../assets/img/slide/user2-160x160.jpg"
+                      alt="John Doe"
+                      class="mx-4"
+                      style="width: 120px"
+                  /></a>
+                  <div class="media-body">
+                    <p class="mb-1 fontslip">
+                      Name of the User:
+                      <span class="font-weight-bold text-dark">Mr.Suresh</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Contact No:
+                      <span class="font-weight-bold text-dark">Mr.Suresh</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Email Id:
+                      <span class="font-weight-bold text-dark"
+                        >suresh@gmail.com</span
+                      >
+                    </p>
+
+                    <p class="mb-1 fontslip">
+                      Location:
+                      <span class="font-weight-bold text-dark">Banglore</span>
+                    </p>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="border p-3">
+                    <a class="mb-1 anchorcls text-dark"
+                      >Schedule for :
+                      <span class="font-weight-bold"
+                        >05/05/2023 10:00 AM</span
+                      ></a
+                    >
+                      <br/>
+                    <a
+                      href="#"
+                      class="btn btn-danger mx-auto w-100"
+                      data-toggle="modal"
+                      data-target="#schedule"
+                      >Change Schedule</a
+                    >
+
+                   
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-1m mb-3">
+            <div class="col-md-12">
+              <div
+                class="media bg-white smoothshpae d-flex justify-content-between align-items-center border p-3"
+              >
+                <div class="d-flex justify-content-start align-items-center">
+                  <a href="../AgentCRM/ViewAgentDetails.html"
+                    ><img
+                      src="../assets/img/slide/user3-128x128.jpg"
+                      alt="John Doe"
+                      class="mx-4"
+                      style="width: 120px"
+                  /></a>
+                  <div class="media-body">
+                    <p class="mb-1 fontslip">
+                      Name of the User:
+                      <span class="font-weight-bold text-dark">Mr.Suresh</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Contact No:
+                      <span class="font-weight-bold text-dark">Mr.Suresh</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Email Id:
+                      <span class="font-weight-bold text-dark"
+                        >suresh@gmail.com</span
+                      >
+                    </p>
+
+                    <p class="mb-1 fontslip">
+                      Location:
+                      <span class="font-weight-bold text-dark">Banglore</span>
+                    </p>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="border p-3 fdfk">
+                    <a class="mb-1 anchorcls text-dark"
+                      >Schedule for :
+                      <span class="font-weight-bold"
+                        >05/05/2023 10:00 AM</span
+                      ></a
+                    >
+                    <a
+                      href="#"
+                      class="btn btn-danger w-100 mx-auto"
+                      data-toggle="modal"
+                      data-target="#schedule"
+                      >Change Schedule</a
+                    >
+
+                    <div class="modal" id="schedule">
+                      <div class="modal-dialog">
+                        <div class="modal-content">
+                          <!-- Modal Header -->
+                          <div class="modal-header">
+                            <h4 class="modal-title">Schedule Appoitment</h4>
+                            <button
+                              type="button"
+                              class="close"
+                              data-dismiss="modal"
+                            >
+                              &times;
+                            </button>
+                          </div>
+
+                          <!-- Modal body -->
+                          <div class="modal-body">
+
+                            <div class="row ">
+                              <div class="existingcls">
+                                <div class="dwor">
+                                  <h6 class="text-dark mb-0">Existing Appointments:</h6>
+                                  <p>Date: 05/05/2023, Time: 10:00AM</p>
+                                </div>
+                                
+
+                               
+                              </div>
+                              <p class="font-weight-bold text-dark mx-3">Booking a new schedule will cancel the existing schedule</p>
+                            </div>
+
+                            <div class="row">
+                              <div class="form-group col-md-6">
+                                <label for="calendar">Schedule Date:</label>
+                                <input
+                                  type="date"
+                                  class="form-control border"
+                                />
+                              </div>
+
+                              <div class="form-group col-md-6">
+                                <label for="calendar">Schedule Time:</label>
+                                <input
+                                  type="time"
+                                  class="form-control border"
+                                />
+                              </div>
+                            </div>
+
+                            <a href="#" class="btn btn-danger"
+                              >BOOK APPOINTMENT</a
+                            >
+
+                           
+                          </div>
+
+                          <!-- Modal footer -->
+                          
+                        </div>
+                      </div>
+                    </div>
+
+
+                    <div class="modal" id="schedule01">
+                      <div class="modal-dialog">
+                        <div class="modal-content">
+                          <!-- Modal Header -->
+                          <div class="modal-header">
+                            <h4 class="modal-title">Schedule Appoitment</h4>
+                            <button
+                              type="button"
+                              class="close"
+                              data-dismiss="modal"
+                            >
+                              &times;
+                            </button>
+                          </div>
+
+                          <!-- Modal body -->
+                          <div class="modal-body">
+                            <div class="row">
+                              <div class="form-group col-md-6">
+                                <label for="calendar">Schedule Date:</label>
+                                <input
+                                  type="date"
+                                  class="form-control border"
+                                />
+                              </div>
+
+                              <div class="form-group col-md-6">
+                                <label for="calendar">Schedule Time:</label>
+                                <input
+                                  type="time"
+                                  class="form-control border"
+                                />
+                              </div>
+                            </div>
+
+                            <a href="#" class="btn btn-danger"
+                              >BOOK APPOINTMENT</a
+                            >
+
+                           
+                          </div>
+
+                          <!-- Modal footer -->
+                         
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-1m mb-3">
+            <div class="col-md-12">
+              <div
+                class="media bg-white smoothshpae d-flex justify-content-between align-items-center border p-3"
+              >
+                <div class="d-flex justify-content-start align-items-center">
+                  <a href="../AgentCRM/ViewAgentDetails.html"
+                    ><img
+                      src="../assets/img/slide/user6-128x128.jpg"
+                      alt="John Doe"
+                      class="mx-4"
+                      style="width: 120px"
+                  /></a>
+                  <div class="media-body">
+                    <p class="mb-1 fontslip">
+                      Name of the User:
+                      <span class="font-weight-bold text-dark">Mr.Suresh</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Contact No:
+                      <span class="font-weight-bold text-dark">Mr.Suresh</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Email Id:
+                      <span class="font-weight-bold text-dark"
+                        >suresh@gmail.com</span
+                      >
+                    </p>
+
+                    <p class="mb-1 fontslip">
+                      Location:
+                      <span class="font-weight-bold text-dark">Banglore</span>
+                    </p>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="border p-3">
+                    <a class="mb-1 anchorcls text-dark"
+                      >Schedule for :
+                      <span class="font-weight-bold"
+                        >05/05/2023 10:00 AM</span
+                      ></a
+                    >
+                      <br/>
+                    <a
+                      href="#"
+                      class="btn btn-danger mx-auto w-100"
+                      data-toggle="modal"
+                      data-target="#schedule"
+                      >Change Schedule</a
+                    >
+
+                   
+                  </div>
+                
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-1m mb-3">
+            <div class="col-md-12">
+              <div
+                class="media bg-white smoothshpae d-flex justify-content-between align-items-center border p-3"
+              >
+                <div class="d-flex justify-content-start align-items-center">
+                  <a href="../AgentCRM/ViewAgentDetails.html"
+                    ><img
+                      src="../assets/img/slide/user5-128x128.jpg"
+                      alt="John Doe"
+                      class="mx-4"
+                      style="width: 120px"
+                  /></a>
+                  <div class="media-body">
+                    <p class="mb-1 fontslip">
+                      Name of the User:
+                      <span class="font-weight-bold text-dark">Mr.Suresh</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Contact No:
+                      <span class="font-weight-bold text-dark">Mr.Suresh</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Email Id:
+                      <span class="font-weight-bold text-dark"
+                        >suresh@gmail.com</span
+                      >
+                    </p>
+
+                    <p class="mb-1 fontslip">
+                      Location:
+                      <span class="font-weight-bold text-dark">Banglore</span>
+                    </p>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="border p-3">
+                    <a class="mb-1 anchorcls text-dark"
+                      >Schedule for :
+                      <span class="font-weight-bold"
+                        >------------------</span
+                      ></a
+                    >
+                      <br/>
+                    <a
+                      href="#"
+                      class="btn btn-danger mx-auto w-100"
+                      data-toggle="modal"
+                      data-target="#schedule01"
+                      >Schedule Visit</a
+                    >
+
+                   
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

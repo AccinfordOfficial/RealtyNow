@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Realtynow CRM</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800,900"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="wrapper d-flex align-items-stretch">
+      <nav id="sidebar">
+        <div class="custom-menu">
+          <button type="button" id="sidebarCollapse" class="btn btn-primary">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Toggle Menu</span>
+          </button>
+        </div>
+        <div class="p-4">
+          <h5 class="text-white">
+             <a href="../index.html" class="logo"
+              ><img src="../assets/img/RealtyNowNewLogo_white.png"
+            /></a>
+          </h5>
+          <ul class="list-unstyled components mb-5">
+            <li>
+              <a href="Dashboard.html" class="px-3"
+                ><span class="fa fa-user mr-3"></span> DASHBOARD</a
+              >
+            </li>
+            <li>
+              <a href="Profile.html" class="px-3"
+                ><span class="fa fa-user mr-3"></span> PROFILE</a
+              >
+            </li>
+            <li class="active">
+              <a href="FranchiseLead.html" class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span> FRANCHISE LEAD</a
+              >
+            </li>
+            <li>
+              <a href="MyLeads.html" class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span> MY LEADS</a
+              >
+            </li>
+            <li>
+              <a href="MyListings.html" class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span> MY LISTINGS</a
+              >
+            </li>
+            <li>
+              <a href="RealtynowListings.html" class="px-3"
+                ><span class="fa fa-suitcase mr-3"></span> REALITYNOW
+                LISTINGS</a
+              >
+            </li>
+            <li>
+              <a href="MyAgents.html" class="px-3"
+                ><span class="fa fa-cogs mr-3"></span> MY AGENTS</a
+              >
+            </li>
+
+            <li>
+              <a href="RealtynowServices.html" class="px-3"
+                ><span class="fa fa-cogs mr-3"></span> REALTYNOW SERVICES</a
+              >
+            </li>
+
+            <li>
+              <a href="Reports.html" class="px-3"
+                ><span class="fa fa-cogs mr-3"></span> REPORTS</a
+              >
+            </li>
+
+            <li>
+              <a href="Payment.html" class="px-3"
+                ><span class="fa fa-cogs mr-3"></span> PAYMENT</a
+              >
+            </li>
+
+            <li>
+              <a href="ListProperty.html" class="px-3"
+                ><span class="fa fa-cogs mr-3"></span> LIST PROPERTY</a
+              >
+            </li>
+          </ul>
+
+          <!-- <div class="mb-5">
+						<h3 class="h6 mb-3">Subscribe for newsletter</h3>
+						<form action="#" class="subscribe-form">
+	            <div class="form-group d-flex">
+	            	<div class="icon"><span class="icon-paper-plane"></span></div>
+	              <input type="text" class="form-control" placeholder="Enter Email Address">
+	            </div>
+	          </form>
+					</div> -->
+        </div>
+      </nav>
+
+      <!-- Page Content  -->
+      <div id="content" class="p-4 p-md-5 pt-5">
+        <div class="container-fluid">
+          <h2 class="mb-4">FRANCHISE LEADS</h2>
+
+          <div class="card p-4">
+            <div class="col-md-12">
+              <div
+                class="media smoothshpae d-flex justify-content-between align-items-center border p-3"
+              >
+                <div class="d-flex justify-content-start align-items-center">
+                  <img
+                    src="../assets/img/slide/user2-160x160.jpg"
+                    alt="John Doe"
+                    class="mx-4 rounded-circle"
+                    style="width: 100px"
+                  />
+                  <div class="media-body">
+                    <p class="mb-1 fontslip">
+                      Name of the User:
+                      <span class="font-weight-bold">Mr.Suresh</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Contact No:
+                      <span class="font-weight-bold">Mr.Suresh</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Email Id:
+                      <span class="font-weight-bold">suresh@gmail.com</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Location:
+                      <span class="font-weight-bold">Hyderabad</span>
+                    </p>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="border p-3">
+                    <p class="mb-0 fontslip mb-3">
+                      Property ID:
+                      <span class="font-weight-bold">R12548545</span>
+                    </p>
+                    <p class="mb-0 fontslip mb-3">
+                      Shortlist Date:
+                      <span class="font-weight-bold">02/05/2023</span>
+                    </p>
+                    <a href="#" data-toggle="modal"
+                    data-target="#AssignLead" class="btn-danger mb-3 p-2">Assign Lead</a>
+
+                    <div class="modal" id="AssignLead">
+                      <div class="modal-dialog">
+                        <div class="modal-content">
+                          <!-- Modal Header -->
+                          <div class="modal-header">
+                            <h4 class="modal-title">Assign Leads</h4>
+                            <button
+                              type="button"
+                              class="close"
+                              data-dismiss="modal"
+                            >
+                              &times;
+                            </button>
+                          </div>
+
+                          <!-- Modal body -->
+                          <div class="modal-body">
+                            <label for="AssignLeadto">Assign Lead To</label>
+                            <select class="form-control border">
+                              <option>MySelf, Active Leads: 3</option>
+                              <option>Agent 1, Active Leads: 2</option>
+                              <option>Agent 2, Active Leads: 1</option>
+                              <option>Agent 3, Active Leads: 0</option>
+                              <option>Agent 4, Active Leads: 4</option>
+                            </select>
+                          </div>
+
+                          <!-- Modal footer -->
+                          <div class="modal-footer">
+                            <button
+                              type="button"
+                              class="btn btn-danger"
+                              data-dismiss="modal"
+                            >
+                              Save
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="modal" id="ReassignLead">
+                      <div class="modal-dialog">
+                        <div class="modal-content">
+                          <!-- Modal Header -->
+                          <div class="modal-header">
+                            <button
+                              type="button"
+                              class="close"
+                              data-dismiss="modal"
+                            >
+                              &times;
+                            </button>
+                          </div>
+
+                          <!-- Modal body -->
+                          <div class="modal-body">
+                            <div class="mb-3">
+                              <label for="AssignLeadto"
+                                >Reason for Re-Assignment</label
+                              >
+                              <select class="form-control border">
+                                <option>Agent Out of Station</option>
+                                <option>Agent UnAvailable</option>
+                                <option>Agent Request</option>
+                              </select>
+                            </div>
+
+                            <div class="mb-3">
+                              <label for="AssignLeadto"
+                                >Re-Assign Lead to</label
+                              >
+                              <select class="form-control border">
+                                <option>MySelf, Active Leads: 3</option>
+                                <option>Agent 1, Active Leads: 2</option>
+                                <option>Agent 2, Active Leads: 1</option>
+                                <option>Agent 3, Active Leads: 0</option>
+                                <option>Agent 4, Active Leads: 4</option>
+                              </select>
+                            </div>
+                          </div>
+
+                          <!-- Modal footer -->
+                          <div class="modal-footer">
+                            <button
+                              type="button"
+                              class="btn btn-danger"
+                              data-dismiss="modal"
+                            >
+                              Save
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-12">
+              <div
+                class="media smoothshpae d-flex justify-content-between align-items-center border p-3"
+              >
+                <div class="d-flex justify-content-start align-items-center">
+                  <img
+                    src="../assets/img/slide/user4-128x128.jpg"
+                    alt="John Doe"
+                    class="mx-4 rounded-circle"
+                    style="width: 100px"
+                  />
+                  <div class="media-body">
+                    <p class="mb-1 fontslip">
+                      Name of the User:
+                      <span
+                        class="font-weight-bold"
+                        data-toggle="modal"
+                        data-target="#ReassignLead"
+                        >Mr.Suresh</span
+                      >
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Contact No:
+                      <span class="font-weight-bold">+91-996350556</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Email Id:
+                      <span class="font-weight-bold">suresh@gmail.com</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Location:
+                      <span class="font-weight-bold">Hyderabad</span>
+                    </p>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="border p-3">
+                    <p class="mb-0 fontslip mb-3">
+                      Property ID:
+                      <span class="font-weight-bold">R12548545</span>
+                    </p>
+                    <p class="mb-0 fontslip mb-3">
+                      Shortlist Date:
+                      <span class="font-weight-bold">02/05/2023</span>
+                    </p>
+                    <a href="#" class="btn-danger mb-3 p-2" data-toggle="modal"
+                    data-target="#ReassignLead">My Selft</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-12">
+              <div
+                class="media smoothshpae d-flex justify-content-between align-items-center border p-3"
+              >
+                <div class="d-flex justify-content-start align-items-center">
+                  <img
+                    src="../assets/img/slide/user6-128x128.jpg"
+                    alt="John Doe"
+                    class="mx-4 rounded-circle"
+                    style="width: 100px"
+                  />
+                  <div class="media-body">
+                    <p class="mb-1 fontslip">
+                      Name of the User:
+                      <span class="font-weight-bold">Mr.Pamaesh</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Contact No:
+                      <span class="font-weight-bold">+91-996350556</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Email Id:
+                      <span class="font-weight-bold">suresh@gmail.com</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Location:
+                      <span class="font-weight-bold">Hyderabad</span>
+                    </p>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="border p-3">
+                    <p class="mb-0 fontslip mb-3">
+                      Property ID:
+                      <span class="font-weight-bold">R12548545</span>
+                    </p>
+                    <p class="mb-0 fontslip mb-3">
+                      Shortlist Date:
+                      <span class="font-weight-bold">02/05/2023</span>
+                    </p>
+                    <a
+                      href="#"
+                      class="btn-danger mb-3 p-2"
+                      data-toggle="modal"
+                      data-target="#ReassignLead"
+                      >Agent1</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-12">
+              <div
+                class="media smoothshpae d-flex justify-content-between align-items-center border p-3"
+              >
+                <div class="d-flex justify-content-start align-items-center">
+                  <img
+                    src="../assets/img/slide/user3-128x128.jpg"
+                    alt="John Doe"
+                    class="mx-4 rounded-circle"
+                    style="width: 100px"
+                  />
+                  <div class="media-body">
+                    <p class="mb-1 fontslip">
+                      Name of the User:
+                      <span class="font-weight-bold">Mr.Kumar</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Contact No:
+                      <span class="font-weight-bold">+91-6985847584</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Email Id:
+                      <span class="font-weight-bold">kumar@gmail.com</span>
+                    </p>
+                    <p class="mb-1 fontslip">
+                      Location:
+                      <span class="font-weight-bold">Hyderabad</span>
+                    </p>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="border p-3">
+                    <p class="mb-0 fontslip mb-3">
+                      Property ID:
+                      <span class="font-weight-bold">R12548545</span>
+                    </p>
+                    <p class="mb-0 fontslip mb-3">
+                      Shortlist Date:
+                      <span class="font-weight-bold">02/05/2023</span>
+                    </p>
+                    <a
+                      href="#"
+                      data-toggle="modal"
+                      data-target="#ReassignLead"
+                      class="btn-danger mb-3 p-2"
+                      >Agent2</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

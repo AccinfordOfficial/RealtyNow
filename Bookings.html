@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Realtynow - Bookings</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+  <link href="assets/vendor/mdb/css/mdb.min.css" />
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Roboto:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+  <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.4/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/updated.css" rel="stylesheet">
+    <style>
+    .nav-tabs .nav-link.active {
+        color: #fff !important;
+        background-color:#DA242B !important;
+        border-color: DA242B !important;
+    }
+    .nav-tabs .nav-link 
+    {
+        color:#000;
+    }
+    .color_gold
+    {
+      color:gold;
+    }
+    </style>
+ 
+</head>
+
+<body>
+
+
+  <div class="modal fade" id="Rateus" tabindex="-1" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog">
+      
+        <div class="modal-content">
+    
+          <!-- Modal Header -->
+          <div class="modal-header">
+            <h6 class="modal-title" id="exampleModalLabel">Rate the Property</h6>
+            <button type="button" class="close" data-mdb-dismiss="modal" aria-label="Close">&times;</button>
+          </div>
+    
+          <!-- Modal body -->
+          <div class="modal-body px-11">
+  
+                <div class="form">
+                  <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label">Enter your Name</label>
+                    <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="Full Name">
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label">How was the Experice with the Property over all</label>
+                    <div class="">
+                      <i class="bi bi-star-fill color_gold"></i>
+                      <i class="bi bi-star-fill color_gold"></i>
+                      <i class="bi bi-star-fill color_gold"></i>
+                      <i class="bi bi-star-fill color_gold"></i>
+                      <i class="bi bi-star-half color_gold"></i>
+                    </div>
+                  </div>
+
+                  <div class="mb-">
+                    <label for="exampleFormControlInput1" class="form-label">Our Agents will Approched formally</label>
+                    <div class="">
+                      <i class="bi bi-star-fill color_gold"></i>
+                      <i class="bi bi-star-fill color_gold"></i>
+                      <i class="bi bi-star-fill color_gold"></i>
+                      <i class="bi bi-star-fill color_gold"></i>
+                      <i class="bi bi-star-half color_gold"></i>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label">comments</label>
+                    <textarea class="form-control" cols="5" rows="5">
+
+                    </textarea>
+                  </div>
+                </div>
+  
+          
+  
+            <a href="#" class="btn-danger p-2 my-3" data-modal="close">Submit Review</a>
+            <a href="#" class="btn-danger p-2 my-3" class="close" data-mdb-dismiss="modal" aria-label="Close">Cancel</a>
+          </div>
+    
+        
+        </div>
+      </div>
+    </div>
+
+  <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+  aria-hidden="true">
+  <div class="modal-dialog">
+    
+      <div class="modal-content">
+  
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <h6 class="modal-title" id="exampleModalLabel">Select Location</h6>
+          <button type="button" class="close" data-mdb-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+  
+        <!-- Modal body -->
+        <div class="modal-body px-11">
+
+          <div class='currentlocation'>
+            <a href="" class="pimap"><i class="bi bi-pin-map mr-4"></i> Select Current Location</a>
+          </div>
+
+          <div class="form-group">
+            <label for="sel1">Select City:</label>
+            <select class="form-control" id="sel1">
+              <option>Hyderabad</option>
+              <option>Bangalore</option>
+              <option>Chennai</option>
+              <option>Delhi</option>
+              <option>Mumbai</option>
+            </select>
+          </div>
+
+          <a href="#" class="Location_done">OK</a>
+        </div>
+  
+      
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ======= Header ======= -->
+  <header class="d-flex align-items-center justify-content-between">
+    <div class="container d-flex align-items-center justify-content-between">
+
+            <!-- ======= Top Bar ======= -->
+          <div id="topbar" class="d-flex align-items-center fixed-top">
+            <div
+              class="container d-flex align-items-center justify-content-center justify-content-md-between"
+            >
+              <div class="align-items-center d-none d-md-flex">
+                <i class="bi bi-envelope"></i> info@realtynow.in
+              </div>
+              <div class="d-flex align-items-center">
+                <i class="bi bi-phone"></i> Call us now +91-9963509329
+              </div>
+            </div>
+          </div>
+
+
+      
+
+      
+      
+    </div>
+
+
+
+  
+    </div>
+  </header><!-- End Header -->
+
+   <!-- ======= Header ======= -->
+   <header id="header" class="fixed-top">
+    <div class="container d-flex align-items-center justify-content-between">
+
+      <div class="d-flex align-items-center justify-content-center">
+        <a href="index.html" class="logo me-auto"><img src="assets/img/RealtyNowNewLogo.png" alt=""/></a>
+        <a  href="#" data-mdb-toggle="modal" data-mdb-target="#myModal" class="mb-0 smallfntt"><i class="bi bi-geo-alt"></i>Hyderabad, Telanagana, Ts</a>
+        
+      </div>
+      <!-- Uncomment below if you prefer to use an image logo -->
+      <!-- <h1 class="logo me-auto"><a href="index.html">Medicio</a></h1> -->
+
+      <nav id="navbar" class="navbar order-last order-lg-0">
+        <ul>
+          <li><a class="nav-link scrollto" href="index.html">Home</a></li>
+          <li><a class="nav-link scrollto" href="LoanAssistance.html">LOAN ASSISTANCE</a></li>
+          
+          <li class="dropdown">
+            <a href="#"
+              ><span>OUR SERVICES</span> <i class="bi bi-chevron-down"></i
+            ></a>
+            <ul>
+              <li class="dropdown">
+                <a href="#"
+                  ><span>Property Services</span>
+                  <i class="bi bi-chevron-right"></i
+                ></a>
+                <ul>
+                  <li><a href="Painting.html">Painting Services</a></li>
+                  <li><a href="CleaningServices.html">Interior Cleaning Services</a></li>
+                  <li><a href="Packers&Movers.html">Packers & Movers</a></li>
+                  <li><a href="HomeInteriors.html">Home Interiors</a></li>
+                  <li><a href="PlumbingSanitoring.html">Plumbing & Sanitory Services</a></li>
+                  <li><a href="ElectricalAppliances.html">Electrical & Appliances Service</a></li>
+                  <li><a href="HomeSanitizer.html">Home Sanitization</a></li>
+                </ul>
+              </li>
+              
+              
+              
+              
+              </li>
+              <li><a href="PropertyManagement.html">Property Managment</a></li>
+              <li class="dropdown">
+                <a href="#"
+                  ><span> Legal Services</span>
+                  <i class="bi bi-chevron-right"></i
+                ></a>
+                <ul>
+                  <li><a href="RentalAgreement.html">Rental Agreement</a></li>
+                  <li><a href="DocumentScrutiny.html">Documents Scrutiny</a></li>
+                  <li><a href="SaleAgreementDrafting.html">Sale Agreement Drafting</a></li>
+                  <li><a href="PropertyRegistration.html">Property Registration</a></li>
+                  
+                </ul>
+              </li>
+              
+              
+              
+            </ul>
+          </li>
+
+          <li><a class="nav-link scrollto" href="Contactus.html">Contact</a></li>
+          
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+      <!-- .navbar -->
+      <div class="d-flex justify-content-between align-content-center">
+
+        <div class="dropdown">
+          <a
+            class="dropdown-toggle"
+            href="#"
+           
+            id="dropdownMenuLink"
+            data-mdb-toggle="dropdown"
+            aria-expanded="false"
+          ><i class="bi bi-bell"><span class="badge badge-danger navbar-badge">3</span></i>
+           
+          </a>
+        
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+            <li><a class="dropdown-item px-1" href="Propertyshow.html">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/premiumhyd/c8.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">Your listing is approved</h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+            <li><a class="dropdown-item px-1" href="chat_app.html">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/slide/user2-160x160.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">Aiden Chavez <small><i>enquired about your listing</i></small></h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+            <li><a class="dropdown-item px-1" href="Bookings.html">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/premiumhyd/Rent_agreement.png" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">Status updated for <small><i>Rental agreement booking</i></small></h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+
+            <li><a class="dropdown-item px-1" href="#">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/slide/user8-128x128.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">John Doe <small><i>Posted on</i></small></h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+          </ul>
+        </div>
+        
+         
+
+            <a href="ListProperty.html" class="appointment-btn scrollto"><span class="d-none d-md-inline">List a Property</span>
+              <span class="badge badge-warning">Free</span>
+            </a>
+
+
+            <nav id="navbar" class="navbar order-last order-lg-0">
+              <ul>
+               
+               
+                <li class="dropdown">
+                  <a href="#" class="p-0"
+                    ><i class="bi bi-list sizechange"></i></i
+                  ></a>
+                  <ul class="downlone">
+                    </li>
+                    <li><a class="dropdown-item mb-1" href="AccountProfile.html">Account</a></li>
+                    <li><a class="dropdown-item mb-1" href="chat_app.html">chats</a></li>
+                    <li><a class="dropdown-item mb-1" href="ShortlistedProperty.html">Shortlisted Properties</a></li>
+                    <li><a class="dropdown-item mb-1" href="PropertyFollowers.html">Your Property Followers</a></li>
+                    <li><a class="dropdown-item mb-1" href="Bookings.html">Bookings</a></li>
+                    <li><a class="dropdown-item mb-1" href="blog.html">Realtynow Insights</a></li>
+                    <li><a class="dropdown-item mb-1" href="ReferrelBonus.html">Referral Bonus</a></li>
+                    <li><a class="dropdown-item mb-1" href="Careers.html">Careers</a></li>
+                    <li><a class="dropdown-item login_cls" href="index.html">Log Out <i class="bi bi-arrow-bar-right"></i></a></li>
+                   
+                
+                    </li>
+                  </ul>
+                </li>
+    
+               
+                
+              </ul>
+              
+            </nav>
+
+            <!-- <div class="dropdown mx-3">
+              <a
+                class="dropdown-toggle"
+                href="#"
+                role="button"
+                id="dropdownMenuLink"
+                data-mdb-toggle="dropdown"
+                aria-expanded="false"
+              >
+              <i class="bi bi-buildings sizechange"></i>
+              </a>
+            
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                <li><a class="dropdown-item mb-1" href="#">Notifications</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Account</a></li>
+                <li><a class="dropdown-item mb-1" href="#">chats</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Shortlist Properties</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Your Property Followers</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Bookings</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Realtynow Insights</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Referral Bonus</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Careers</a></li>
+                <li><a class="dropdown-item login_cls" href="#">Log Out <i class="bi bi-arrow-bar-right"></i></a></li>
+              </ul>
+            </div> -->
+        </div>
+      
+    </div>
+  </header>
+  <!-- End Header -->
+
+  <main id="main">
+
+    <!-- ======= Breadcrumbs Section ======= -->
+    <section class="breadcrumbs">
+      <div class="container">
+
+        <div class="d-flex justify-content-between align-items-center">
+          <h2>Bookings</h2>
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li>Bookings</li>
+          </ol>
+        </div>
+
+      </div>
+    </section><!-- End Breadcrumbs Section -->
+
+    <section class="inner-page">
+      <div class="container">
+       
+      <!-- Nav tabs -->
+            <ul class="nav nav-tabs">
+                <li class="nav-item">
+                <a class="nav-link active" data-toggle="tab" href="#home">Active Bookings</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" data-toggle="tab" href="#menu1">Bookings History</a>
+                </li>
+                
+            </ul>
+            
+            <!-- Tab panes -->
+            <div class="tab-content p-0">
+              
+                <div class="tab-pane container p-0 active" id="home">
+                   <div class="box_new p-4">
+                        <div class="steps_now">
+                          <h5 class="my-2">Rental Agreement</h5>
+                            <div class="process-wrap active-step1">
+                             
+                                <div class="process-main">
+                                  
+                                  <div class="col-3">
+                                    <div class="process-step-cont">
+                                      <div class="process-step step-1"></div>
+                                      <span class="process-label">Collection of Documents</span>
+                                      <div class="process-dot-cont">
+                                        <div class="process-dots ship-process-dot-1"></div>
+                                        <div class="process-dots ship-process-dot-2"></div>
+                                        <div class="process-dots ship-process-dot-3"></div>
+                                        <div class="process-dots ship-process-dot-4"></div>
+                                        <div class="process-dots ship-process-dot-5"></div>
+                                        <div class="process-dots ship-process-dot-6"></div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="col-3 ">
+                                    <div class="process-step-cont">
+                                      <div class="process-step step-2"></div>
+                                      <span class="process-label">Draft Preparation</span>
+                                    </div>
+                                  </div>
+                                  <div class="col-3">
+                                    <div class="process-step-cont">
+                                      <div class="process-step step-3"></div>
+                                      <span class="process-label">Draft Approval from Customers</span>
+                                    </div>
+                                  </div>
+                                  <div class="col-3">
+                                    <div class="process-step-cont">
+                                      <div class="process-step step-4"></div>
+                                      <span class="process-label">E-Stamping</span>
+                                    </div>
+                                  </div>
+
+                                  <div class="col-3">
+                                    <div class="process-step-cont">
+                                      <div class="process-step step-5"></div>
+                                      <span class="process-label">Hard copy Dispatched</span>
+                                    </div>
+                                  </div>
+
+                                  <div class="col-3">
+                                    <div class="process-step-cont">
+                                      <div class="process-step step-6"></div>
+                                      <span class="process-label">E-Signature</span>
+                                    </div>
+                                  </div>
+                                </div>
+                            </div>
+
+                            <div class="rightone w-100">
+                               <div class="container my-4">
+                                <div class="row">
+                                  <h5 class="my-2">Rental Agreement</h5>
+                                    <div class="col-2">
+                                        <label class="small">
+
+
+                                            
+                                        Rental Agreement Charges:
+                                        </label>
+                                        <p class="font-weight-bold">₹399/-</p>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <label class="small">
+                                        E-Signature(2users):
+                                        </label>
+                                        <p class="font-weight-bold">₹199/-</p>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <label class="small">
+                                        GST (18%):
+                                        </label>
+                                        <p class="font-weight-bold">₹89.2/-</p>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <label class="small">
+                                        Total:
+                                        </label>
+                                        <p class="font-weight-bold">₹588.82/-</p>
+                                    </div>
+
+
+                                    <div class="col-2">
+                                        <label class="small">
+                                        Paid:
+                                        </label>
+                                        <p class="font-weight-bold">₹588.82/-</p>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <label class="small">
+                                        Balance:
+                                        </label>
+                                        <p class="font-weight-bold">₹0.00/-</p>
+                                    </div>
+                                </div>
+
+                                <a href="#" class="btn-danger p-2"><i class="bi bi-currency-rupee"></i> Pay Now</a>
+                               </div>
+                            </div>
+                        </div>
+                   </div>
+                </div>
+                <div class="tab-pane container p-0 fade" id="menu1">
+                    <div class="box_new p-4">
+                        <div class="steps_now">
+                            <div class="process-wrap active-step1">
+                                <div class="process-main">
+                                  <div class="col-3">
+                                    <div class="process-step-cont">
+                                      <div class="process-step step-1"></div>
+                                      <span class="process-label">Collection of Documents</span>
+                                      <div class="process-dot-cont">
+                                        <div class="process-dots ship-process-dot-1"></div>
+                                        <div class="process-dots ship-process-dot-2"></div>
+                                        <div class="process-dots ship-process-dot-3"></div>
+                                        <div class="process-dots ship-process-dot-4"></div>
+                                        <div class="process-dots ship-process-dot-5"></div>
+                                        <div class="process-dots ship-process-dot-6"></div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="col-3 ">
+                                    <div class="process-step-cont">
+                                      <div class="process-step step-2"></div>
+                                      <span class="process-label">Draft Preparation</span>
+                                    </div>
+                                  </div>
+                                  <div class="col-3">
+                                    <div class="process-step-cont">
+                                      <div class="process-step step-3"></div>
+                                      <span class="process-label">Draft Approval from Customers</span>
+                                    </div>
+                                  </div>
+                                  <div class="col-3">
+                                    <div class="process-step-cont">
+                                      <div class="process-step step-4"></div>
+                                      <span class="process-label">E-Stamping</span>
+                                    </div>
+                                  </div>
+
+                                  <div class="col-3">
+                                    <div class="process-step-cont">
+                                      <div class="process-step step-5"></div>
+                                      <span class="process-label">Hard copy Dispatched</span>
+                                    </div>
+                                  </div>
+
+                                  <div class="col-3">
+                                    <div class="process-step-cont">
+                                      <div class="process-step step-6"></div>
+                                      <span class="process-label">E-Signature</span>
+                                    </div>
+                                  </div>
+                                </div>
+                            </div>
+
+                            <div class="rightone w-100">
+                               <div class="container my-4">
+                                <div class="row">
+                                    <div class="col-2">
+                                        <label class="small">
+
+
+                                            
+                                        Rental Agreement Charges:
+                                        </label>
+                                        <p class="font-weight-bold">₹399/-</p>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <label class="small">
+                                        E-Signature(2users):
+                                        </label>
+                                        <p class="font-weight-bold">₹199/-</p>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <label class="small">
+                                        GST (18%):
+                                        </label>
+                                        <p class="font-weight-bold">₹89.2/-</p>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <label class="small">
+                                        Total:
+                                        </label>
+                                        <p class="font-weight-bold">₹588.82/-</p>
+                                    </div>
+
+
+                                    <div class="col-2">
+                                        <label class="small">
+                                        Paid:
+                                        </label>
+                                        <p class="font-weight-bold">₹588.82/-</p>
+                                    </div>
+
+                                    <div class="col-2">
+                                        <label class="small">
+                                        Balance:
+                                        </label>
+                                        <p class="font-weight-bold">₹0.00/-</p>
+                                    </div>
+
+                                    
+                                </div>
+                                <a href="#" class="btn-danger p-2"><i class="bi bi-filetype-pdf"></i> Download Invoice</a>
+                                <a href="#" class="btn-danger p-2" data-mdb-toggle="modal" data-mdb-target="#Rateus"><i class="bi bi-stars"></i> Rate the Service</a>
+                               </div>
+                            </div>
+                        </div>
+                   </div>
+                </div>
+                
+            </div>
+                </div>
+
+
+              
+
+
+
+                </section>
+
+            </main><!-- End #main -->
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row">
+          <div class="col col-xs-12">
+            <div class="footer-info">
+              <h3><img src="assets/img/RealtyNowNewLogo.png" style="width:240px;"/></h3>
+              <p class="text-dark">
+                Plot no.19, Road no:2B <br />
+                Chandrapuri Colony, LB Nagar, <br/>
+                Hyderabad - 500074<br /><br />
+                <strong class="text-dark">Phone:</strong> +91 94942 30774<br />
+                <strong class="text-dark">Email:</strong> info@realtynow.in<br />
+              </p>
+              <div class="social-links mt-3">
+                <a href="#" class="twitter">
+                  <i class="bx bxl-twitter"></i>
+                </a>
+                <a href="#" class="facebook"
+                  ><i class="bx bxl-facebook"></i
+                ></a>
+                <a href="#" class="instagram"
+                  ><i class="bx bxl-instagram"></i
+                ></a>
+               
+                <a href="#" class="linkedin"
+                  ><i class="bx bxl-linkedin"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col col-xs-12 footer-links">
+            <h4>QUICK SEARCH</h4>
+            <ul>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="#">Properties in Banglore</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="#">Properties in Hyderabad</a>
+              </li>
+             
+              
+            </ul>
+          </div>
+
+          <div class="col col-xs-12 footer-links">
+            <h4>Property Services</h4>
+            <ul>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="Packers&Movers.html">Packers & Movers</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="Painting.html">Painting Service</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="CleaningServices.html">Cleaning Service</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="HomeSanitizer.html">Home Sanitization</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="HomeInteriors.html">Home Interiors</a>
+              </li>
+
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="ElectricalAppliances.html">Electrical & Appliances Service</a>
+              </li>
+
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="PlumbingSanitoring.html">Plumbing & Sanitary</a>
+              </li>
+
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="PropertyManagement.html">Property Management</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col col-xs-12 footer-links">
+            <h4>Legal Services</h4>
+            <ul>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="RentalAgreement.html">Rental Agreement</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="DocumentScrutiny.html">Document Scrutiny</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="SaleAgreementDrafting.html">Sale Agreement Drafting</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="PropertyRegistration.html">Property Registration</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="LoanAssistance.html">Loan Assistance</a>
+              </li>
+
+            
+            </ul>
+          </div>
+
+
+          <div class="col col-xs-12 footer-newsletter">
+            <h4>Our Newsletter</h4>
+            <p class="text-dark">
+              Subscribe to our newsletter and be the first to know about our latest news, updates, and special offers!
+            </p>
+            <form action="" method="post">
+              <input type="email" name="email" placeholder="Email Id" />
+            </form>
+            <a href="#" class="btn-danger bg-danger text-whte p-2 m-1">Subscribe</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="copyright">
+        &copy; Copyright <strong><span>Realtynow.in</span></strong
+        >. All Rights Reserved
+      </div>
+      <div class="credits">
+        
+        Designed by <a href="https://bootstrapmade.com/">Accinford Pvt Ltd</a>
+      </div>
+    </div>
+  </footer>
+<!-- End Footer -->
+
+  <div id="preloader"></div>
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/mdb/js/mdb.min.js"></script>
+  
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    /**This is just a demo to add the process classes**/
+$(document).ready(function($) {
+	$(".process-step").click(function() {
+    var theClass = $(this).attr("class").match(/(^|\s)step-\S+/g);
+    var bute = $.trim(theClass);
+    switch (bute) { 
+         case "step-1": 
+       $(".process-wrap").addClass("active-step1")
+        break;
+      case 'step-2': 
+         $(".process-wrap").attr('class', 'process-wrap');
+        $(this).parents(".process-wrap").addClass("active-step2")
+        break;
+      case 'step-3': 
+         $(".process-wrap").attr('class', 'process-wrap');
+        $(this).parents(".process-wrap").addClass("active-step3")
+        break;
+      case 'step-4': 
+         $(".process-wrap").attr('class', 'process-wrap');
+        $(this).parents(".process-wrap").addClass("active-step4 ")
+        break;	
+        case 'step-5': 
+         $(".process-wrap").attr('class', 'process-wrap');
+        $(this).parents(".process-wrap").addClass("active-step5 ")
+        break;
+        
+        case 'step-6': 
+         $(".process-wrap").attr('class', 'process-wrap');
+        $(this).parents(".process-wrap").addClass("active-step6 ")
+        break;
+      default:
+        $(".process-wrap").attr('class', 'process-wrap');
+    }
+  })
+  
+  $(".process-dots").click(function() {
+    if ($(this).hasClass("ship-process-dot-1"))  {
+       $(".process-wrap").attr('class', 'process-wrap active-step1')
+        $(this).parents().find(".process-wrap").addClass("active-step1")
+      
+      }
+    if ($(this).hasClass("ship-process-dot-2"))  {
+      $(".process-wrap").attr('class', 'process-wrap active-step1')
+        $(this).parents().find(".process-wrap").addClass("active-step1-mini2")
+        
+      }
+    if ($(this).hasClass("ship-process-dot-3"))  {
+      $(".process-wrap").attr('class', 'process-wrap active-step1')
+        $(this).parents().find(".process-wrap").addClass("active-step1-mini3")
+
+      }
+    if ($(this).hasClass("ship-process-dot-4"))  {
+      $(".process-wrap").attr('class', 'process-wrap active-step1')
+        $(this).parents().find(".process-wrap").addClass("active-step1-mini4")
+      }
+
+      if ($(this).hasClass("ship-process-dot-5"))  {
+      $(".process-wrap").attr('class', 'process-wrap active-step1')
+        $(this).parents().find(".process-wrap").addClass("active-step1-mini5")
+
+      }
+    if ($(this).hasClass("ship-process-dot-6"))  {
+      $(".process-wrap").attr('class', 'process-wrap active-step1')
+        $(this).parents().find(".process-wrap").addClass("active-step1-mini6")
+      }
+   });
+  
+});
+
+  </script>
+
+</body>
+
+</html>

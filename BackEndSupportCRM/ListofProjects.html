@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Realtynow CRM</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800,900"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="../ServiceProvider/css/style.css" />
+  </head>
+  <body>
+    <div class="wrapper d-flex align-items-stretch">
+      <nav id="sidebar">
+        <div class="custom-menu">
+          <button type="button" id="sidebarCollapse" class="btn btn-primary">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Toggle Menu</span>
+          </button>
+        </div>
+        <div class="p-4">
+          <h5 class="text-white">
+            <a href="../index.html" class="logo"
+              ><img src="../assets/img/RealtyNowNewLogo_white.png"
+            /></a>
+          </h5>
+          <ul class="list-unstyled components mb-5">
+            <li>
+              <a href="../BackEndSupportCRM/Profile.html" class="px-3"
+                ><span class="fa fa-user mr-3"></span> PROFILE</a
+              >
+            </li>
+
+            <li>
+              <a
+                href="../BackEndSupportCRM/ServiceAssignments.html"
+                class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span> SERVICE
+                ASSIGNMENTS</a
+              >
+            </li>
+
+            <li>
+              <a href="../BackEndSupportCRM/Careers.html" class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span>CAREERS</a
+              >
+            </li>
+            <li>
+              <a href="../BackEndSupportCRM/AreaFranchise.html" class="px-3"
+                ><span class="fa fa-suitcase mr-3"></span> AREA - FRANCHISE</a
+              >
+            </li>
+
+            <li>
+              <a
+                href="../BackEndSupportCRM/AreaServiceProvider.html"
+                class="px-3"
+                ><span class="fa fa-file mr-3"></span> AREA - SP</a
+              >
+            </li>
+
+            <li class="active">
+              <a href="../BackEndSupportCRM/ListofProjects.html" class="px-3"
+                ><span class="fa fa-file mr-3"></span> List a Project</a
+              >
+            </li>
+
+            <li>
+              <a href="../BackEndSupportCRM/Reports.html" class="px-3"
+                ><span class="fa fa-file mr-3"></span> Reports</a
+              >
+            </li>
+
+            <li>
+              <a href="../BackEndSupportCRM/PaymentLog.html" class="px-3"
+                ><span class="fa fa-file mr-3"></span> Payment Log</a
+              >
+            </li>
+          </ul>
+
+          <!-- <div class="mb-5">
+						<h3 class="h6 mb-3">Subscribe for newsletter</h3>
+						<form action="#" class="subscribe-form">
+	            <div class="form-group d-flex">
+	            	<div class="icon"><span class="icon-paper-plane"></span></div>
+	              <input type="text" class="form-control" placeholder="Enter Email Address">
+	            </div>
+	          </form>
+					</div> -->
+        </div>
+      </nav>
+
+      <!-- Page Content  -->
+      <div id="content" class="p-4 p-md-5 pt-5">
+        <div class="container-fluid">
+          <h2 class="mb-4">LIST OF PROJECTS</h2>
+
+          <div class="card p-4">
+            <div class="row my-4">
+              <div class="col-md-2">
+                <a href="" class="btn btn-danger">Residential</a>
+              </div>
+
+              <div class="col-md-2">
+                <a href="" class="btn btn-outline-danger">Commercial</a>
+              </div>
+            </div>
+
+            <div class="row bgnowbg">
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark">Project Name</label>
+                <input
+                  type="text"
+                  class="form-control border"
+                  placeholder="Project Name"
+                />
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark">Select</label>
+                <select class="form-control border">
+                  <option>Flats/Villas</option>
+                  <option>Commercial</option>
+                  <option>Houses</option>
+                  <option>Flats</option>
+                </select>
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark"
+                  >Configuration</label
+                >
+                <select
+                  class="js-example-basic-multiple form-control border"
+                  name="states[]"
+                  multiple="multiple"
+                >
+                  <option value="AL">1BHK</option>
+                  <option value="AL">2BHK</option>
+                  <option value="AL">3BHK</option>
+                  <option value="AL">4BHK</option>
+                  <option value="WY">5BHK</option>
+                </select>
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark">Enter Units</label>
+                <input
+                  type="text"
+                  class="form-control border"
+                  placeholder="No of Units"
+                />
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark"
+                  >Compound Area</label
+                >
+                <input
+                  type="text"
+                  class="form-control border"
+                  placeholder="Compound Area"
+                />
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark">City</label>
+                <input
+                  type="text"
+                  class="form-control border"
+                  placeholder="City"
+                />
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark">Locality</label>
+                <input
+                  type="text"
+                  class="form-control border"
+                  placeholder="Locality"
+                />
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark">Pincode</label>
+                <input
+                  type="text"
+                  class="form-control border"
+                  placeholder="Pincode"
+                />
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark">Builder Name</label>
+                <input
+                  type="text"
+                  class="form-control border"
+                  placeholder="Builder Name"
+                />
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark">Min Price</label>
+                <input
+                  type="text"
+                  class="form-control border"
+                  placeholder="Min Price"
+                />
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark">Max Price</label>
+                <input
+                  type="text"
+                  class="form-control border"
+                  placeholder="Max Price"
+                />
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark"
+                  >Location Coordinate</label
+                >
+                <input
+                  type="text"
+                  class="form-control border"
+                  placeholder="Location Coordinate"
+                />
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark"
+                  >Attach Brochure</label
+                >
+                <label for="file-upload" class="custom-file-upload">
+                  Upload Image
+                </label>
+                <input id="file-upload" type="file" />
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark"
+                  >Attach EMI Plans</label
+                >
+                <label for="file-upload" class="custom-file-upload">
+                  Upload Image
+                </label>
+                <input id="file-upload" type="file" />
+              </div>
+
+              <div class="form-group col-md-3 my-4">
+                <label for="Project Name" class="text-dark">Amenities</label>
+                <select
+                  class="js-example-basic-multiple form-control border"
+                  name="states[]"
+                  multiple="multiple"
+                >
+                  <option value="AL">GYM</option>
+                  <option value="AL">PARK</option>
+                  <option value="AL">PLAY GROUND</option>
+                  <option value="AL">SWIMMG POOL</option>
+                  <option value="WY">HOSPITAL</option>
+                </select>
+              </div>
+
+              <div class="form-group col-md-12 my-4">
+                <label for="Project Name" class="text-dark">Description</label>
+                <textarea class="morespace form-control border w-100">
+                </textarea>
+              </div>
+
+              <div class="form-group col-md-5 my-4">
+                <label for="Project Name" class="text-dark">Unit Photos</label>
+                <div class="d-flex justify-start align-items-center">
+                  <div class="superposion">
+                    <img
+                      src="../assets/img/premiumhyd/up1.png"
+                      style="width: 100px; margin: 0 5px"
+                    />
+                    <span><i class="fa fa-close postionnow"></i></span>
+                  </div>
+
+                  <div class="superposion">
+                    <img
+                      src="../assets/img/premiumhyd/up2.png"
+                      style="width: 100px; margin: 0 5px"
+                    />
+                    <span><i class="fa fa-close postionnow"></i></span>
+                  </div>
+
+                  <div class="superposion">
+                    <img
+                      src="../assets/img/premiumhyd/up3.png"
+                      style="width: 100px; margin: 0 5px"
+                    />
+                    <span><i class="fa fa-close postionnow"></i></span>
+                  </div>
+
+                  <div class="superposion">
+                    <img
+                      src="../assets/img/premiumhyd/up4.png"
+                      style="width: 100px; margin: 0 5px"
+                    />
+                    <span><i class="fa fa-close postionnow"></i></span>
+                  </div>
+                </div>
+
+                <label for="file-upload" class="custom-file-upload">
+                  Upload Image
+                </label>
+                <input id="file-upload" type="file" />
+              </div>
+
+              <div class="form-group col-md-5 my-4">
+                <label for="Project Name" class="text-dark">Unit Videos</label>
+                <div class="d-flex justify-start align-items-center">
+                  <div class="superposion">
+                    <img
+                      src="../assets/img/premiumhyd/up1.png"
+                      style="width: 100px; margin: 0 5px"
+                    />
+                    <span><i class="fa fa-close postionnow"></i></span>
+                  </div>
+
+                  <div class="superposion">
+                    <img
+                      src="../assets/img/premiumhyd/up2.png"
+                      style="width: 100px; margin: 0 5px"
+                    />
+                    <span><i class="fa fa-close postionnow"></i></span>
+                  </div>
+
+                  <div class="superposion">
+                    <img
+                      src="../assets/img/premiumhyd/up3.png"
+                      style="width: 100px; margin: 0 5px"
+                    />
+                    <span><i class="fa fa-close postionnow"></i></span>
+                  </div>
+
+                  <div class="superposion">
+                    <img
+                      src="../assets/img/premiumhyd/up4.png"
+                      style="width: 100px; margin: 0 5px"
+                    />
+                    <span><i class="fa fa-close postionnow"></i></span>
+                  </div>
+                </div>
+
+                <label for="file-upload" class="custom-file-upload">
+                  Upload Video
+                </label>
+                <input id="file-upload" type="file" />
+              </div>
+
+              <div class="form-group col-md-12 my-4">
+                <a
+                  href="#"
+                  class="btn btn-danger"
+                  data-toggle="modal"
+                  data-target="#addamenities"
+                  >+Add Amenities</a
+                >
+
+                <div class="modal" id="addamenities">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <!-- Modal Header -->
+                      <div class="modal-header">
+                        <h4 class="modal-title">Add Amenities</h4>
+                        <button
+                          type="button"
+                          class="close"
+                          data-dismiss="modal"
+                        >
+                          &times;
+                        </button>
+                      </div>
+
+                      <!-- Modal body -->
+                      <div class="modal-body">
+                        <div class="row">
+                          <div class="col-md-12">
+                            <div class="form-group">
+                              <label for="pwd">Type of Amenity:</label>
+                              <select class="form-control border">
+                                <option>GYM</option>
+                                <option>PARK</option>
+                                <option>CLUB HOUSE</option>
+                                <option>SWIMMING POOL</option>
+                              </select>
+                            </div>
+                          </div>
+
+                          <div class="form-group">
+                            <label for="pwd">Upload Amenity Image:</label>
+                            <label for="file-upload" class="custom-file-upload">
+                              Upload Image
+                            </label>
+                            <input id="file-upload" type="file" />
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Modal footer -->
+                      <div class="modal-footer">
+                        <button type="button" class="btn btn-success">
+                          Add Amenity
+                        </button>
+                        <button
+                          type="button"
+                          class="btn btn-danger"
+                          data-dismiss="modal"
+                        >
+                          Close
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group col-md-12 my-4">
+                <label for="Project Name" class="text-dark"
+                  >Amenities Photos</label
+                >
+
+                <div class="col-md-6">
+                  <div class="container">
+                    <!-- Container for the image gallery -->
+                    <div class="container01">
+                      <div class="mySlides01">
+                        <div class="numbertext01">1 / 6</div>
+                        <img
+                          src="../assets/img/slide/clubhouse.jpg"
+                          style="width: 100%"
+                        />
+                      </div>
+
+                      <div class="mySlides01">
+                        <div class="numbertext01">2 / 6</div>
+                        <img
+                          src="../assets/img/slide/gym-2.jpg"
+                          style="width: 100%"
+                        />
+                      </div>
+
+                      <div class="mySlides01">
+                        <div class="numbertext01">3 / 6</div>
+                        <img
+                          src="../assets/img/slide/kidspark-2.jpg"
+                          style="width: 100%"
+                        />
+                      </div>
+
+                      <div class="mySlides01">
+                        <div class="numbertext01">4 / 6</div>
+                        <img
+                          src="../assets/img/slide/swimming-1.jpg"
+                          style="width: 100%"
+                        />
+                      </div>
+
+                      <div class="mySlides01">
+                        <div class="numbertext01">5 / 6</div>
+                        <img
+                          src="../assets/img/slide/supermarket01.jpg"
+                          style="width: 100%"
+                        />
+                      </div>
+
+                      <div class="mySlides01">
+                        <div class="numbertext01">6 / 6</div>
+                        <img
+                          src="../assets/img/slide/kidspark-2.jpg"
+                          style="width: 100%"
+                        />
+                      </div>
+
+                      <a class="prev01" onclick="plusSlides01(-1)">❮</a>
+                      <a class="next01" onclick="plusSlides01(1)">❯</a>
+
+                      <div class="caption-container01">
+                        <p id="caption01"></p>
+                      </div>
+
+                      <div class="row01">
+                        <div class="column01">
+                          <img
+                            class="demo01 cursor01 w-100"
+                            src="../assets/img/slide/clubhouse.jpg"
+                            onclick="currentSlide01(1)"
+                            alt="The Woods"
+                          />
+                        </div>
+                        <div class="column01">
+                          <img
+                            class="demo01 cursor01 w-100"
+                            src="../assets/img/slide//gymm.png"
+                            onclick="currentSlide01(2)"
+                            alt="Cinque Terre"
+                          />
+                        </div>
+                        <div class="column01">
+                          <img
+                            class="demo01 cursor01 w-100"
+                            src="../assets/img/slide/playground.png"
+                            onclick="currentSlide01(3)"
+                            alt="Mountains and fjords"
+                          />
+                        </div>
+                        <div class="column01">
+                          <img
+                            class="demo01 cursor01 w-100"
+                            src="../assets/img/slide/swimmingpool.png"
+                            onclick="currentSlide01(4)"
+                            alt="Northern Lights"
+                          />
+                        </div>
+                        <div class="column01">
+                          <img
+                            class="demo01 cursor01 w-100"
+                            src="../assets/img/slide/supermarket.png"
+                            onclick="currentSlide01(5)"
+                            alt="Nature and sunrise"
+                          />
+                        </div>
+                        <div class="column01">
+                          <img
+                            class="demo01 cursor01 w-100"
+                            src="../assets/img/slide/kidspark01.png"
+                            onclick="currentSlide01(6)"
+                            alt="Snowy Mountains"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="form-group col-md-2 my-eme">
+                  <a href="" class="btn btn-danger">SAVE</a>
+                </div>
+              </div>
+
+              <!-- <div class="form-group col-md-5 my-4">
+                <label for="Project Name" class="text-dark">Attached Photos</label>
+                <div class="d-flex justify-start align-items-center">
+                  <img src="../assets/img/premiumhyd/up1.png" style="width:100px; margin:0 5px;"/>
+                  <img src="../assets/img/premiumhyd/up2.png" style="width:100px; margin:0 5px;"/>
+                  <img src="../assets/img/premiumhyd/up3.png" style="width:100px; margin:0 5px;"/>
+                  <img src="../assets/img/premiumhyd/up4.png" style="width:100px; margin:0 5px;"/>
+                 
+                </div>
+              </div> -->
+
+              <!-- <div class="form-group col-md-5 my-4">
+                <label for="Project Name" class="text-dark">Attached Videos</label>
+                <div class="d-flex justify-start align-items-center">
+                  <img src="../assets/img/premiumhyd/up1.png" style="width:100px; margin:0 5px;"/>
+                  <span class="postionnow"><i class="fa fa-play text-white"></i></span>
+                  <img src="../assets/img/premiumhyd/up2.png" style="width:100px; margin:0 5px;"/>
+                  <span class="postionnow"><i class="fa fa-play text-white"></i></span>
+                  <img src="../assets/img/premiumhyd/up3.png" style="width:100px; margin:0 5px;"/>
+                  <span class="postionnow"><i class="fa fa-play text-white"></i></span>
+                  <img src="../assets/img/premiumhyd/up4.png" style="width:100px; margin:0 5px;"/>
+                  <span class="postionnow"><i class="fa fa-play text-white"></i></span>
+                  
+                </div>
+              </div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+      let slideIndex01 = 1;
+      showSlides01(slideIndex01);
+
+      function plusSlides01(n) {
+        showSlides01((slideIndex01 += n));
+      }
+
+      function currentSlide01(n) {
+        showSlides01((slideIndex01 = n));
+      }
+
+      function showSlides01(n) {
+        let i;
+        let slides01 = document.getElementsByClassName("mySlides01");
+        let dots01 = document.getElementsByClassName("demo01");
+        let captionText01 = document.getElementById("caption01");
+        if (n > slides01.length) {
+          slideIndex01 = 1;
+        }
+        if (n < 1) {
+          slideIndex01 = slides01.length;
+        }
+        for (i = 0; i < slides01.length; i++) {
+          slides01[i].style.display = "none";
+        }
+        for (i = 0; i < dots01.length; i++) {
+          dots01[i].className = dots01[i].className.replace(" active01", "");
+        }
+        slides01[slideIndex01 - 1].style.display = "block";
+        dots01[slideIndex01 - 1].className += " active";
+        captionText01.innerHTML = dots[slideIndex01 - 1].alt;
+      }
+    </script>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+    <style>
+      /* Position the image container (needed to position the left and right arrows) */
+      .container {
+        position: relative;
+      }
+
+      /* Hide the images by default */
+      .mySlides {
+        display: none;
+      }
+
+      /* Add a pointer when hovering over the thumbnail images */
+      .cursor {
+        cursor: pointer;
+      }
+
+      /* Next & previous buttons */
+      .prev,
+      .next {
+        cursor: pointer;
+        position: absolute;
+        top: 40%;
+        width: auto;
+        padding: 16px;
+        margin-top: -50px;
+        color: white;
+        font-weight: bold;
+        font-size: 20px;
+        border-radius: 0 3px 3px 0;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+
+      /* Position the "next button" to the right */
+      .next {
+        right: 0;
+        border-radius: 3px 0 0 3px;
+      }
+
+      /* On hover, add a black background color with a little bit see-through */
+      .prev:hover,
+      .next:hover {
+        background-color: rgba(0, 0, 0, 0.8);
+      }
+
+      /* Number text (1/3 etc) */
+      .numbertext {
+        color: #f2f2f2;
+        font-size: 12px;
+        padding: 8px 12px;
+        position: absolute;
+        top: 0;
+      }
+
+      /* Container for image text */
+      .caption-container {
+        text-align: center;
+        background-color: #222;
+        padding: 2px 16px;
+        color: white;
+      }
+
+      .row:after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+
+      /* Six columns side by side */
+      .column {
+        float: left;
+        width: 16.66%;
+      }
+
+      /* Add a transparency effect for thumnbail images */
+      .demo {
+        opacity: 0.6;
+      }
+
+      .active,
+      .demo:hover {
+        opacity: 1;
+      }
+
+      /* Position the image container (needed to position the left and right arrows) */
+      .container01 {
+        position: relative;
+      }
+
+      /* Hide the images by default */
+      .mySlides01 {
+        display: none;
+      }
+
+      /* Add a pointer when hovering over the thumbnail images */
+      .cursor01 {
+        cursor: pointer;
+      }
+
+      /* Next & previous buttons */
+      .prev01,
+      .next01 {
+        cursor: pointer;
+        position: absolute;
+        top: 40%;
+        width: auto;
+        padding: 16px;
+        margin-top: -50px;
+        color: white;
+        font-weight: bold;
+        font-size: 20px;
+        border-radius: 0 3px 3px 0;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+
+      /* Position the "next button" to the right */
+      .next01 {
+        right: 0;
+        border-radius: 3px 0 0 3px;
+      }
+
+      /* On hover, add a black background color with a little bit see-through */
+      .prev01:hover,
+      .next01:hover {
+        background-color: rgba(0, 0, 0, 0.8);
+      }
+
+      /* Number text (1/3 etc) */
+      .numbertext01 {
+        color: #f2f2f2;
+        font-size: 12px;
+        padding: 8px 12px;
+        position: absolute;
+        top: 0;
+      }
+
+      /* Container for image text */
+      .caption-container01 {
+        text-align: center;
+        background-color: #222;
+        padding: 2px 16px;
+        color: white;
+      }
+      .morespace {
+        min-height: 100px;
+      }
+      .row01:after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+
+      /* Six columns side by side */
+      .column01 {
+        float: left;
+        width: 16.66%;
+      }
+
+      /* Add a transparency effect for thumnbail images */
+      .demo01 {
+        opacity: 0.6;
+      }
+
+      input[type="file"] {
+        display: none;
+      }
+      .custom-file-upload {
+        border: 1px solid #ccc;
+        display: inline-block;
+        padding: 6px 12px;
+        cursor: pointer;
+        background: red;
+        color: white;
+      }
+
+      .active01,
+      .demo01:hover {
+        opacity: 1;
+      }
+    </style>
+
+    <script>
+      $(document).ready(function () {
+        $(".js-example-basic-multiple").select2();
+      });
+    </script>
+    <style>
+      .py-4em {
+        min-height: 100px;
+      }
+      .my-4em {
+        margin: 6em 0 0 0;
+      }
+      .bgnowbg {
+        background-color: #f6efef;
+      }
+      .superposion {
+        position: relative;
+      }
+      .postionnow {
+        position: absolute;
+        top: -16px;
+        left: 90px;
+        background: #000;
+        width: 20px;
+        padding: 0px 3px;
+        height: 20px;
+        line-height: 27px;
+        border-radius: 50%;
+      }
+      .my-eme {
+        margin: 5em 0 0 0;
+      }
+
+      input[type="file"] {
+        display: none;
+      }
+      .custom-file-upload {
+        border: 1px solid #ccc;
+        display: inline-block;
+        padding: 6px 12px;
+        cursor: pointer;
+        background: red;
+        color: white;
+      }
+    </style>
+  </body>
+</html>

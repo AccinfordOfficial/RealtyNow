@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Realtynow CRM</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800,900"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="../ServiceProvider/css/style.css" />
+  </head>
+  <body>
+    <div class="wrapper d-flex align-items-stretch">
+      <nav id="sidebar">
+        <div class="custom-menu">
+          <button type="button" id="sidebarCollapse" class="btn btn-primary">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Toggle Menu</span>
+          </button>
+        </div>
+        <div class="p-4">
+          <h5 class="text-white">
+             <a href="../index.html" class="logo"
+              ><img src="../assets/img/RealtyNowNewLogo_white.png"
+            /></a>
+          </h5>
+          <ul class="list-unstyled components mb-5">
+            <li class="active">
+              <a href="../CustomerSupportCRM/SecurityCheck.html" class="px-3"
+                ><span class="fa fa-user mr-3"></span> SECURITY CHECK</a
+              >
+            </li>
+
+            <li>
+              <a
+                href="../CustomerSupportCRM/ServiceAssignments.html"
+                class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span> SERVICE
+                ASSIGNMENTS</a
+              >
+            </li>
+
+            <li>
+              <a href="../CustomerSupportCRM/AppSupport.html" class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span> APP SUPPORT</a
+              >
+            </li>
+          </ul>
+
+          <!-- <div class="mb-5">
+						<h3 class="h6 mb-3">Subscribe for newsletter</h3>
+						<form action="#" class="subscribe-form">
+	            <div class="form-group d-flex">
+	            	<div class="icon"><span class="icon-paper-plane"></span></div>
+	              <input type="text" class="form-control" placeholder="Enter Email Address">
+	            </div>
+	          </form>
+					</div> -->
+        </div>
+      </nav>
+
+      <!-- Page Content  -->
+      <div id="content" class="p-4 p-md-5 pt-5">
+        <div class="container-fluid">
+          <h2 class="mb-4">PROFILE</h2>
+          <div class="row mb-3">
+            <div class="col-md-8">
+              <div class="card p-4 my-3">
+                <form class="form-inline" action="/action_page.php">
+                  <label for="email">Enter Mobile Number:</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    placeholder="+919xxxxxx"
+                    id="email"
+                  />
+
+                  <button type="submit" class="btn btn-primary">Search</button>
+                </form>
+              </div>
+              <div class="card p-3">
+                <h5 class="text-dark bg-danger01">General Info</h5>
+
+                <div class="form_data">
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">Name</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="Name"
+                        value=""
+                      />
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">Surname Name</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="Surname"
+                        value=""
+                      />
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">Mobile Number</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="Mobile"
+                        value=""
+                      />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">Email Id</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="Email ID"
+                        value=""
+                      />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">Address Line1</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="Address Line1"
+                        value=""
+                      />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">Address Line2</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="Address Line2"
+                        value=""
+                      />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">Postal Code</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="Postal Code"
+                        value=""
+                      />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">State</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="State"
+                        value=""
+                      />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">Area</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="Area"
+                        value=""
+                      />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small"
+                        >State/Province</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="State/Province"
+                        value=""
+                      />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">Country</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="Country"
+                        value=""
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card p-4">
+                <div class="row">
+                  <h6 class="font-weight-bold my-3">Calls Log</h6>
+
+                  <table class="table table-bordered">
+                    <thead>
+                      <tr>
+                        <th>Date&Time</th>
+                        <th>Inbound/outbound</th>
+                        <th>Tech Name</th>
+                        <th>Tags</th>
+                      </tr>
+                    </thead>
+
+                    <tbody>
+                      <tr>
+                        <td>02/05/2023 10:00 AM</td>
+                        <td>Content</td>
+                        <td>Data</td>
+                        <td>TagsContent</td>
+                      </tr>
+
+                      <tr>
+                        <td>02/05/2023 10:00 AM</td>
+                        <td>Content</td>
+                        <td>Data</td>
+                        <td>TagsContent</td>
+                      </tr>
+
+                      <tr>
+                        <td>02/05/2023 10:00 AM</td>
+                        <td>Content</td>
+                        <td>Data</td>
+                        <td>TagsContent</td>
+                      </tr>
+
+                      <tr>
+                        <td>02/05/2023 10:00 AM</td>
+                        <td>Content</td>
+                        <td>Data</td>
+                        <td>TagsContent</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="card p-4">
+                <div class="row">
+                  <h6 class="font-weight-bold my-3 w-100">Enter Details</h6>
+
+                  <div class="col-md-3 mb-3">
+                    <label class="labels text-dark small">Date & Time</label
+                    >05/05/2023 10:00AM
+                  </div>
+
+                  <div class="col-md-4 mb-3">
+                    <label class="labels text-dark small"
+                      >Mode of Communication</label
+                    ><select class="form-control border">
+                      <option>Inbound</option>
+                      <option>Outbound</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-4 mb-3">
+                    <label class="labels text-dark small">Enter Tech</label
+                    ><select class="form-control border">
+                      <option>Santhosh</option>
+                      <option>Ramesh</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-6 mb-3">
+                    <label class="labels text-dark small">Enter Tags</label
+                    ><textarea class="expand form-control border">
+
+                    </textarea>
+                  </div>
+
+                  <div class="col-md-12 mb-3">
+                    <a href="#" class="btn btn-danger">SAVE</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card p-3">
+                <div
+                  class="d-flex flex-column align-items-center text-center p-3"
+                >
+                  <img
+                    class="rounded-circle"
+                    width="150px"
+                    src="https://st3.depositphotos.com/15648834/17930/v/600/depositphotos_179308454-stock-illustration-unknown-person-silhouette-glasses-profile.jpg"
+                  />
+                  <span class="font-weight-bold">Edogaru</span>
+                  <span class="text-black-50">edogaru@mail.com.my</span>
+                  <label for="file-upload" class="custom-file-upload">
+                    Upload Image
+                  </label>
+                  <input id="file-upload" type="file" />
+                  <span> </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+    <style>
+      input[type="file"] {
+        display: none;
+      }
+      .custom-file-upload {
+        border: 1px solid #ccc;
+        display: inline-block;
+        padding: 6px 12px;
+        cursor: pointer;
+        background: red;
+        color: white;
+      }
+      .expand
+      {
+        min-height:100px;
+      }
+    </style>
+  </body>
+</html>

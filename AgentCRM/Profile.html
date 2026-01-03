@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Realtynow CRM</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800,900"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="wrapper d-flex align-items-stretch">
+      <nav id="sidebar">
+        <div class="custom-menu">
+          <button type="button" id="sidebarCollapse" class="btn btn-primary">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Toggle Menu</span>
+          </button>
+        </div>
+        <div class="p-4">
+          <h5 class="text-white">
+             <a href="../index.html" class="logo"
+              ><img src="../assets/img/RealtyNowNewLogo_white.png"
+            /></a>
+          </h5>
+          <ul class="list-unstyled components mb-5">
+            <li>
+              <a href="../AgentCRM/Dashboard.html" class="px-3"
+                ><span class="fa fa-home mr-3"></span> DASHBOARD</a
+              >
+            </li>
+            <li class="active">
+              <a href="../AgentCRM/Profile.html" class="px-3"
+                ><span class="fa fa-user mr-3"></span> PROFILE</a
+              >
+            </li>
+
+            <li>
+              <a href="../AgentCRM/MyLeads.html" class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span> MY LEADS</a
+              >
+            </li>
+            <li>
+              <a href="../AgentCRM/MyListings.html" class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span> MY LISTINGS</a
+              >
+            </li>
+            <li>
+              <a href="../AgentCRM/RealtynowListings.html" class="px-3"
+                ><span class="fa fa-suitcase mr-3"></span> REALTYNOW
+                LISTINGS</a
+              >
+            </li>
+
+            <li>
+              <a href="../AgentCRM/Reports.html" class="px-3"
+                ><span class="fa fa-file mr-3"></span> REPORTS</a
+              >
+            </li>
+
+            <li>
+              <a href="../AgentCRM/Payment.html" class="px-3"
+                ><span class="fa fa-money mr-3"></span> PAYMENT</a
+              >
+            </li>
+
+            <li>
+              <a href="../AgentCRM/ListProperty.html" class="px-3"
+                ><span class="fa fa-money mr-3"></span> LIST A PROPERTY</a
+              >
+            </li>
+          </ul>
+
+          <!-- <div class="mb-5">
+						<h3 class="h6 mb-3">Subscribe for newsletter</h3>
+						<form action="#" class="subscribe-form">
+	            <div class="form-group d-flex">
+	            	<div class="icon"><span class="icon-paper-plane"></span></div>
+	              <input type="text" class="form-control" placeholder="Enter Email Address">
+	            </div>
+	          </form>
+					</div> -->
+        </div>
+      </nav>
+
+      <!-- Page Content  -->
+      <div id="content" class="p-4 p-md-5 pt-5">
+        <div class="container-fluid">
+          <h2 class="mb-4">AGENT PROFILE</h2>
+          <div class="row mb-3">
+            <div class="col-md-8">
+              <div class="card p-3">
+                <h5 class="text-dark bg-danger01">General Info</h5>
+
+                <div class="form_data">
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">Name</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="Name"
+                        value=""
+                      />
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small"
+                        >Designation</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="Designation"
+                        value=""
+                      />
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small"
+                        >Office Address</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="Address"
+                        value=""
+                      />
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">Gender</label>
+                      <select class="form-control border">
+                        <option>Male</option>
+                        <option>Female</option>
+                      </select>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">Date of Birth</label
+                      ><input type="date" class="form-control border" />
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="labels text-dark small">City</label
+                      ><input
+                        type="text"
+                        class="form-control border"
+                        placeholder="Enter city"
+                        value=""
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card p-3">
+                <div
+                  class="d-flex flex-column align-items-center text-center p-3"
+                >
+                  <img
+                    class="rounded-circle"
+                    width="150px"
+                    src="https://st3.depositphotos.com/15648834/17930/v/600/depositphotos_179308454-stock-illustration-unknown-person-silhouette-glasses-profile.jpg"
+                  />
+                  <span class="font-weight-bold">Edogaru</span>
+                  <span class="text-black-50">edogaru@mail.com.my</span>
+                  <label for="file-upload" class="custom-file-upload">
+                    Upload Image
+                  </label>
+                  <input id="file-upload" type="file" />
+                  <span> </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-md-8">
+              <div class="card p-3">
+                <div class="form_data">
+                  <div class="row">
+                    <div class="col-md-6">
+                      <h5 class="text-dark bg-danger01">
+                        Personal Information
+                      </h5>
+                      <div class="col-md-12 mb-3">
+                        <label class="labels text-dark small">Education</label>
+                        <select class="form-control border">
+                          <option>Select Qualification</option>
+                          <option>SSC</option>
+                          <option>Intermediate</option>
+                          <option>Degree(BA/B.Sc/B.Com/BBA/Others)</option>
+                          <option>PG(M.Sc/M.Com/MBA/MCA/M.Com)</option>
+                          <option>PhD</option>
+                        </select>
+                      </div>
+                      <div class="col-md-12 mb-3">
+                        <label class="labels text-dark small">Hobbies</label
+                        ><input
+                          type="text"
+                          class="form-control border"
+                          placeholder="Hobbies"
+                          value=""
+                        />
+                      </div>
+                    
+                    </div>
+
+                    <div class="col-md-6">
+                      <h5 class="text-dark bg-danger01">Languages</h5>
+                      <div class="row mb-2">
+                        <div class="col-md-6">
+                          <div>
+                            <label class="labels small text-dark"
+                              >Language 1</label
+                            >
+                            <select class="form-control border">
+                              <option>Telugu</option>
+                              <option>Hindi</option>
+                              <option>English</option>
+                            </select>
+                          </div>
+                        </div>
+
+                        <div class="col-md-6">
+                          <div>
+                            <label class="labels small text-dark"
+                              >Possibility</label
+                            >
+                            <select class="form-control border">
+                              <option>Beginner</option>
+                              <option>Profient</option>
+                              <option>Excellent</option>
+                            </select>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="row mb-2">
+                        <div class="col-md-6">
+                          <div>
+                            <label class="labels small text-dark"
+                              >Language 1</label
+                            >
+                            <select class="form-control border">
+                              <option>Telugu</option>
+                              <option>Hindi</option>
+                              <option>English</option>
+                            </select>
+                          </div>
+                        </div>
+
+                        <div class="col-md-6">
+                          <div>
+                            <label class="labels small text-dark"
+                              >Possibility</label
+                            >
+                            <select class="form-control border">
+                              <option>Beginner</option>
+                              <option>Profient</option>
+                              <option>Excellent</option>
+                            </select>
+                          </div>
+                        </div>
+                      </div>
+
+
+                      <div class="row mb-2">
+                        <div class="col-md-6">
+                          <div>
+                            <label class="labels small text-dark"
+                              >Language 1</label
+                            >
+                            <select class="form-control border">
+                              <option>Telugu</option>
+                              <option>Hindi</option>
+                              <option>English</option>
+                            </select>
+                          </div>
+                        </div>
+
+                        <div class="col-md-6">
+                          <div>
+                            <label class="labels small text-dark"
+                              >Possibility</label
+                            >
+                            <select class="form-control border">
+                              <option>Beginner</option>
+                              <option>Profient</option>
+                              <option>Excellent</option>
+                            </select>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="row mx-auto w-100">
+                        <a href="#" class="btn btn-danger">+ Add Language</a>
+                      </div>
+                    </div>
+                    <div class="col-md-12 mb-3">
+                      <label class="labels text-dark small">About me</label>
+                      <textarea class="form-control border w-100 h-25t"> </textarea>
+                    </div>
+                  
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-md-8">
+              <div class="card p-3">
+                <div class="form_data">
+                  <div class="row">
+                    <h5 class="text-dark bg-danger01 w-100">
+                      Professional Information
+                    </h5>
+                    <div class="col-md-6">
+                     
+                      <div class="col-md-12 mb-3">
+                        <label class="labels text-dark small">Pincodes</label>
+                        <div
+                          class="d-flex justify-content-between align-items-center"
+                        >
+                          <a href="#" class="badge badge-danger p-2">5000152</a>
+                          <a href="#" class="badge badge-danger p-2">5000523</a>
+                          <a href="#" class="badge badge-danger p-2">5000552</a>
+                          <a href="#" class="badge badge-danger p-2">5000852</a>
+                        </div>
+                      </div>
+                      <div class="col-md-12 mb-3">
+                        <label class="labels text-dark small"
+                          >Specialities</label
+                        >
+                        <select
+                          class="js-example-basic-multiple form-control border"
+                          name="states[]"
+                          multiple="multiple"
+                        >
+                          <option value="AL">Option1</option>
+                          <option value="AL">Option2</option>
+                          <option value="AL">Option3</option>
+                          <option value="AL">Option3</option>
+                          <option value="WY">Option4</option>
+                        </select>
+                      </div>
+                      <div class="col-md-12 mb-3">
+                        <label class="labels text-dark small"
+                          >Budget Range of Agent</label
+                        >
+                        <select class="form-control border">
+                          <option>Luxury</option>
+                          <option>Economy</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+    <script>
+      $(document).ready(function () {
+        $(".js-example-basic-multiple").select2();
+      });
+    </script>
+    <style>
+      .h-25t {
+        min-height: 100px;
+      }
+      input[type="file"] {
+        display: none;
+      }
+      .custom-file-upload {
+        border: 1px solid #ccc;
+        display: inline-block;
+        padding: 6px 12px;
+        cursor: pointer;
+        background: red;
+        color: white;
+      }
+    </style>
+  </body>
+</html>

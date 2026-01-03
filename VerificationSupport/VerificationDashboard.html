@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Realtynow CRM</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800,900"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="../ServiceProvider/css/style.css" />
+    <link href="../assets/vendor/mdb/css/mdb.min.css" />
+  </head>
+  <body>
+    <div
+      class="modal fade"
+      id="updatestatus"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <!-- Modal Header -->
+          <div class="modal-header">
+            <h6 class="modal-title text-dark" id="exampleModalLabel">
+              Property Verification
+            </h6>
+            <button
+              type="button"
+              class="close"
+              data-mdb-dismiss="modal"
+              aria-label="Close"
+            >
+              &times;
+            </button>
+          </div>
+
+          <!-- Modal body -->
+          <div class="modal-body px-11">
+            <div class="form-group">
+              <label for="sel1">Select Category:</label>
+              <select class="form-control border" id="sel1">
+                <option>Approved</option>
+                <option>Rejected</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="sel1"></label>
+              <select class="form-control border" id="sel1">
+                <option>Fake Photos & vidoes Uploaded</option>
+                <option>Location Mismatch</option>
+                <option>Incorrect details provided for no of rooms</option>
+              </select>
+            </div>
+
+            <div class="form-group d-flex justify-content-end align-items-end">
+              <a href="#" class="btn-danger my-4 py-2 px-3">+ ADD NEW</a>
+            </div>
+
+            <a href="#" class="Location_done py-2 px-3 my-4 btn-danger">SAVE</a>
+            <a href="#" class="Location_done py-2 px-3 my-4 btn-danger"
+              >CANCEL</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrapper d-flex align-items-stretch">
+      <nav id="sidebar">
+        <div class="custom-menu">
+          <button type="button" id="sidebarCollapse" class="btn btn-primary">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Toggle Menu</span>
+          </button>
+        </div>
+        <div class="p-4">
+          <h5 class="text-white">
+            <a href="../index.html" class="logo"
+              ><img src="../assets/img/RealtyNowNewLogo_white.png"
+            /></a>
+          </h5>
+          <ul class="list-unstyled components mb-5">
+            <li>
+              <a href="../VerificationSupport/Profile.html" class="px-3"
+                ><span class="fa fa-user mr-3"></span> PROFILE</a
+              >
+            </li>
+
+            <li class="active">
+              <a
+                href="../VerificationSupport/VerificationDashboard.html"
+                class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span> VERIFICATION
+                DASHBOARD</a
+              >
+            </li>
+
+            <li>
+              <a href="../VerificationSupport/ApprovedListing.html" class="px-3"
+                ><span class="fa fa-sticky-note mr-3"></span>APPROVED LISTING</a
+              >
+            </li>
+          </ul>
+
+          <!-- <div class="mb-5">
+						<h3 class="h6 mb-3">Subscribe for newsletter</h3>
+						<form action="#" class="subscribe-form">
+	            <div class="form-group d-flex">
+	            	<div class="icon"><span class="icon-paper-plane"></span></div>
+	              <input type="text" class="form-control" placeholder="Enter Email Address">
+	            </div>
+	          </form> ki
+					</div> -->
+        </div>
+      </nav>
+
+      <!-- Page Content  -->
+      <div id="content" class="p-4 p-md-5 pt-5">
+        <div class="container-fluid">
+          <h2 class="mb-4">VERIFICATION DASHBOARD</h2>
+
+          <div class="card p-4">
+            <div class="container">
+              <div class="row">
+                <div class="col-md-8">
+                  <div class="input-group mb-3">
+                    <input
+                      type="text"
+                      class="form-control border"
+                      placeholder="Search Location"
+                    />
+                    <div class="input-group-append">
+                      <button class="btn btn-danger" type="submit">
+                        Search Location
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="container-fluid">
+              <div class="my-3">
+                <p>Found Results: <span class="font-weight-bold">254</span></p>
+              </div>
+              <div class="row mb-3">
+                <div class="col-md-3 p-0 m-0">
+                  <a href="PropertyDetails.html"
+                    ><img
+                      src="../assets/img/premiumhyd/view1.png"
+                      class="img-fluid w-100"
+                  /></a>
+                </div>
+
+                <div class="col-md-9 bordersmooth">
+                  <div class="p15">
+                    <h5 class="font-weight-bold">
+                      1 BHK 540 Sq.ft. House & Villa for Sale in Bachupally,
+                      Hyderabad
+                    </h5>
+                    <p>
+                      <i class="bi bi-geo-alt text-secondary"></i> Bachupally,
+                      Hyderabad, Telangana by
+                      <a href="#" class="text-danger">Shaik Aftab</a>
+                    </p>
+
+                    <div
+                      class="d-flex justify-content-between mt-4 bgf6f6f6 alian-items-center"
+                    >
+                      <div class="">
+                        <img
+                          src="../assets/img/premiumhyd/bhk.png"
+                          class="img30"
+                        />
+                        <span>3BHK</span>
+                      </div>
+
+                      <div class="">
+                        <img
+                          src="../assets/img/premiumhyd/restroom.png"
+                          class="img30"
+                        />
+                        <span>Bathrooms 2</span>
+                      </div>
+
+                      <div class="">
+                        <img
+                          src="../assets/img/premiumhyd/landsft.png"
+                          class="img30"
+                        />
+                        <span>540 Sq.ft</span>
+                      </div>
+
+                      <div class="">
+                        <img
+                          src="../assets/img/premiumhyd/villlas.png"
+                          class="img20"
+                        />
+                        <span>House & Villas</span>
+                      </div>
+                    </div>
+
+                    <div
+                      class="d-flex justify-content-between mt-4 align-items-center"
+                    >
+                      <div class="ratepirce">
+                        <h5 class="font-weight-bold text-danger">
+                          17L @ Rs 3.15 K/Sq.ft.
+                        </h5>
+                      </div>
+
+                      <div
+                        class="d-flex justify-content-start align-items-center"
+                      >
+                        <a
+                          href="../VerificationSupport/ListofProjects.html"
+                          class="btn-danger mx-2 p-2"
+                          ><i class="bi bi-pencil"></i> Edit Listing</a
+                        >
+                        <a
+                          href="#"
+                          class="btn-danger mx-2 p-2"
+                          data-mdb-toggle="modal"
+                          data-mdb-target="#updatestatus"
+                          ><i class="bi bi-clock-history"></i> Update Status</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="../assets/vendor/mdb/js/mdb.min.js"></script>
+
+    <style>
+      .borderone {
+        border: 4px solid #000;
+      }
+    </style>
+  </body>
+</html>

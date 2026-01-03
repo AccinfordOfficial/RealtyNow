@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>OTP Validate</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <link href="https://use.fontawesome.com/releases/v5.0.6/css/all.css" rel="stylesheet">
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="assets/css/navtabs.css"/>
+  <link href="assets/vendor/mdb/css/mdb.min.css" />
+  <!-- Template Main CSS File -->
+  <link href="assets/css/updated.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+ 
+ <style>
+  .form-control:focus {
+    box-shadow: none;
+    transition: all .1s linear;
+    border-color: #DA242B !important;
+    box-shadow: inset 0 0 0 1px #DA242B !important;
+}
+.badge-success {
+    background-color: #04AA6D !important;
+    color: #fff !important;
+}
+.badge-warning {
+    color: #212529 !important;
+    background-color: #ffc107 !important;
+}
+
+.nav-tabs .nav-link.active {
+    color: #fff !important;
+    background-color: #DA242B !important;
+    border-color:  #DA242B !important;
+}
+.nav-tabs .nav-link
+{
+  color:#000;
+}
+
+ </style>
+ 
+ 
+</head>
+
+<body>
+
+  
+
+  <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+  aria-hidden="true">
+  <div class="modal-dialog">
+    
+      <div class="modal-content">
+  
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <h6 class="modal-title" id="exampleModalLabel">Select Location</h6>
+          <button type="button" class="close" data-mdb-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+  
+        <!-- Modal body -->
+        <div class="modal-body px-11">
+
+          <div class='currentlocation'>
+            <a href="" class="pimap"><i class="bi bi-pin-map mr-4"></i> Select Current Location</a>
+          </div>
+
+          <div class="form-group">
+            <label for="sel1">Select City:</label>
+            <select class="form-control" id="sel1">
+              <option>Hyderabad</option>
+              <option>Bangalore</option>
+              <option>Chennai</option>
+              <option>Delhi</option>
+              <option>Mumbai</option>
+            </select>
+          </div>
+
+          <a href="#" class="Location_done">OK</a>
+        </div>
+  
+      
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ======= Header ======= -->
+  <header class="d-flex align-items-center justify-content-between">
+    <div class="container d-flex align-items-center justify-content-between">
+
+            <!-- ======= Top Bar ======= -->
+          <div id="topbar" class="d-flex align-items-center fixed-top">
+            <div
+              class="container d-flex align-items-center justify-content-center justify-content-md-between"
+            >
+              <div class="align-items-center d-none d-md-flex">
+                <i class="bi bi-envelope"></i> info@realtynow.in
+              </div>
+              <div class="d-flex align-items-center">
+                <i class="bi bi-phone"></i> Call us now +91-9963509329
+              </div>
+            </div>
+          </div>
+
+
+      
+
+      
+      
+    </div>
+
+
+
+  
+    </div>
+  </header><!-- End Header -->
+
+   <!-- ======= Header ======= -->
+   <header id="header" class="fixed-top">
+    <div class="container d-flex align-items-center justify-content-between">
+
+      <div class="d-flex align-items-center justify-content-center">
+        <a href="index.html" class="logo me-auto"><img src="assets/img/RealtyNowNewLogo.png" alt=""/></a>
+        <a  href="#" data-mdb-toggle="modal" data-mdb-target="#myModal" class="mb-0 smallfntt"><i class="bi bi-geo-alt"></i>Hyderabad, Telanagana, Ts</a>
+        
+      </div>
+      <!-- Uncomment below if you prefer to use an image logo -->
+      <!-- <h1 class="logo me-auto"><a href="index.html">Medicio</a></h1> -->
+
+      <nav id="navbar" class="navbar order-last order-lg-0">
+        <ul>
+          <li><a class="nav-link scrollto" href="index.html">Home</a></li>
+          <li><a class="nav-link scrollto" href="LoanAssistance.html">LOAN ASSISTANCE</a></li>
+          
+          <li class="dropdown">
+            <a href="#"
+              ><span>OUR SERVICES</span> <i class="bi bi-chevron-down"></i
+            ></a>
+            <ul>
+              <li class="dropdown">
+                <a href="#"
+                  ><span>Property Services</span>
+                  <i class="bi bi-chevron-right"></i
+                ></a>
+                <ul>
+                  <li><a href="Painting.html">Painting Services</a></li>
+                  <li><a href="CleaningServices.html">Interior Cleaning Services</a></li>
+                  <li><a href="Packers&Movers.html">Packers & Movers</a></li>
+                  <li><a href="HomeInteriors.html">Home Interiors</a></li>
+                  <li><a href="PlumbingSanitoring.html">Plumbing & Sanitory Services</a></li>
+                  <li><a href="ElectricalAppliances.html">Electrical & Appliances Service</a></li>
+                  <li><a href="HomeSanitizer.html">Home Sanitization</a></li>
+                </ul>
+              </li>
+              
+              
+              
+              
+              </li>
+              <li><a href="PropertyManagement.html">Property Managment</a></li>
+              <li class="dropdown">
+                <a href="#"
+                  ><span> Legal Services</span>
+                  <i class="bi bi-chevron-right"></i
+                ></a>
+                <ul>
+                  <li><a href="RentalAgreement.html">Rental Agreement</a></li>
+                  <li><a href="DocumentScrutiny.html">Documents Scrutiny</a></li>
+                  <li><a href="SaleAgreementDrafting.html">Sale Agreement Drafting</a></li>
+                  <li><a href="PropertyRegistration.html">Property Registration</a></li>
+                  
+                </ul>
+              </li>
+              
+              
+              
+            </ul>
+          </li>
+
+          <li><a class="nav-link scrollto" href="Contactus.html">Contact</a></li>
+          
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+      <!-- .navbar -->
+      <div class="d-flex justify-content-between align-content-center">
+
+        <div class="dropdown">
+          <a
+            class="dropdown-toggle"
+            href="#"
+           
+            id="dropdownMenuLink"
+            data-mdb-toggle="dropdown"
+            aria-expanded="false"
+          ><i class="bi bi-bell"><span class="badge badge-danger navbar-badge">3</span></i>
+           
+          </a>
+        
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+            <li><a class="dropdown-item px-1" href="Propertyshow.html">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/premiumhyd/c8.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">Your listing is approved</h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+            <li><a class="dropdown-item px-1" href="chat_app.html">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/slide/user2-160x160.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">Aiden Chavez <small><i>enquired about your listing</i></small></h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+            <li><a class="dropdown-item px-1" href="Bookings.html">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/premiumhyd/Rent_agreement.png" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">Status updated for <small><i>Rental agreement booking</i></small></h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+
+            <li><a class="dropdown-item px-1" href="#">
+              <div class="media border d-flex justify-content-between align-items-center">
+                <img src="assets/img/slide/user8-128x128.jpg" alt="John Doe" class="mr-3 rounded-circle" style="width:40px;">
+                <div class="media-body p-2">
+                  <h6 class="mb-0">John Doe <small><i>Posted on</i></small></h6>
+                  <p class="small mb-1">Date: 12/04/2022, 10:00am</p>
+                </div>
+              </div>
+            </a></li>
+          </ul>
+        </div>
+        
+         
+
+            <a href="ListProperty.html" class="appointment-btn scrollto"><span class="d-none d-md-inline">List a Property</span>
+              <span class="badge badge-warning">Free</span>
+            </a>
+
+
+            <nav id="navbar" class="navbar order-last order-lg-0">
+              <ul>
+               
+               
+                <li class="dropdown">
+                  <a href="#" class="p-0"
+                    ><i class="bi bi-list sizechange"></i></i
+                  ></a>
+                  <ul class="downlone">
+                    </li>
+                    <li><a class="dropdown-item mb-1" href="AccountProfile.html">Account</a></li>
+                    <li><a class="dropdown-item mb-1" href="chat_app.html">chats</a></li>
+                    <li><a class="dropdown-item mb-1" href="ShortlistedProperty.html">Shortlisted Properties</a></li>
+                    <li><a class="dropdown-item mb-1" href="PropertyFollowers.html">Your Property Followers</a></li>
+                    <li><a class="dropdown-item mb-1" href="Bookings.html">Bookings</a></li>
+                    <li><a class="dropdown-item mb-1" href="blog.html">Realtynow Insights</a></li>
+                    <li><a class="dropdown-item mb-1" href="ReferrelBonus.html">Referral Bonus</a></li>
+                    <li><a class="dropdown-item mb-1" href="Careers.html">Careers</a></li>
+                    <li><a class="dropdown-item login_cls" href="index.html">Log Out <i class="bi bi-arrow-bar-right"></i></a></li>
+                   
+                
+                    </li>
+                  </ul>
+                </li>
+    
+               
+                
+              </ul>
+              
+            </nav>
+
+            <!-- <div class="dropdown mx-3">
+              <a
+                class="dropdown-toggle"
+                href="#"
+                role="button"
+                id="dropdownMenuLink"
+                data-mdb-toggle="dropdown"
+                aria-expanded="false"
+              >
+              <i class="bi bi-buildings sizechange"></i>
+              </a>
+            
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                <li><a class="dropdown-item mb-1" href="#">Notifications</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Account</a></li>
+                <li><a class="dropdown-item mb-1" href="#">chats</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Shortlist Properties</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Your Property Followers</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Bookings</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Realtynow Insights</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Referral Bonus</a></li>
+                <li><a class="dropdown-item mb-1" href="#">Careers</a></li>
+                <li><a class="dropdown-item login_cls" href="#">Log Out <i class="bi bi-arrow-bar-right"></i></a></li>
+              </ul>
+            </div> -->
+        </div>
+      
+    </div>
+  </header>
+  <!-- End Header -->
+  
+  
+  <main id="main">
+
+    <!-- ======= Breadcrumbs ======= -->
+    <section id="breadcrumbs" class="breadcrumbs">
+      <div class="container">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blog.html">List a Property</a></li>
+        </ol>
+        <h5>List a Property for <span class="badge badge-warning">Free</span></h5>
+      </div>
+
+    </section><!-- End Breadcrumbs -->
+
+    <div class="container">
+                
+      <div class="boxdropshadow">
+          
+        <div class="d-flex justify-content-center flex-direction-column align-items-center">
+            <h5 class="my-2">Sell or Rent your <span class="text-danger">Property</span> for <span class="badge badge-success">Free</span> </h5>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer
+              took a galley of type and scrambled</p>
+        </div>
+
+        <div class="insideContent">
+          
+
+         <!-- Nav tabs -->
+                <ul class="nav nav-tabs mx-3">
+                  <li class="nav-item">
+                    <a class="nav-link active" data-toggle="tab" href="#home">Sell</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" data-toggle="tab" href="#menu1">Rent</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" data-toggle="tab" href="#menu2">Lease</a>
+                  </li>
+                </ul>
+
+                <!-- Tab panes -->
+                <div class="tab-content">
+                  <div class="tab-pane container active" id="home">
+                    <div class="radioncions pverygap border-1">
+
+                      <div class="form-check form-check-inline">
+                        
+                        <label class="form-check-label font-weight-bold" for="inlineRadio1">Am:</label>
+                      </div>
+                        
+                        <div class="form-check form-check-inline">
+                          <input class="form-check-input p-0" type="radio" checked="checked"  name="inlineRadioOptions" id="inlineRadio1" value="option1" />
+                          <label class="form-check-label" for="inlineRadio1">Owner</label>
+                        </div>
+        
+                        <div class="form-check form-check-inline">
+                          <input class="form-check-input p-0" type="radio" name="inlineRadioOptions" id="inlineRadio2" value="option2" />
+                          <label class="form-check-label" for="inlineRadio2">Builder</label>
+                        </div>
+                        
+                        <div class="form-check form-check-inline">
+                          <input class="form-check-input p-0" type="radio" name="inlineRadioOptions" id="inlineRadio3" value="option3" />
+                          <label class="form-check-label" for="inlineRadio3">Agent</label>
+                        </div>
+        
+                    <div class="row my-4">
+                      
+                      
+                        
+                        <div class="col-md-3">
+                          <div class="form-outline">
+                            <input type="text" id="form12" class="form-control" placeholder="Full Name" />
+                          </div>
+                        </div>
+        
+                        <div class="col-md-3">
+                          <div class="form-outline">
+                            <input type="text" id="form12" class="form-control" placeholder="Email Id" />
+                          </div>
+                        </div>
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                            <input type="text" id="form12" class="form-control" placeholder="Mobile Number" />
+                          </div>
+                        </div>
+        
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                            <input type="text" id="form12" class="form-control" placeholder="Enter City" />
+                          </div>
+                        </div>
+        
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                            <input type="text" id="form12" class="form-control px-4ll" placeholder="Capture Location from map" />
+                            <a href="https://www.google.com/maps"><i class="bi bi-compass trucloation"></i></a>
+                          </div>
+                        </div>
+        
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                            <input type="text" id="form12" class="form-control" placeholder="Pincode" />
+                          </div>
+                        </div>
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                           <a href="PropertyDetails.html"><button type="button" class="btn btn-primary bg-danger gbsksdjf btn-lg" role="button" aria-pressed="true">Continue</button></a>
+                          </div>
+        
+                        </div>
+        
+        
+                        
+                      
+                    
+        
+                     
+                    </div>
+        
+        
+                  </div>
+                  </div>
+                  <div class="tab-pane container fade" id="menu1">
+                    <div class="radioncions pverygap border-1">
+
+                      <div class="form-check form-check-inline">
+                        
+                        <label class="form-check-label font-weight-bold" for="inlineRadio1">Am:</label>
+                      </div>
+                        
+                        <div class="form-check form-check-inline">
+                          <input class="form-check-input p-0" type="radio" checked="checked"  name="inlineRadioOptions" id="inlineRadio1" value="option1" />
+                          <label class="form-check-label" for="inlineRadio1">Owner</label>
+                        </div>
+        
+                        <div class="form-check form-check-inline">
+                          <input class="form-check-input p-0" type="radio" name="inlineRadioOptions" id="inlineRadio2" value="option2" />
+                          <label class="form-check-label" for="inlineRadio2">Builder</label>
+                        </div>
+                        
+                        <div class="form-check form-check-inline">
+                          <input class="form-check-input p-0" type="radio" name="inlineRadioOptions" id="inlineRadio3" value="option3" />
+                          <label class="form-check-label" for="inlineRadio3">Agent</label>
+                        </div>
+        
+                    <div class="row my-4">
+                      
+                      
+                        
+                        <div class="col-md-3">
+                          <div class="form-outline">
+                            <input type="text" id="form12" class="form-control" placeholder="Full Name" />
+                          </div>
+                        </div>
+        
+                        <div class="col-md-3">
+                          <div class="form-outline">
+                            <input type="text" id="form12" class="form-control" placeholder="Email Id" />
+                          </div>
+                        </div>
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                            <input type="text" id="form12" class="form-control" placeholder="Mobile Number" />
+                          </div>
+                        </div>
+        
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                            <input type="text" id="form12" class="form-control" placeholder="Enter City" />
+                          </div>
+                        </div>
+        
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                            <input type="text" id="form12" class="form-control" placeholder="Locality" />
+                          </div>
+                        </div>
+        
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                            <input type="text" id="form12" class="form-control" placeholder="Pincode" />
+                          </div>
+                        </div>
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                           <a href="OtpValidate.html"><button type="button" class="btn btn-primary btn-lg" role="button" aria-pressed="true">Continue</button></a>
+                          </div>
+        
+                        </div>
+        
+        
+                        
+                      
+                    
+        
+                     
+                    </div>
+        
+        
+                  </div>
+                  </div>
+                  <div class="tab-pane container fade" id="menu2">
+
+                    <div class="radioncions pverygap border-1">
+
+                      <div class="form-check form-check-inline">
+                        
+                        <label class="form-check-label font-weight-bold" for="inlineRadio1">Am:</label>
+                      </div>
+                        
+                        <div class="form-check form-check-inline">
+                          <input class="form-check-input p-0" type="radio" checked="checked"  name="inlineRadioOptions" id="inlineRadio1" value="option1" />
+                          <label class="form-check-label" for="inlineRadio1">Owner</label>
+                        </div>
+        
+                        <div class="form-check form-check-inline">
+                          <input class="form-check-input p-0" type="radio" name="inlineRadioOptions" id="inlineRadio2" value="option2" />
+                          <label class="form-check-label" for="inlineRadio2">Builder</label>
+                        </div>
+                        
+                        <div class="form-check form-check-inline">
+                          <input class="form-check-input p-0" type="radio" name="inlineRadioOptions" id="inlineRadio3" value="option3" />
+                          <label class="form-check-label" for="inlineRadio3">Agent</label>
+                        </div>
+        
+                    <div class="row my-4">
+                      
+                      
+                        
+                        <div class="col-md-3">
+                          <div class="form-outline">
+                            <input type="text" id="form12" class="form-control" placeholder="Full Name" />
+                          </div>
+                        </div>
+        
+                        <div class="col-md-3">
+                          <div class="form-outline">
+                            <input type="text" id="form12" class="form-control" placeholder="Email Id" />
+                          </div>
+                        </div>
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                            <input type="text" id="form12" class="form-control" placeholder="Mobile Number" />
+                          </div>
+                        </div>
+        
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                            <input type="text" id="form12" class="form-control" placeholder="Enter City" />
+                          </div>
+                        </div>
+        
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                            <input type="text" id="form12" class="form-control" placeholder="Locality" />
+                          </div>
+                        </div>
+        
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                            <input type="text" id="form12" class="form-control" placeholder="Pincode" />
+                          </div>
+                        </div>
+        
+                        <div class="col-md-3">
+                          <div class="form-outline mb-4">
+                           <a href="OtpValidate.html"><button type="button" class="btn btn-primary btn-lg" role="button" aria-pressed="true">Continue</button></a>
+                          </div>
+        
+                        </div>
+        
+        
+                        
+                      
+                    
+        
+                     
+                    </div>
+        
+        
+                  </div>
+
+
+                  </div>
+                </div>
+
+
+         
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <section id="playstore" class="playstore">
+      <div class="playstorebanner">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="postionsome">
+              <img src="assets/img/premiumhyd/playone.png" class="img-fluid"/>
+            </div>
+          </div>
+
+          <div class="col-md-6 p-4">
+              <div class="innerWay">
+                
+                <p class="text-white font30">Download <img src="assets/img/premiumhyd/realtyred2.png"/> <br/>
+                  App On Your Phone.
+                </p>
+
+                <p class="text-white">Download our Fast and secure Apps on your Phone for Easy bookings & Tracking them.! Happy Journey :)</p>
+
+                <div class="my-4 d-flex justify-content-start align-items-center">
+                 <a href="https://play.google.com/store/games?pli=1" target="_b<a href="https://www.apple.com/in/app-store/" target="_blank"><img src="assets/img/premiumhyd/apple.png" class="borderwhite"/>
+                </div>
+              </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+  </main><!-- End #main -->
+
+ <!-- ======= Footer ======= -->
+ <footer id="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="row">
+        <div class="col col-xs-12">
+          <div class="footer-info">
+            <h3><img src="assets/img/RealtyNowNewLogo.png" style="width:240px;"/></h3>
+            <p class="text-dark">
+              Plot no.19, Road no:2B <br />
+              Chandrapuri Colony, LB Nagar, <br/>
+              Hyderabad - 500074<br /><br />
+              <strong class="text-dark">Phone:</strong> +91 94942 30774<br />
+              <strong class="text-dark">Email:</strong> info@realtynow.in<br />
+            </p>
+            <div class="social-links mt-3">
+              <a href="#" class="twitter">
+                <i class="bx bxl-twitter"></i>
+              </a>
+              <a href="#" class="facebook"
+                ><i class="bx bxl-facebook"></i
+              ></a>
+              <a href="#" class="instagram"
+                ><i class="bx bxl-instagram"></i
+              ></a>
+             
+              <a href="#" class="linkedin"
+                ><i class="bx bxl-linkedin"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col col-xs-12 footer-links">
+          <h4>QUICK SEARCH</h4>
+          <ul>
+            <li>
+              <i class="bx bx-chevron-right"></i> <a href="#">Properties in Banglore</a>
+            </li>
+            <li>
+              <i class="bx bx-chevron-right"></i> <a href="#">Properties in Hyderabad</a>
+            </li>
+           
+            
+          </ul>
+        </div>
+
+        <div class="col col-xs-12 footer-links">
+          <h4>Property Services</h4>
+          <ul>
+            <li>
+              <i class="bx bx-chevron-right"></i> <a href="Packers&Movers.html">Packers & Movers</a>
+            </li>
+            <li>
+              <i class="bx bx-chevron-right"></i>
+              <a href="Painting.html">Painting Service</a>
+            </li>
+            <li>
+              <i class="bx bx-chevron-right"></i>
+              <a href="CleaningServices.html">Cleaning Service</a>
+            </li>
+            <li>
+              <i class="bx bx-chevron-right"></i> <a href="HomeSanitizer.html">Home Sanitization</a>
+            </li>
+            <li>
+              <i class="bx bx-chevron-right"></i>
+              <a href="HomeInteriors.html">Home Interiors</a>
+            </li>
+
+            <li>
+              <i class="bx bx-chevron-right"></i>
+              <a href="ElectricalAppliances.html">Electrical & Appliances Service</a>
+            </li>
+
+            <li>
+              <i class="bx bx-chevron-right"></i>
+              <a href="PlumbingSanitoring.html">Plumbing & Sanitary</a>
+            </li>
+
+            <li>
+              <i class="bx bx-chevron-right"></i>
+              <a href="PropertyManagement.html">Property Management</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="col col-xs-12 footer-links">
+          <h4>Legal Services</h4>
+          <ul>
+            <li>
+              <i class="bx bx-chevron-right"></i> <a href="RentalAgreement.html">Rental Agreement</a>
+            </li>
+            <li>
+              <i class="bx bx-chevron-right"></i>
+              <a href="DocumentScrutiny.html">Document Scrutiny</a>
+            </li>
+            <li>
+              <i class="bx bx-chevron-right"></i>
+              <a href="SaleAgreementDrafting.html">Sale Agreement Drafting</a>
+            </li>
+            <li>
+              <i class="bx bx-chevron-right"></i> <a href="PropertyRegistration.html">Property Registration</a>
+            </li>
+            <li>
+              <i class="bx bx-chevron-right"></i>
+              <a href="LoanAssistance.html">Loan Assistance</a>
+            </li>
+
+          
+          </ul>
+        </div>
+
+
+        <div class="col col-xs-12 footer-newsletter">
+          <h4>Our Newsletter</h4>
+          <p class="text-dark">
+            Subscribe to our newsletter and be the first to know about our latest news, updates, and special offers!
+          </p>
+          <form action="" method="post">
+            <input type="email" name="email" placeholder="Email Id" />
+          </form>
+          <a href="#" class="btn-danger bg-danger text-whte p-2 m-1">Subscribe</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="copyright">
+      &copy; Copyright <strong><span>Realtynow.in</span></strong
+      >. All Rights Reserved
+    </div>
+    <div class="credits">
+      
+      Designed by <a href="https://bootstrapmade.com/">Accinford Pvt Ltd</a>
+    </div>
+  </div>
+</footer>
+<!-- End Footer -->
+  <!-- End Footer -->
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <script src="assets/js/main.js"></script>
+  <!-- Vendor JS Files -->
+  
+  
+ 
+  <script src="assets/vendor/mdb/js/mdb.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.4/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
